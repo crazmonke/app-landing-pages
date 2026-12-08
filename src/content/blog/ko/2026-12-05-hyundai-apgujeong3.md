@@ -3,9 +3,9 @@ title: '현대건설 압구정3구역 5.5조 계약, 역대 최대 왜 주목받
 description: '현대건설이 압구정3구역 재건축 공사도급계약을 5조5462억원에 체결했습니다. 단일 정비사업 역대 최대 규모의 의미와 이후 절차를 정리했습니다.'
 pubDate: 2026-12-05
 tags: ['현대건설', '압구정3구역', '재건축', '압구정 현대', '공사도급계약']
-image: '/images/blog/2026-12-05-hyundai-apgujeong3.jpg'
-imageAlt: '서울 압구정 일대 아파트 단지'
-imageCredit: '사진: H. Y. Shin 000 / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-hyundai-apgujeong3-news.jpg'
+imageAlt: '현대건설 압구정3구역 5.5조 계약, 역대 최대 왜 주목받나 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '머니투데이 - 현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대'
     url: 'https://www.mt.co.kr/estate/2026/12/04/2026120415095217627'

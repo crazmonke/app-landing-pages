@@ -3,9 +3,9 @@ title: '법관대표회의 입장 표명 결정, 대법원장 탄핵 추진 쟁�
 description: '전국법관대표회의가 사법권 독립에 관한 입장을 내기로 했습니다. 조희대 대법원장 탄핵 추진 상황과 각 측 입장, 앞으로의 절차를 정리했습니다.'
 pubDate: 2026-11-30
 tags: ['법관대표회의', '조희대', '대법원장 탄핵', '사법권 독립']
-image: '/images/blog/2026-11-30-judges-council-chief-justice-impeachment.jpg'
-imageAlt: '서울 서초구 대법원 청사'
-imageCredit: '사진: Seoul Institute, CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-judges-council-chief-justice-impeachment-news.jpg'
+imageAlt: '법관대표회의 입장 표명 결정, 대법원장 탄핵 추진 쟁점 관련 기사 사진'
+imageCredit: '사진: 한겨레 기사에서 발췌'
 sources:
   - title: '한겨레 - 법관대표회의, 사법권 독립 입장 낸다'
     url: 'https://www.hani.co.kr/arti/society/society_general/1289803.html'

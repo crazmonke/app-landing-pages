@@ -3,9 +3,9 @@ title: 'Korea''s Property Tax Bills Jump: Who Pays What'
 description: 'South Korea''s 2026 comprehensive property tax bills show 7% of payers carry half the total. Why bills rose and how next year''s reform would shift the burden.'
 pubDate: 2026-11-29
 tags: ['Korea Property Tax', 'Comprehensive Real Estate Tax', 'Housing', 'Seoul']
-image: '/images/blog/2026-11-29-jongbuse-bill-surge.jpg'
-imageAlt: 'An apartment complex in Daechi-dong, Gangnam, Seoul'
-imageCredit: 'Photo: kallerna / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-jongbuse-bill-surge-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Property Tax Bills Jump: Who Pays What'
+imageCredit: 'Photo: excerpted from a 연합인포맥스 news article'
 sources:
   - title: 'Hankyung - Anger over 37 million won tax bills (Korean)'
     url: 'https://www.hankyung.com/article/202611296957i'

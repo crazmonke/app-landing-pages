@@ -3,9 +3,9 @@ title: '정년연장 65세, 내 정년은 언제? 2037년 로드맵 총정리'
 description: '민주당 정년연장특위가 노사 합의 없이 3일 법안을 발의합니다. 2029년부터 2년마다 1살씩 올려 2037년 65세에 도달하는 중재안의 핵심과 노사 입장을 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['정년연장', '65세', '고령자고용법', '노동']
-image: '/images/blog/2026-12-02-retirement-age-65-bill.jpg'
-imageAlt: '작업 도구 열쇠를 쥔 노인의 손'
-imageCredit: '사진: Shixart1985 / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-retirement-age-65-bill-news.jpg'
+imageAlt: '정년연장 65세, 내 정년은 언제? 2037년 로드맵 총정리 관련 기사 사진'
+imageCredit: '사진: 연합뉴스 기사에서 발췌'
 sources:
   - title: '한겨레 - 2037년 정년 65살 연장…노사 합의 불발, 최종안 내일 확정'
     url: 'https://www.hani.co.kr/arti/politics/assembly/1290156.html'

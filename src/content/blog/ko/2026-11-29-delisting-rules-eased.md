@@ -3,9 +3,9 @@ title: '상장폐지 기준 완화, 시총 미달해도 이익 나면 유지'
 description: '한국거래소가 시가총액 미달 기업도 일정 이익을 내면 관리종목 지정을 면하도록 상장 규정을 바꿉니다. 달라지는 내용과 시행 일정을 정리했습니다.'
 pubDate: 2026-11-29
 tags: ['상장폐지', '관리종목', '한국거래소', '코스닥']
-image: '/images/blog/2026-11-29-delisting-rules-eased.jpg'
-imageAlt: '도쿄증권거래소 거래장의 모습'
-imageCredit: '사진: Kakidai / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-delisting-rules-eased-news.jpg'
+imageAlt: '상장폐지 기준 완화, 시총 미달해도 이익 나면 유지 관련 기사 사진'
+imageCredit: '사진: MBC 뉴스 기사에서 발췌'
 sources:
   - title: 'MBC 뉴스 - 시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화'
     url: 'https://imnews.imbc.com/news/2026/econo/article/6869465_36932.html'

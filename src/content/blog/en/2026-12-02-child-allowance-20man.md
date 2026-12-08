@@ -3,9 +3,9 @@ title: 'Korea May Double Child Allowance to About $150 a Month. Who Gets It?'
 description: 'A Korean parliamentary subcommittee reportedly passed a bill doubling the monthly child allowance to 200,000 won and adding 10 million won for babies under one.'
 pubDate: 2026-12-02
 tags: ['child allowance', 'South Korea', 'birth rate', 'welfare']
-image: '/images/blog/2026-12-02-child-allowance-20man.jpg'
-imageAlt: 'Korean children playing on a see-saw'
-imageCredit: 'Photo: Shirley Dawes / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-child-allowance-20man-news.jpg'
+imageAlt: 'Photo from news coverage: Korea May Double Child Allowance to About $150 a Month. Who Gets It?'
+imageCredit: 'Photo: excerpted from a 아시아경제 news article'
 sources:
   - title: '아시아경제 - [단독] 매달 받던 돈 두 배로, 돌 안 된 아기는 1000만원까지…내년 우리 아이는 얼마나 받을까'
     url: 'https://view.asiae.co.kr/article/2026120210265211748'

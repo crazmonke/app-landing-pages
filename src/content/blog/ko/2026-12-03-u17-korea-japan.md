@@ -3,9 +3,9 @@ title: 'U-17 한일전 0-3 완패 이유? 일본 감독의 11번 공략'
 description: 'U-17 월드컵 32강에서 한국이 일본에 0-3으로 졌다. 일본 감독이 밝힌 공략법과 세 골의 공통점을 정리했다.'
 pubDate: 2026-12-03
 tags: ['U-17 월드컵', '한일전', '축구대표팀']
-image: '/images/blog/2026-12-03-u17-korea-japan.jpg'
-imageAlt: '잔디 위에 놓인 축구공'
-imageCredit: '사진: Peter Glaser / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-u17-korea-japan-news.jpg'
+imageAlt: 'U-17 한일전 0-3 완패 이유? 일본 감독의 11번 공략 관련 기사 사진'
+imageCredit: '사진: imnews.imbc.com 기사에서 발췌'
 sources:
   - title: 'U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패 (MBC 뉴스)'
     url: 'https://imnews.imbc.com/news/2026/sports/article/6870163_36946.html'

@@ -3,9 +3,9 @@ title: 'Great Escape: Urban Legends Premieres Today on TVING'
 description: 'TVING''s Korean variety show Great Escape: Urban Legends launches Dec. 2. Here is what is known about the horror setup, the new captain system and the cast.'
 pubDate: 2026-12-02
 tags: ['Great Escape', 'Korean variety', 'TVING', 'horror']
-image: '/images/blog/2026-12-02-daetalchul-urban-legend.jpg'
-imageAlt: 'A dark hallway window in an abandoned building'
-imageCredit: 'Photo: Shixart1985 / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-daetalchul-urban-legend-news.jpg'
+imageAlt: 'Photo from news coverage: Great Escape: Urban Legends Premieres Today on TVING'
+imageCredit: 'Photo: excerpted from a 스포츠동아 news article'
 sources:
   - title: '스포츠동아 - 김동현 공포에 질렸다…유병재 "인형이 살아서 도망갔어" (대탈출)'
     url: 'https://sports.donga.com/ent/article/all/20261202/135126911/1'

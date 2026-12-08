@@ -3,9 +3,9 @@ title: '이강인 도움에도 아틀레티코 5-6 패배, 11골 난타전 총�
 description: '이강인이 5분 만에 도움을 올렸지만 아틀레티코 마드리드는 레알 베티스에 5-6으로 졌습니다. 2-0에서 뒤집힌 11골 경기를 한눈에 정리했습니다.'
 pubDate: 2026-12-07
 tags: ['이강인', '아틀레티코 마드리드', '레알 베티스', '라리가']
-image: '/images/blog/2026-12-07-atletico-betis.jpg'
-imageAlt: '마드리드의 아틀레티코 홈구장 메트로폴리타노'
-imageCredit: '사진: Zarateman / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-atletico-betis-lee-kangin-news.jpg'
+imageAlt: '이강인 도움에도 아틀레티코 5-6 패배, 11골 난타전 총정리 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '머니투데이 - 이강인, 5분 만에 도움+환상 오버헤드킥 취소... 아틀레티코, 베티스에 2-1 리드 (전반 종료)'
     url: 'https://www.mt.co.kr/sports/2026/12/07/2026120704482828565'

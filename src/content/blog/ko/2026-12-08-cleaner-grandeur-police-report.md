@@ -3,9 +3,9 @@ title: '"환경미화원이 그랜저?" 경찰 신고까지 간 논란, 진짜 �
 description: '평택에서 공무수행 안내문을 붙인 그랜저를 본 시민이 경찰에 신고했습니다. 경찰 답변과 누리꾼 반박, 번호판 가림 쟁점을 정리했습니다.'
 pubDate: 2026-12-08
 tags: ['환경미화원', '그랜저', '평택', '온라인 논란', '번호판']
-image: '/images/blog/2026-12-08-cleaner.jpg'
-imageAlt: '도로 위의 청소차'
-imageCredit: '사진: Unnerving duck / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-08-cleaner-grandeur-police-report-news.jpg'
+imageAlt: '"환경미화원이 그랜저?" 경찰 신고까지 간 논란, 진짜 문제는? 관련 기사 사진'
+imageCredit: '사진: YTN 기사에서 발췌'
 sources:
   - title: '문화일보 - 환경미화원이 그랜저 타? 경찰신고한 시민'
     url: 'https://www.munhwa.com/article/11636651'

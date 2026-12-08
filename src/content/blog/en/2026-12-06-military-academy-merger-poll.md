@@ -3,9 +3,9 @@ title: 'Korea''s Military Academy Merger: Why Two Polls Disagree'
 description: 'The Defense Ministry''s cadet survey and a coalition''s public poll point in opposite directions on merging Korea''s three military academies. Here are the key issues.'
 pubDate: 2026-12-06
 tags: ['Military Academy', 'South Korea', 'Defense Ministry', 'Merger', 'Polling']
-image: '/images/blog/2026-12-06-military-academy-merger.jpg'
-imageAlt: 'Korean soldiers marching in an Armed Forces Day parade'
-imageCredit: 'Photo: Republic of Korea Armed Forces / CC BY-SA 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-military-academy-merger-poll-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Military Academy Merger: Why Two Polls Disagree'
+imageCredit: 'Photo: excerpted from a 뉴데일리 news article'
 sources:
   - title: '뉴데일리 - 사관학교 통폐합, 150여 개 단체는 왜 직접 국민 여론을 물었나'
     url: 'https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650044.html'

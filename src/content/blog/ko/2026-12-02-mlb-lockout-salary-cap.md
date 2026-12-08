@@ -3,9 +3,9 @@ title: 'MLB 직장폐쇄 5년 만, 샐러리캡이 뭐길래? 이정후·김하�
 description: 'MLB가 2일 직장폐쇄에 들어갔습니다. 샐러리캡을 둘러싼 사무국과 선수노조의 주장, 1994년 파업 이야기, 선수 이동 중단의 영향을 한눈에 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['MLB', '직장폐쇄', '샐러리캡', '이정후', '김하성']
-image: '/images/blog/2026-12-02-mlb-lockout-salary-cap.jpg'
-imageAlt: '관중이 없는 야구장 전경'
-imageCredit: '사진: Geolojoey / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-mlb-lockout-salary-cap-news.jpg'
+imageAlt: 'MLB 직장폐쇄 5년 만, 샐러리캡이 뭐길래? 이정후·김하성은? 관련 기사 사진'
+imageCredit: '사진: MBC 뉴스 기사에서 발췌'
 sources:
   - title: 'ESPN - MLB locks out players as Manfred, union clash over salary cap'
     url: 'https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap'

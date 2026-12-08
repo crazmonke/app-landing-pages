@@ -3,9 +3,9 @@ title: '김정은 중국 국빈방문, 무엇이 달라졌나'
 description: '김정은 위원장이 12월 1일 중국을 국빈방문합니다. 44년 만의 북한 최고지도자 국빈방문의 의미와 미·중 정상회담, 북미 대화에 미칠 영향을 정리했습니다.'
 pubDate: 2026-12-01
 tags: ['김정은', '북중정상회담', '시진핑', '북미대화']
-image: '/images/blog/2026-12-01-kim-jong-un-china-state-visit.jpg'
-imageAlt: '중국 베이징 인민대회당 전경'
-imageCredit: '사진: PhilipNalangan / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-kim-jong-un-china-state-visit-news.jpg'
+imageAlt: '김정은 중국 국빈방문, 무엇이 달라졌나 관련 기사 사진'
+imageCredit: '사진: KBS 뉴스 기사에서 발췌'
 sources:
   - title: '경향신문 - 김정은, 1일 중국 국빈방문'
     url: 'https://www.khan.co.kr/article/202611302125015'

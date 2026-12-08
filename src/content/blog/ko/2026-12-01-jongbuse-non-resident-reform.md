@@ -3,9 +3,9 @@ title: '종부세 비거주 차등 통과, 달라지는 점'
 description: '국회 재경위가 실거주 14억·비거주 12억 종부세 기본공제와 장특공제 보유공제 폐지를 여당 주도로 통과시켰습니다. 핵심 내용과 쟁점, 시행 시점을 정리했습니다.'
 pubDate: 2026-12-01
 tags: ['종부세', '비거주 1주택', '장기보유특별공제', '부동산세제']
-image: '/images/blog/2026-12-01-jongbuse-non-resident-reform.jpg'
-imageAlt: '서울 노원구의 아파트 단지 전경'
-imageCredit: '사진: Ox1997cow / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-jongbuse-non-resident-reform-news.jpg'
+imageAlt: '종부세 비거주 차등 통과, 달라지는 점 관련 기사 사진'
+imageCredit: '사진: 동아일보 기사에서 발췌'
 sources:
   - title: '동아일보 - 종부세 ‘비거주 차등’ 정부안대로… 장특공 보유공제 폐지'
     url: 'https://www.donga.com/news/Politics/article/all/20261201/135118610/2'

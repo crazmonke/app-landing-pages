@@ -3,9 +3,9 @@ title: 'Sheffield United 1-1 West Ham: Two Goals, Two Rows'
 description: 'Sheffield United and West Ham drew 1-1 in the Championship after an offside-claim opener, a handball-claim equaliser and a red card. No VAR was used.'
 pubDate: 2026-12-05
 tags: ['Championship', 'Sheffield United', 'West Ham', 'English football', 'VAR']
-image: '/images/blog/2026-12-05-sheffield-westham.jpg'
-imageAlt: 'Bramall Lane, home of Sheffield United'
-imageCredit: 'Photo: Arne Müseler / CC BY-SA 3.0 de (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-sheffield-westham-news.jpg'
+imageAlt: 'Photo from news coverage: Sheffield United 1-1 West Ham: Two Goals, Two Rows'
+imageCredit: 'Photo: excerpted from a Sky Sports news article'
 sources:
   - title: 'Sky Sports - Sheffield United 1-1 West Ham: contentious goals in draw at Bramall Lane'
     url: 'https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham'

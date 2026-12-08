@@ -3,9 +3,9 @@ title: '메츠 스쿠발 이어 베시아 영입, FA 시장 정리'
 description: '메츠가 좌완 불펜 알렉스 베시아와 3년 3,900만 달러에 합의했다. 스쿠발 9년 4억 5천만 달러 계약 이후 메츠의 겨울 행보를 정리했다.'
 pubDate: 2026-11-30
 tags: ['MLB', '뉴욕 메츠', '태릭 스쿠발', '다저스']
-image: '/images/blog/2026-11-30-mets-skubal-bessia.jpg'
-imageAlt: '야간 경기가 열리는 시티 필드'
-imageCredit: '사진: Chris6d / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-mets-skubal-bessia-news.jpg'
+imageAlt: '메츠 스쿠발 이어 베시아 영입, FA 시장 정리 관련 기사 사진'
+imageCredit: '사진: 뉴시스 기사에서 발췌'
 sources:
   - title: '연합뉴스 - MLB 메츠, 스쿠벌 이어 베시아까지 3년 3천900만달러 영입'
     url: 'https://www.yna.co.kr/view/AKR20261129016100007'

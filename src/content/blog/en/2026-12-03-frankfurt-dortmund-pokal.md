@@ -3,9 +3,9 @@ title: 'Dortmund Thrashed 5-2 by Frankfurt in the DFB-Pokal'
 description: 'Bundesliga leaders Borussia Dortmund lost 5-2 at Eintracht Frankfurt in the cup round of 16. Here is how the goals came.'
 pubDate: 2026-12-03
 tags: ['Borussia Dortmund', 'Eintracht Frankfurt', 'DFB-Pokal', 'Bundesliga']
-image: '/images/blog/2026-12-03-frankfurt-dortmund-pokal.jpg'
-imageAlt: 'A match at Frankfurt''s home stadium'
-imageCredit: 'Photo: Davicilio20 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-frankfurt-dortmund-pokal-news.jpg'
+imageAlt: 'Photo from news coverage: Dortmund Thrashed 5-2 by Frankfurt in the DFB-Pokal'
+imageCredit: 'Photo: excerpted from a chosun.com news article'
 sources:
   - title: 'Eintracht Frankfurt vs Borussia Dortmund: German DFB Pokal stats & head-to-head (BBC Sport)'
     url: 'https://www.bbc.com/sport/football/live/c6n832l9x7pyt'

@@ -3,9 +3,9 @@ title: '삼성전기 MLCC, 안 팔려도 가격 오르는 진짜 이유'
 description: '스마트폰·가전 수요가 줄어도 MLCC 가격은 오릅니다. AI 서버로 쏠린 생산, 삼성전기 가격 인상 전망, 증권가의 엇갈린 시선을 정리했습니다.'
 pubDate: 2026-12-04
 tags: ['삼성전기', 'MLCC', 'AI서버', '반도체', '부품']
-image: '/images/blog/2026-12-04-samsung-mlcc.jpg'
-imageAlt: '기판 위에 실장된 세라믹 커패시터'
-imageCredit: '사진: Giovanna 27 / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-samsung-mlcc-news.jpg'
+imageAlt: '삼성전기 MLCC, 안 팔려도 가격 오르는 진짜 이유 관련 기사 사진'
+imageCredit: '사진: 이데일리 마켓인 기사에서 발췌'
 sources:
   - title: '이데일리 마켓인 - 가전·스마트폰 안 팔려도 부품값 뛴다…AI로 바뀐 MLCC 시장'
     url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=03585046645674584'

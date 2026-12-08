@@ -3,9 +3,9 @@ title: 'Is LG Handing Its TV Business to China? Reports vs. a Denial'
 description: 'Korean media report LG Electronics is discussing outsourcing low-end LCD TVs to China''s BOE. Another outlet says LG called a sale rumor groundless. Here is what we know.'
 pubDate: 2026-12-03
 tags: ['LG Electronics', 'TV', 'BOE', 'China', 'restructuring']
-image: '/images/blog/2026-12-03-lg-tv-restructuring.jpg'
-imageAlt: 'An LG television remote control'
-imageCredit: 'Photo: Donald Trung Quoc Don / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-lg-tv-restructuring-news.jpg'
+imageAlt: 'Photo from news coverage: Is LG Handing Its TV Business to China? Reports vs. a Denial'
+imageCredit: 'Photo: excerpted from a 파이낸셜뉴스 news article'
 sources:
   - title: 'Money Today - LG Electronics to hand low-to-mid-range TV models to Chinese firms (exclusive)'
     url: 'https://www.mt.co.kr/industry/2026/12/03/2026120313490312921'

@@ -3,9 +3,9 @@ title: 'Atlético 5-6 Betis: Lee Kang-in Assist Wasted in 11-Goal Thriller'
 description: 'Lee Kang-in set up a goal in five minutes, yet Atlético Madrid lost 5-6 to Real Betis after leading 2-0. Here is what happened in the 11-goal La Liga game.'
 pubDate: 2026-12-07
 tags: ['Lee Kang-in', 'Atlético Madrid', 'Real Betis', 'La Liga']
-image: '/images/blog/2026-12-07-atletico-betis.jpg'
-imageAlt: 'Atlético Madrid home ground, the Metropolitano in Madrid'
-imageCredit: 'Photo: Zarateman / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-atletico-betis-lee-kangin-news.jpg'
+imageAlt: 'Photo from news coverage: Atlético 5-6 Betis: Lee Kang-in Assist Wasted in 11-Goal Thriller'
+imageCredit: 'Photo: excerpted from a 머니투데이 news article'
 sources:
   - title: 'Money Today - Lee Kang-in assists within five minutes; Atlético lead Betis 2-1 at half-time'
     url: 'https://www.mt.co.kr/sports/2026/12/07/2026120704482828565'

@@ -3,9 +3,9 @@ title: '아동수당 월 20만원, 내년 우리 아이는 얼마 받나? 총정
 description: '국회 복지위 소위가 아동수당을 월 10만원에서 20만원으로 올리는 개정안을 통과시켰다는 보도가 나왔습니다. 대상, 1세 미만 1000만원, 시행 시기를 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['아동수당', '아동기본수당', '저출생', '복지']
-image: '/images/blog/2026-12-02-child-allowance-20man.jpg'
-imageAlt: '시소를 타는 한국 어린이들'
-imageCredit: '사진: Shirley Dawes / 퍼블릭 도메인 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-child-allowance-20man-news.jpg'
+imageAlt: '아동수당 월 20만원, 내년 우리 아이는 얼마 받나? 총정리 관련 기사 사진'
+imageCredit: '사진: 아시아경제 기사에서 발췌'
 sources:
   - title: '아시아경제 - [단독] 매달 받던 돈 두 배로, 돌 안 된 아기는 1000만원까지…내년 우리 아이는 얼마나 받을까'
     url: 'https://view.asiae.co.kr/article/2026120210265211748'

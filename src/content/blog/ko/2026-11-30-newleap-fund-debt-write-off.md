@@ -3,9 +3,9 @@ title: '새도약기금 첫 상환능력 심사, 2.3조 소각 기준'
 description: '금융위원회가 새도약기금의 첫 상환능력 심사 결과를 발표했다. 15만 3천 명의 장기연체채권 2.3조 원이 소각되는 기준과 제외된 채무자의 선택지를 정리했다.'
 pubDate: 2026-11-30
 tags: ['새도약기금', '장기연체채권', '채무조정', '금융위원회']
-image: '/images/blog/2026-11-30-newleap-fund-debt-write-off.jpg'
-imageAlt: '서울 도심의 고층 빌딩 전경'
-imageCredit: '사진: Piotrus / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-newleap-fund-debt-write-off-news.jpg'
+imageAlt: '새도약기금 첫 상환능력 심사, 2.3조 소각 기준 관련 기사 사진'
+imageCredit: '사진: 대한민국 정책브리핑 기사에서 발췌'
 sources:
   - title: '대한민국 정책브리핑 - 새도약기금, 15만 3000명 빚 2.3조 원 소각…첫 상환능력 심사'
     url: 'https://www.korea.kr/news/policyNewsView.do?newsId=148976774'

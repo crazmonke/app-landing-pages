@@ -3,9 +3,9 @@ title: '중국 위성이 미사일 쐈다? 우주 무기 시험 진짜 논란'
 description: '중국이 위성에서 발사체를 쏴 지상발사 미사일 요격을 시도했다고 미군이 공식 언급했습니다. 확인된 사실과 아직 불분명한 부분을 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['중국', '우주무기', '스옌-33', '골든돔', '미중갈등']
-image: '/images/blog/2026-12-06-china-space-weapon.jpg'
-imageAlt: '궤도를 도는 창정 2C 로켓 상단과 별빛'
-imageCredit: '사진: Martin Bernardi / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-china-space-weapon-test-news.jpg'
+imageAlt: '중국 위성이 미사일 쐈다? 우주 무기 시험 진짜 논란 관련 기사 사진'
+imageCredit: '사진: 연합뉴스 기사에서 발췌'
 sources:
   - title: '연합뉴스 - 미군 "中, 위성으로 지상발사 미사일 요격 시험" 공식 확인'
     url: 'https://www.yna.co.kr/view/AKR20261206030700009'

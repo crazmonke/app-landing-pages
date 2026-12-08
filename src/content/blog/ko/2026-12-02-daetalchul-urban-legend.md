@@ -3,9 +3,9 @@ title: '대탈출 도시괴담 첫방, 김동현도 비명? 달라진 점 총정
 description: '티빙 오리지널 ''대탈출: 도시괴담''이 2일 공개됩니다. 첫 대장 김종민, 공포에 질린 탈출러들, 부활한 대장 제도 등 알려진 정보를 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['대탈출', '도시괴담', '티빙', '예능']
-image: '/images/blog/2026-12-02-daetalchul-urban-legend.jpg'
-imageAlt: '버려진 건물의 어두운 복도 창문'
-imageCredit: '사진: Shixart1985 / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-daetalchul-urban-legend-news.jpg'
+imageAlt: '대탈출 도시괴담 첫방, 김동현도 비명? 달라진 점 총정리 관련 기사 사진'
+imageCredit: '사진: 스포츠동아 기사에서 발췌'
 sources:
   - title: '스포츠동아 - 김동현 공포에 질렸다…유병재 "인형이 살아서 도망갔어" (대탈출)'
     url: 'https://sports.donga.com/ent/article/all/20261202/135126911/1'

@@ -3,9 +3,9 @@ title: 'Why Korea Lost 3-0 to Japan at the U-17 World Cup'
 description: 'Korea crashed out of the U-17 World Cup to Japan. Japan''s coach says he targeted Korea''s No. 11, and all three goals came down that side.'
 pubDate: 2026-12-03
 tags: ['U-17 World Cup', 'Korea vs Japan', 'football']
-image: '/images/blog/2026-12-03-u17-korea-japan.jpg'
-imageAlt: 'A soccer ball on a grass pitch'
-imageCredit: 'Photo: Peter Glaser / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-u17-korea-japan-news.jpg'
+imageAlt: 'Photo from news coverage: Why Korea Lost 3-0 to Japan at the U-17 World Cup'
+imageCredit: 'Photo: excerpted from a imnews.imbc.com news article'
 sources:
   - title: 'U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패 (MBC News)'
     url: 'https://imnews.imbc.com/news/2026/sports/article/6870163_36946.html'

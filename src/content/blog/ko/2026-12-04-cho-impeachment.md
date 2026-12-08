@@ -3,9 +3,9 @@ title: '조희대 탄핵 논란, 법원장들까지 "단호히 반대" 왜?'
 description: '민주당의 조희대 대법원장 탄핵 추진에 전국 법원장들이 공동성명으로 반대했습니다. 법관대표회의에 이은 사법부 집단 대응의 흐름과 쟁점을 정리했습니다.'
 pubDate: 2026-12-04
 tags: ['조희대', '대법원장 탄핵', '법원장회의', '사법권 독립', '민주당']
-image: '/images/blog/2026-12-04-cho-impeachment.jpg'
-imageAlt: '서울 서초구 대법원 청사 전경'
-imageCredit: '사진: Seoul Institute / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-cho-impeachment-news.jpg'
+imageAlt: '조희대 탄핵 논란, 법원장들까지 "단호히 반대" 왜? 관련 기사 사진'
+imageCredit: '사진: YTN 기사에서 발췌'
 sources:
   - title: '한겨레 - 전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”'
     url: 'https://www.hani.co.kr/arti/society/society_general/1290618.html'

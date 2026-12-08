@@ -3,9 +3,9 @@ title: '서울사랑상품권 정산 다음 날? 예금토큰이 뭐길래, 한�
 description: '서울시가 한국은행과 손잡고 지자체 최초로 예금토큰을 도입합니다. 예금토큰의 뜻, 정산 2일이 1일로 줄어드는 구조, 일정을 정리했습니다.'
 pubDate: 2026-12-08
 tags: ['예금토큰', '서울시', '한국은행', '프로젝트 한강', '지역사랑상품권']
-image: '/images/blog/2026-12-08-token.jpg'
-imageAlt: '한국 1만원권 지폐'
-imageCredit: '이미지: 한국은행 / 대한민국 통화 도안 (Wikimedia Commons)'
+image: '/images/blog/2026-12-08-seoul-deposit-token-news.jpg'
+imageAlt: '서울사랑상품권 정산 다음 날? 예금토큰이 뭐길래, 한눈에 관련 기사 사진'
+imageCredit: '사진: 연합뉴스 기사에서 발췌'
 sources:
   - title: '연합뉴스 - 서울시, 지자체 최초 예금토큰 도입 추진'
     url: 'https://www.yna.co.kr/view/AKR20261207144700004'

@@ -3,9 +3,9 @@ title: '깔깔마녀 김성은 복귀, 90년대생이 울컥한 진짜 이유'
 description: '‘TV유치원’의 깔깔마녀 김성은이 외할머니 역으로 돌아온다는 소식에 90년대생 시청자들이 반응하고 있습니다. 복귀 내용과 화제가 된 배경을 정리했습니다.'
 pubDate: 2026-12-07
 tags: ['깔깔마녀', '김성은', 'TV유치원', '복귀', '추억']
-image: '/images/blog/2026-12-07-kids.jpg'
-imageAlt: '어린이들이 모여 있는 모습'
-imageCredit: '사진: USAID Pakistan / 퍼블릭 도메인 (Wikimedia Commons, 주제 예시 이미지)'
+image: '/images/blog/2026-12-07-kkalkkal-witch-return-news.jpg'
+imageAlt: '깔깔마녀 김성은 복귀, 90년대생이 울컥한 진짜 이유 관련 기사 사진'
+imageCredit: '사진: 조선일보 기사에서 발췌'
 sources:
   - title: '조선일보 - ‘깔깔마녀’ 김성은, 30년 전 얼굴 그대로 ‘TV유치원’ 복귀'
     url: 'https://www.chosun.com/entertainments/enter_general/2026/12/07/MM4WCNBQGRSTEYJVMQ4TCMLCGI/'

@@ -3,9 +3,9 @@ title: 'Korea''s Chief Justice Impeachment Push: Why Judges Say No'
 description: 'Chief judges nationwide issued a joint statement opposing the ruling camp''s push to impeach Chief Justice Cho Hee-de. Here is the context and what to watch next.'
 pubDate: 2026-12-04
 tags: ['Cho Hee-de', 'Supreme Court of Korea', 'Impeachment', 'Judicial independence']
-image: '/images/blog/2026-12-04-cho-impeachment.jpg'
-imageAlt: 'The Supreme Court of Korea building in Seocho, Seoul'
-imageCredit: 'Photo: Seoul Institute / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-cho-impeachment-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Chief Justice Impeachment Push: Why Judges Say No'
+imageCredit: 'Photo: excerpted from a YTN news article'
 sources:
   - title: '한겨레 - 전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”'
     url: 'https://www.hani.co.kr/arti/society/society_general/1290618.html'

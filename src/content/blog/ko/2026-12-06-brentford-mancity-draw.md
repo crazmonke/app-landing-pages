@@ -3,9 +3,9 @@ title: '맨시티 브렌트퍼드전 1-1, 막판 핀볼 동점골 총정리'
 description: '맨체스터 시티가 브렌트퍼드 원정에서 홀란 PK로 앞서다 88분 이고르 티아구에게 동점골을 내줬습니다. 경기 흐름과 우승 경쟁 영향을 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['맨시티', '브렌트퍼드', '프리미어리그', '홀란', '우승 경쟁']
-image: '/images/blog/2026-12-06-brentford-mancity.jpg'
-imageAlt: '브렌트퍼드 커뮤니티 스타디움 외관'
-imageCredit: '사진: AndyScott / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-brentford-mancity-draw-news.jpg'
+imageAlt: '맨시티 브렌트퍼드전 1-1, 막판 핀볼 동점골 총정리 관련 기사 사진'
+imageCredit: '사진: Goal.com 기사에서 발췌'
 sources:
   - title: 'Goal.com - Manchester City lose ground in title race after incredible late pinball goal'
     url: 'https://www.goal.com/en/news/manchester-city-suffer-title-race-blow-after-extraordinary-late-pinball-goal/bltc03eae3d70e784de'

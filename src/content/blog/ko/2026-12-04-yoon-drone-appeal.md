@@ -3,9 +3,9 @@ title: '평양 무인기 2심, 윤석열·김용현 징역 23년 왜 7년 줄었
 description: '서울고법이 평양 무인기 사건 항소심에서 윤석열·김용현에게 징역 23년을 선고했습니다. 1심보다 7년 줄어든 이유와 쟁점을 정리했습니다.'
 pubDate: 2026-12-04
 tags: ['윤석열', '김용현', '평양 무인기', '일반이적', '항소심']
-image: '/images/blog/2026-12-04-yoon-drone-appeal.jpg'
-imageAlt: '하늘을 나는 소형 무인기(드론)'
-imageCredit: '사진: Bureau of Land Management / 퍼블릭 도메인 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-yoon-drone-appeal-news.jpg'
+imageAlt: '평양 무인기 2심, 윤석열·김용현 징역 23년 왜 7년 줄었나 관련 기사 사진'
+imageCredit: '사진: 경향신문 기사에서 발췌'
 sources:
   - title: '경향신문 - [속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어'
     url: 'https://www.khan.co.kr/article/202612041554001'

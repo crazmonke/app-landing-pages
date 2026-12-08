@@ -3,9 +3,9 @@ title: 'Luke Riley Lashes Out at Booing Crowd After UFC Saudi Win'
 description: 'Unbeaten British prospect Luke Riley beat Gabriel Santos by unanimous decision at UFC Saudi Arabia, then angrily answered a booing crowd. Here is what happened.'
 pubDate: 2026-12-06
 tags: ['Luke Riley', 'UFC', 'Gabriel Santos', 'UFC Saudi Arabia', 'MMA']
-image: '/images/blog/2026-12-06-luke-riley-ufc.jpg'
-imageAlt: 'A UFC Octagon cage during an event'
-imageCredit: 'Photo: U.S. Marine Corps / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-luke-riley-ufc-booed-news.jpg'
+imageAlt: 'Photo from news coverage: Luke Riley Lashes Out at Booing Crowd After UFC Saudi Win'
+imageCredit: 'Photo: excerpted from a Yahoo Sports news article'
 sources:
   - title: 'Yahoo Sports - UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos'
     url: 'https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html'

@@ -3,9 +3,9 @@ title: 'Korea Writes Off 2.3 Trillion Won in Old Debt: Who Qualifies'
 description: 'South Korea''s Saedoyak Fund wiped out 2.3 trillion won of long-overdue debt for 153,000 people after its first ability-to-pay review. Here is how it works.'
 pubDate: 2026-11-30
 tags: ['Saedoyak Fund', 'household debt', 'debt relief', 'South Korea']
-image: '/images/blog/2026-11-30-saedoyak-fund-debt-burn.jpg'
-imageAlt: 'A South Korean 50,000 won banknote'
-imageCredit: 'Image: Bank of Korea / Wikimedia Commons'
+image: '/images/blog/2026-11-30-saedoyak-fund-debt-burn-news.jpg'
+imageAlt: 'Photo from news coverage: Korea Writes Off 2.3 Trillion Won in Old Debt: Who Qualifies'
+imageCredit: 'Photo: excerpted from a 정책브리핑 news article'
 sources:
   - title: 'Korea Policy Briefing - Saedoyak Fund burns 2.3 trillion won of debt'
     url: 'https://www.korea.kr/news/policyNewsView.do?newsId=148976774&pWise=sub&pWiseSub=C4'

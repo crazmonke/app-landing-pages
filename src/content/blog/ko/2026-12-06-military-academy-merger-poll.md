@@ -3,9 +3,9 @@ title: '사관학교 통폐합 논란 총정리, 설문 17.9%의 진실'
 description: '국군사관학교 창설안을 둘러싸고 국방부 설문의 집계 방식과 150여 개 단체의 여론조사가 맞서고 있습니다. 쟁점을 한눈에 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['사관학교', '국군사관학교', '국방부', '육사', '통폐합']
-image: '/images/blog/2026-12-06-military-academy-merger.jpg'
-imageAlt: '국군의 날 기념 퍼레이드에서 행진하는 군인들'
-imageCredit: '사진: 대한민국 국군 / CC BY-SA 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-military-academy-merger-poll-news.jpg'
+imageAlt: '사관학교 통폐합 논란 총정리, 설문 17.9%의 진실 관련 기사 사진'
+imageCredit: '사진: 뉴데일리 기사에서 발췌'
 sources:
   - title: '뉴데일리 - 사관학교 통폐합, 150여 개 단체는 왜 직접 국민 여론을 물었나'
     url: 'https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650044.html'

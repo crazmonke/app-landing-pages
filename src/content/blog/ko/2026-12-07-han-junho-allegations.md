@@ -3,9 +3,9 @@ title: '한준호 후보자 사과했지만…조종사 합격 의혹 논란 총
 description: '한준호 행안부 장관 후보자가 사과에도 불구하고 조종사 합격 발언을 둘러싼 의혹이 이어지고 있습니다. 주장과 해명, 야당 반응을 구분해 정리했습니다.'
 pubDate: 2026-12-07
 tags: ['한준호', '인사청문회', '행정안전부', '장관 후보자', '논란']
-image: '/images/blog/2026-12-07-assembly.jpg'
-imageAlt: '국회의사당 건물 앞 분수'
-imageCredit: '사진: AnbyG / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-han-junho-allegations-news.jpg'
+imageAlt: '한준호 후보자 사과했지만…조종사 합격 의혹 논란 총정리 관련 기사 사진'
+imageCredit: '사진: 서울경제 기사에서 발췌'
 sources:
   - title: '문화일보 - 한준호 “죄송” 고개 숙였지만… ‘아나운서·파일럿 합격’ 연일 거짓말 의혹'
     url: 'https://www.munhwa.com/article/11636814'

@@ -3,9 +3,9 @@ title: '정년 65세 연장 논의, 쟁점 5가지 정리'
 description: '여당이 11월 27일 정년 연장 방안을 논의합니다. 60세 정년과 연금 수급 사이의 소득 공백, 청년 일자리 우려, 기업의 부담까지 쟁점을 정리했습니다.'
 pubDate: 2026-11-27
 tags: ['정년연장', '65세', '청년고용', '노동']
-image: '/images/blog/2026-11-27-retirement-age-65.jpg'
-imageAlt: '모래가 떨어지는 모래시계'
-imageCredit: '사진: John Morgan / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-27-retirement-age-65-news.jpg'
+imageAlt: '정년 65세 연장 논의, 쟁점 5가지 정리 관련 기사 사진'
+imageCredit: '사진: MBC 뉴스 기사에서 발췌'
 sources:
   - title: 'MBC 뉴스 - 일자리 없거나 나쁘거나‥연내 입법 가능할까?'
     url: 'https://imnews.imbc.com/replay/2026/nwtoday/article/6868959_37012.html'

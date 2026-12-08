@@ -3,9 +3,9 @@ title: 'MLB Lockout Explained: Why the Salary Cap Split Baseball'
 description: 'MLB locked out its players on Dec. 2. Here is what a lockout is, what each side says about the salary cap, and why 1994 keeps coming up.'
 pubDate: 2026-12-02
 tags: ['MLB', 'lockout', 'salary cap', 'baseball']
-image: '/images/blog/2026-12-02-mlb-lockout-salary-cap.jpg'
-imageAlt: 'An empty baseball stadium'
-imageCredit: 'Photo: Geolojoey / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-mlb-lockout-salary-cap-news.jpg'
+imageAlt: 'Photo from news coverage: MLB Lockout Explained: Why the Salary Cap Split Baseball'
+imageCredit: 'Photo: excerpted from a MBC 뉴스 news article'
 sources:
   - title: 'ESPN - MLB locks out players as Manfred, union clash over salary cap'
     url: 'https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap'

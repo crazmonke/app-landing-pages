@@ -3,9 +3,9 @@ title: '두산로보틱스, LG전자 협동로봇 수백 대 수주? 이유'
 description: '두산로보틱스가 LG전자와 협동로봇 수백 대 공급을 논의 중이라는 보도가 나왔다. 확정된 것과 아닌 것을 정리했다.'
 pubDate: 2026-12-03
 tags: ['두산로보틱스', 'LG전자', '협동로봇']
-image: '/images/blog/2026-12-03-doosan-robotics-lg.jpg'
-imageAlt: '공장에서 쓰이는 협동로봇 팔'
-imageCredit: '사진: GrowSkills Robotics / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-doosan-robotics-lg-news.jpg'
+imageAlt: '두산로보틱스, LG전자 협동로봇 수백 대 수주? 이유 관련 기사 사진'
+imageCredit: '사진: zdnet.co.kr 기사에서 발췌'
 sources:
   - title: '두산로보틱스, LG전자와 협동로봇 수백대 공급 논의 (지디넷코리아)'
     url: 'https://zdnet.co.kr/view/?no=20261202134049'

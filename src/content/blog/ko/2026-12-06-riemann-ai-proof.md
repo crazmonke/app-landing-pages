@@ -3,9 +3,9 @@ title: '리만 가설, 진짜 AI가 풀었나? 수학계가 조용한 이유'
 description: '앤트로픽 수학자가 클로드와 리만 가설 증명을 찾았다고 주장했고 컴퓨터 검증은 통과했습니다. 그런데도 수학계가 샴페인을 아끼는 이유를 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['리만가설', '수학', 'AI', '클로드', '밀레니엄난제']
-image: '/images/blog/2026-12-06-riemann-ai-proof.jpg'
-imageAlt: '리만 제타 함수를 색으로 표현한 도메인 컬러링 이미지'
-imageCredit: '사진: Nschloe / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-riemann-ai-proof-news.jpg'
+imageAlt: '리만 가설, 진짜 AI가 풀었나? 수학계가 조용한 이유 관련 기사 사진'
+imageCredit: '사진: 사이언스타임즈 기사에서 발췌'
 sources:
   - title: '사이언스타임즈 - 167년 묵은 수학계 최대 난제 ‘리만 가설’, 정말 클로드가 풀었나'
     url: 'https://www.sciencetimes.co.kr/nscvrg/view/menu/248?searchCategory=220&nscvrgSn=262741'

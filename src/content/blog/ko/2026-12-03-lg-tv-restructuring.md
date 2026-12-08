@@ -3,9 +3,9 @@ title: 'LG전자 TV 사업 중국에 넘기나? 매각설 vs "사실무근" 총�
 description: 'LG전자가 BOE 등 중국 업체와 LCD TV 외주화·합작을 논의 중이라는 보도와 LG의 "사실무근" 반응이 엇갈립니다. 배경과 쟁점을 정리했습니다.'
 pubDate: 2026-12-03
 tags: ['LG전자', 'TV', 'BOE', '중국', '사업재편']
-image: '/images/blog/2026-12-03-lg-tv-restructuring.jpg'
-imageAlt: 'LG 텔레비전 리모컨'
-imageCredit: '사진: Donald Trung Quoc Don / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-lg-tv-restructuring-news.jpg'
+imageAlt: 'LG전자 TV 사업 중국에 넘기나? 매각설 vs "사실무근" 총정리 관련 기사 사진'
+imageCredit: '사진: 파이낸셜뉴스 기사에서 발췌'
 sources:
   - title: '머니투데이 - [단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다'
     url: 'https://www.mt.co.kr/industry/2026/12/03/2026120313490312921'

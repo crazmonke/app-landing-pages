@@ -3,9 +3,9 @@ title: 'Han Jun-ho Apologizes, but the "Pilot Exam" Row Keeps Growing'
 description: 'South Korea''s interior minister nominee Han Jun-ho apologized, yet questions over his pilot exam claim and other points continue. Here is who says what.'
 pubDate: 2026-12-07
 tags: ['Han Jun-ho', 'confirmation hearing', 'South Korea politics', 'minister nominee']
-image: '/images/blog/2026-12-07-assembly.jpg'
-imageAlt: 'A fountain in front of the National Assembly building in Seoul'
-imageCredit: 'Photo: AnbyG / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-han-junho-allegations-news.jpg'
+imageAlt: 'Photo from news coverage: Han Jun-ho Apologizes, but the "Pilot Exam" Row Keeps Growing'
+imageCredit: 'Photo: excerpted from a 서울경제 news article'
 sources:
   - title: 'Munhwa Ilbo - Han Jun-ho apologizes, but lie allegations continue'
     url: 'https://www.munhwa.com/article/11636814'

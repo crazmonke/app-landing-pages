@@ -3,9 +3,9 @@ title: 'Seoul''s Top Apartment Prices Post Biggest Drop in Nearly 4 Years'
 description: 'KB''s index of Korea''s 50 biggest apartment complexes fell 1.06% in November, the sharpest drop since January 2023, even as Seoul overall rose. Here is why.'
 pubDate: 2026-11-29
 tags: ['Seoul Housing', 'Apartment Prices', 'KB Real Estate', 'Jeonse']
-image: '/images/blog/2026-11-29-landmark-apartment-prices-fall.jpg'
-imageAlt: 'Apartment complexes in Jamsil, Songpa District, Seoul'
-imageCredit: 'Photo: InSapphoWeTrust / CC BY-SA 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-landmark-apartment-prices-fall-news.jpg'
+imageAlt: 'Photo from news coverage: Seoul''s Top Apartment Prices Post Biggest Drop in Nearly 4 Years'
+imageCredit: 'Photo: excerpted from a MBC 뉴스 news article'
 sources:
   - title: 'Newsis - Top 50 landmark apartments see biggest drop in 3 years 10 months (Korean)'
     url: 'https://www.newsis.com/view/NISX20261129_0003887584'

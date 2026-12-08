@@ -3,9 +3,9 @@ title: '도르트문트 2-5 대패! 프랑크푸르트전 총정리'
 description: '분데스리가 선두 도르트문트가 DFB 포칼 16강에서 프랑크푸르트에 2-5로 졌다. 득점 순서와 눈여겨볼 장면을 정리했다.'
 pubDate: 2026-12-03
 tags: ['도르트문트', '프랑크푸르트', 'DFB 포칼', '분데스리가']
-image: '/images/blog/2026-12-03-frankfurt-dortmund-pokal.jpg'
-imageAlt: '프랑크푸르트 홈구장 경기 장면'
-imageCredit: '사진: Davicilio20 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-frankfurt-dortmund-pokal-news.jpg'
+imageAlt: '도르트문트 2-5 대패! 프랑크푸르트전 총정리 관련 기사 사진'
+imageCredit: '사진: chosun.com 기사에서 발췌'
 sources:
   - title: 'Eintracht Frankfurt vs Borussia Dortmund: German DFB Pokal stats & head-to-head (BBC Sport)'
     url: 'https://www.bbc.com/sport/football/live/c6n832l9x7pyt'

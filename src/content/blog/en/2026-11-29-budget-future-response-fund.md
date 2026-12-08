@@ -3,9 +3,9 @@ title: 'Korea''s Budget Deadline and the Future Response Fund'
 description: 'With South Korea''s December 2 budget deadline near, a 162 trillion won "Future Response Fund" is the main dispute between the ruling party and opposition.'
 pubDate: 2026-11-29
 tags: ['Korea Budget', 'Future Response Fund', 'National Assembly', 'Fiscal Policy']
-image: '/images/blog/2026-11-29-budget-future-response-fund.jpg'
-imageAlt: 'The National Assembly Building in Yeouido, Seoul'
-imageCredit: 'Photo: Alain Seguin / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-budget-future-response-fund-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Budget Deadline and the Future Response Fund'
+imageCredit: 'Photo: excerpted from a 경향신문 news article'
 sources:
   - title: 'Newsis - Parties spar over budget as deadline nears (Korean)'
     url: 'https://www.newsis.com/view/NISX20261127_0003886790'

@@ -3,9 +3,9 @@ title: 'Why Samsung Electro-Mechanics MLCC Prices Rise as Demand Falls'
 description: 'Phone and appliance demand is soft, yet MLCC prices are climbing. How AI servers reshaped the market and what analysts say about Samsung Electro-Mechanics.'
 pubDate: 2026-12-04
 tags: ['Samsung Electro-Mechanics', 'MLCC', 'AI servers', 'semiconductors', 'components']
-image: '/images/blog/2026-12-04-samsung-mlcc.jpg'
-imageAlt: 'Ceramic capacitors mounted on a circuit board'
-imageCredit: 'Photo: Giovanna 27 / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-samsung-mlcc-news.jpg'
+imageAlt: 'Photo from news coverage: Why Samsung Electro-Mechanics MLCC Prices Rise as Demand Falls'
+imageCredit: 'Photo: excerpted from a 이데일리 마켓인 news article'
 sources:
   - title: 'Edaily Market In - Prices of parts rise even as appliances and phones sell poorly: AI reshapes the MLCC market'
     url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=03585046645674584'
