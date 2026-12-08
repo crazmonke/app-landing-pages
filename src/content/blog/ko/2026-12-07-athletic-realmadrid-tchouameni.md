@@ -3,9 +3,9 @@ title: '레알 마드리드 10명 1-1 무승부, 무리뉴 "존중이 없다" �
 description: '레알 마드리드가 아틀레틱 클루브와 1-1로 비겼습니다. 추아메니 퇴장은 정당했다면서도 VAR을 비판한 무리뉴 감독의 발언을 정리했습니다.'
 pubDate: 2026-12-07
 tags: ['레알 마드리드', '무리뉴', '추아메니', '라리가', 'VAR']
-image: '/images/blog/2026-12-07-athletic-realmadrid.jpg'
-imageAlt: '빌바오의 산 마메스 경기장'
-imageCredit: '사진: Zarateman / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-athletic-realmadrid-tchouameni-news.jpg'
+imageAlt: '레알 마드리드 10명 1-1 무승부, 무리뉴 "존중이 없다" 폭발 이유 관련 기사 사진'
+imageCredit: '사진: GOAL 기사에서 발췌'
 sources:
   - title: 'BBC Sport - Real Madrid frustrated as 10 men held by Athletic Club'
     url: 'https://www.bbc.com/sport/football/live/c60rk9vvqnert'

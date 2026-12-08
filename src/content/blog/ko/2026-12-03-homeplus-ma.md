@@ -3,9 +3,9 @@ title: '홈플러스 전 점포 영업 중단, 인수 가능성은? 핵심 쟁�
 description: '홈플러스가 지난달 27일부터 대형마트 영업을 멈춘 가운데 M&A 실사가 이달 시작됩니다. 인수 후보, 가격 격차, 채권단 변수를 정리했습니다.'
 pubDate: 2026-12-03
 tags: ['홈플러스', '기업회생', 'M&A', '대형마트', '더와이즈그룹']
-image: '/images/blog/2026-12-03-homeplus-ma.jpg'
-imageAlt: '홈플러스 동대문점 외관'
-imageCredit: '사진: LERK / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-homeplus-ma-news.jpg'
+imageAlt: '홈플러스 전 점포 영업 중단, 인수 가능성은? 핵심 쟁점 총정리 관련 기사 사진'
+imageCredit: '사진: 매일경제(연합뉴스) 기사에서 발췌'
 sources:
   - title: '매일경제(연합뉴스) - 홈플러스, 이달 M&A 실사 전망…가격차·자금력에 성사 ''미지수'''
     url: 'https://stock.mk.co.kr/news/view/1210848'

@@ -3,9 +3,9 @@ title: 'Korea''s Property Tax Reform: Residents vs Non-Residents'
 description: 'A Korean parliamentary committee passed a higher property tax exemption for owner-occupiers and ended the holding-period deduction. What changes, who is affected, and what is next.'
 pubDate: 2026-12-01
 tags: ['Korea Property Tax', 'Comprehensive Real Estate Tax', 'Housing', 'Seoul']
-image: '/images/blog/2026-12-01-jongbuse-non-resident-reform.jpg'
-imageAlt: 'Apartment buildings in Nowon-gu, Seoul'
-imageCredit: 'Photo: Ox1997cow / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-jongbuse-non-resident-reform-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Property Tax Reform: Residents vs Non-Residents'
+imageCredit: 'Photo: excerpted from a 동아일보 news article'
 sources:
   - title: '동아일보 - 종부세 ‘비거주 차등’ 정부안대로… 장특공 보유공제 폐지'
     url: 'https://www.donga.com/news/Politics/article/all/20261201/135118610/2'

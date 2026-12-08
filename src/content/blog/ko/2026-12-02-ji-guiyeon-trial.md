@@ -3,9 +3,9 @@ title: '지귀연 판사 첫 재판, "공수처에 기소권 없다" 쟁점 총�
 description: '술접대 의혹으로 기소된 지귀연 부장판사의 첫 공판준비기일이 열렸습니다. 공수처 기소권, 100만원 기준, 2024년 방문 기록 공방을 양측 주장 중심으로 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['지귀연', '청탁금지법', '공수처', '재판']
-image: '/images/blog/2026-12-02-ji-guiyeon-trial.jpg'
-imageAlt: '법정의 나무 재판 망치'
-imageCredit: '사진: Joe Gratz / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-ji-guiyeon-trial-news.jpg'
+imageAlt: '지귀연 판사 첫 재판, "공수처에 기소권 없다" 쟁점 총정리 관련 기사 사진'
+imageCredit: '사진: 법률신문 기사에서 발췌'
 sources:
   - title: 'MBC 뉴스 - ''술접대 의혹'' 지귀연 판사 측, 첫 재판서 "공수처 기소권 없어" 주장'
     url: 'https://imnews.imbc.com/news/2026/society/article/6870364_36918.html'

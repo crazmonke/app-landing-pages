@@ -3,9 +3,9 @@ title: 'Hyundai E&C Signs Record 5.5 Trillion Won Apgujeong Deal'
 description: 'Hyundai E&C signed a 5.55 trillion won contract to rebuild Apgujeong Zone 3 in Seoul, reported as the largest single urban redevelopment deal in Korea.'
 pubDate: 2026-12-05
 tags: ['Hyundai E&C', 'Apgujeong', 'redevelopment', 'Seoul real estate', 'construction']
-image: '/images/blog/2026-12-05-hyundai-apgujeong3.jpg'
-imageAlt: 'Apartment complexes in Apgujeong, Seoul'
-imageCredit: 'Photo: H. Y. Shin 000 / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-hyundai-apgujeong3-news.jpg'
+imageAlt: 'Photo from news coverage: Hyundai E&C Signs Record 5.5 Trillion Won Apgujeong Deal'
+imageCredit: 'Photo: excerpted from a 머니투데이 news article'
 sources:
   - title: 'Money Today - Hyundai E&C signs 5.5 trillion won Apgujeong Zone 3 contract, a record'
     url: 'https://www.mt.co.kr/estate/2026/12/04/2026120415095217627'

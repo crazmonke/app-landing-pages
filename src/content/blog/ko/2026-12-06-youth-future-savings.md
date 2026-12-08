@@ -3,9 +3,9 @@ title: '청년미래적금 3차 모집, 소득 상한 없어진다는데 뭐가 
 description: '청년미래적금 2차 모집에 41만 4천 명이 가입했습니다. 내년 1분기 3차 모집부터 소득 상한 폐지, 정부기여금 인상 등 달라지는 점을 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['청년미래적금', '적금', '청년도약계좌', '금융위원회', '정부기여금']
-image: '/images/blog/2026-12-06-youth-future-savings.jpg'
-imageAlt: '대한민국 1만 원권 지폐'
-imageCredit: '이미지: 한국은행 / 대한민국 통화 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-youth-future-savings-news.jpg'
+imageAlt: '청년미래적금 3차 모집, 소득 상한 없어진다는데 뭐가 달라지나 관련 기사 사진'
+imageCredit: '사진: MBC 뉴스 기사에서 발췌'
 sources:
   - title: 'MBC 뉴스 - 청년미래적금 2차 모집 41만 명 가입, 내년 1분기 3차 모집'
     url: 'https://imnews.imbc.com/news/2026/econo/article/6870744_36932.html'

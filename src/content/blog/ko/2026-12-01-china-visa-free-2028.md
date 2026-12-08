@@ -3,9 +3,9 @@ title: '중국 무비자 2028년까지 연장, 한국도 포함?'
 description: '중국이 49개국 대상 일방적 비자 면제를 2028년 12월 31일까지 연장한다고 발표했습니다. 확인된 내용과 한국인 적용 여부, 아직 불분명한 부분을 정리했습니다.'
 pubDate: 2026-12-01
 tags: ['중국 무비자', '중국 여행', '비자 면제', '한중 관계']
-image: '/images/blog/2026-12-01-china-visa-free-2028.jpg'
-imageAlt: '상하이 와이탄에서 본 푸둥 스카이라인'
-imageCredit: '사진: pxfuel 게시 이미지 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-china-visa-free-2028-news.jpg'
+imageAlt: '중국 무비자 2028년까지 연장, 한국도 포함? 관련 기사 사진'
+imageCredit: '사진: 브릿지경제 기사에서 발췌'
 sources:
   - title: 'Xinhua - China decides to extend visa-free policy for 49 countries'
     url: 'https://english.news.cn/20261201/dca2973f28344c819ce6c1a6029da55c/c.html'

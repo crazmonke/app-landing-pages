@@ -3,9 +3,9 @@ title: '무빈소 장례 4년 새 60% 늘었다, 왜 다들 미리 정할까'
 description: '빈소 없는 장례가 4년 새 60% 늘었습니다. 71.8%가 본인 장례를 무빈소로 원한다는 조사, 유언대용신탁 5배 성장, 상조 가입 시 확인할 점을 정리했습니다.'
 pubDate: 2026-12-04
 tags: ['무빈소 장례', '장례', '유언대용신탁', '상조', '고령화']
-image: '/images/blog/2026-12-04-mubinso-funeral.jpg'
-imageAlt: '국화꽃'
-imageCredit: '사진: Yellow.Cat / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-04-mubinso-funeral-news.jpg'
+imageAlt: '무빈소 장례 4년 새 60% 늘었다, 왜 다들 미리 정할까 관련 기사 사진'
+imageCredit: '사진: KBS 뉴스 기사에서 발췌'
 sources:
   - title: '세계일보 - 이제 ‘빈소 없는 장례’ 미리 정한다…무빈소 장례 4년 새 60% 늘어'
     url: 'https://www.segye.com/newsView/20261128504437'

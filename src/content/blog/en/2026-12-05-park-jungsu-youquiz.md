@@ -3,9 +3,9 @@ title: 'Did Actress Park Jung-soo Gift a 23 Billion Won Building? She Replies'
 description: 'Veteran Korean actress Park Jung-soo denied rumors that she gave her partner a 23 billion won building. Plus her banter with Kim Yong-gun on a new tvN show.'
 pubDate: 2026-12-05
 tags: ['Park Jung-soo', 'Kim Yong-gun', 'You Quiz', 'Na Young-seok', 'K-variety']
-image: '/images/blog/2026-12-05-park-jungsu-youquiz.jpg'
-imageAlt: 'Television camera in a broadcast studio'
-imageCredit: '사진: ArildV / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-park-jungsu-youquiz-news.jpg'
+imageAlt: 'Photo from news coverage: Did Actress Park Jung-soo Gift a 23 Billion Won Building? She Replies'
+imageCredit: 'Photo: excerpted from a 머니투데이 news article'
 sources:
   - title: '뉴시스 - 박정수, ‘정경호 父’ 정을영에 ‘230억대 건물 선물’ 입 열었다'
     url: 'https://www.newsis.com/view/NISX20261203_0003893370'

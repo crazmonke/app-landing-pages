@@ -3,9 +3,9 @@ title: 'South Korea''s Push to Raise Retirement Age to 65, Explained'
 description: 'The ruling party is discussing raising the legal retirement age from 60 to 65. Here are the income gap, youth-jobs worries and corporate concerns behind the debate.'
 pubDate: 2026-11-27
 tags: ['retirement age', 'South Korea', 'youth employment', 'labor']
-image: '/images/blog/2026-11-27-retirement-age-65.jpg'
-imageAlt: 'An hourglass with falling sand'
-imageCredit: 'Photo: John Morgan / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-27-retirement-age-65-news.jpg'
+imageAlt: 'Photo from news coverage: South Korea''s Push to Raise Retirement Age to 65, Explained'
+imageCredit: 'Photo: excerpted from a MBC 뉴스 news article'
 sources:
   - title: 'MBC News - Is legislation possible this year?'
     url: 'https://imnews.imbc.com/replay/2026/nwtoday/article/6868959_37012.html'

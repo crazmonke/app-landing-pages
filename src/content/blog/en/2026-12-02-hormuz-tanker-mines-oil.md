@@ -3,9 +3,9 @@ title: 'Hormuz Tanker Mine Claims Push Oil Up Nearly 5%'
 description: 'Oil jumped almost 5% after Iran''s Revolutionary Guard said three tankers hit mines in the Strait of Hormuz. What is confirmed, what is only claimed.'
 pubDate: 2026-12-02
 tags: ['Strait of Hormuz', 'oil prices', 'Iran', 'tankers']
-image: '/images/blog/2026-12-02-hormuz-tanker-mines-oil.jpg'
-imageAlt: 'An oil tanker at sea'
-imageCredit: 'Photo: Jon Olav Eikenes / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-hormuz-tanker-mines-oil-news.jpg'
+imageAlt: 'Photo from news coverage: Hormuz Tanker Mine Claims Push Oil Up Nearly 5%'
+imageCredit: 'Photo: excerpted from a MBC 뉴스 news article'
 sources:
   - title: 'MBC News - Oil jumps nearly 5% as tankers in Hormuz hit by mines'
     url: 'https://imnews.imbc.com/news/2026/world/article/6870190_36925.html'

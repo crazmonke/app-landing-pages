@@ -3,9 +3,9 @@ title: '전북, 인천에 극장골 2-1…K리그1 최종 순위 총정리'
 description: '전북이 K리그1 최종전에서 인천에 후반 추가시간 결승골로 2-1 역전승했습니다. 인천은 ACL 도전을 접었고, 최종 순위는 득점 1골 차로 갈렸습니다.'
 pubDate: 2026-12-07
 tags: ['전북 현대', '인천 유나이티드', 'K리그1', '윤정환', '최종전']
-image: '/images/blog/2026-12-07-jeonbuk-incheon.jpg'
-imageAlt: '전주월드컵경기장 외관'
-imageCredit: '사진: Haena96 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-jeonbuk-incheon-finale-news.jpg'
+imageAlt: '전북, 인천에 극장골 2-1…K리그1 최종 순위 총정리 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '인천일보 - 인천유나이티드, 최종전서 전북에 1대 2 석패…3년 만의 아시아 무대 도전 접어'
     url: 'https://www.incheonilbo.com/news/articleView.html?idxno=1338672'

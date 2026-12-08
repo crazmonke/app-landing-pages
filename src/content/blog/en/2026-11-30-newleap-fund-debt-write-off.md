@@ -3,9 +3,9 @@ title: 'South Korea Wipes Out ₩2.3T in Long-Overdue Debt'
 description: 'Korea''s Financial Services Commission released the first means test results for its Saedoyak Fund: 153,000 borrowers will have ₩2.3 trillion of old debt erased. Here is how it works.'
 pubDate: 2026-11-30
 tags: ['Korea', 'household debt', 'Saedoyak Fund', 'debt relief']
-image: '/images/blog/2026-11-30-newleap-fund-debt-write-off.jpg'
-imageAlt: 'Skyline of high-rise buildings in downtown Seoul'
-imageCredit: 'Photo: Piotrus / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-newleap-fund-debt-write-off-news.jpg'
+imageAlt: 'Photo from news coverage: South Korea Wipes Out ₩2.3T in Long-Overdue Debt'
+imageCredit: 'Photo: excerpted from a 대한민국 정책브리핑 news article'
 sources:
   - title: 'Korea Policy Briefing - Saedoyak Fund to cancel ₩2.3 trillion in debt for 153,000 people'
     url: 'https://www.korea.kr/news/policyNewsView.do?newsId=148976774'

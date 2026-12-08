@@ -3,9 +3,9 @@ title: 'Kim Yeon-koung''s Wonder Dogs Face a Pro Powerhouse: Win No. 5?'
 description: 'On MBC''s The Wonder Coach 2, volleyball legend Kim Yeon-koung''s team rides a four-game streak into a showdown with V League power Hyundai E&C on Dec. 6.'
 pubDate: 2026-12-03
 tags: ['Kim Yeon-koung', 'The Wonder Coach', 'volleyball', 'Hyundai E&C', 'K-variety']
-image: '/images/blog/2026-12-03-kim-yeonkoung-wonderdogs.jpg'
-imageAlt: 'Women''s volleyball players during a match'
-imageCredit: 'Photo: Olos88 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-kim-yeonkoung-wonderdogs-news.jpg'
+imageAlt: 'Photo from news coverage: Kim Yeon-koung''s Wonder Dogs Face a Pro Powerhouse: Win No. 5?'
+imageCredit: 'Photo: excerpted from a Chosunbiz news article'
 sources:
   - title: 'Chosunbiz - Kim Yeon-koung’s Wonderdogs face V League powerhouse Hyundai Engineering & Construction'
     url: 'https://biz.chosun.com/en/en-entertainment/2026/12/03/GXO7HZTHMRGCVDNRRJC7LVLWK4/'

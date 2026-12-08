@@ -3,9 +3,9 @@ title: '예산안 처리 시한 임박, 미래대응기금이란?'
 description: '내년도 예산안 법정 시한(12월 2일)을 앞두고 162조 원 규모 미래대응기금이 최대 쟁점입니다. 기금이 무엇인지, 여야가 무엇을 두고 다투는지 정리했습니다.'
 pubDate: 2026-11-29
 tags: ['예산안', '미래대응기금', '국회', '재정']
-image: '/images/blog/2026-11-29-budget-future-response-fund.jpg'
-imageAlt: '서울 여의도의 국회의사당'
-imageCredit: '사진: Alain Seguin / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-budget-future-response-fund-news.jpg'
+imageAlt: '예산안 처리 시한 임박, 미래대응기금이란? 관련 기사 사진'
+imageCredit: '사진: 경향신문 기사에서 발췌'
 sources:
   - title: '뉴시스 - 與野, 예산 공방 고조…"법정시한 내 처리" "미래기금 삭감"'
     url: 'https://www.newsis.com/view/NISX20261127_0003886790'

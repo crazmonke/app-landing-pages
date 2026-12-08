@@ -3,9 +3,9 @@ title: 'Samsung and LG Humanoid Robots Headed to CES 2027'
 description: 'Samsung will reportedly unveil its first humanoid and LG a bipedal CLOiD at CES 2027. What has been reported, and what remains unconfirmed.'
 pubDate: 2026-12-02
 tags: ['humanoid robots', 'CES 2027', 'Samsung', 'LG']
-image: '/images/blog/2026-12-02-humanoid-robot-ces-2027.jpg'
-imageAlt: 'A humanoid robot standing in an exhibition hall'
-imageCredit: 'Photo: Sven Volkens / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-humanoid-robot-ces-2027-news.jpg'
+imageAlt: 'Photo from news coverage: Samsung and LG Humanoid Robots Headed to CES 2027'
+imageCredit: 'Photo: excerpted from a 머니투데이 news article'
 sources:
   - title: 'Money Today - LG''s two-legged bot vs Samsung''s dexterous bot at CES 2027'
     url: 'https://www.mt.co.kr/industry/2026/12/02/2026120119561134645'

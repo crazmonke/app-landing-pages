@@ -3,9 +3,9 @@ title: '삼성SDI 소듐 배터리 수명 18배, 무엇이 달라졌나'
 description: '삼성SDI가 무음극 소듐 메탈 배터리의 수명을 약 18배 늘리는 코팅 기술을 논문으로 발표했습니다. 기술 원리와 한계, 아직 확인되지 않은 부분을 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['삼성SDI', '소듐 배터리', '나트륨 전지', '2차전지']
-image: '/images/blog/2026-12-02-samsung-sdi-sodium-battery.jpg'
-imageAlt: '리튬이온 배터리 셀 18650과 21700의 크기 비교'
-imageCredit: '사진: Sevenethics / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-samsung-sdi-sodium-battery-news.jpg'
+imageAlt: '삼성SDI 소듐 배터리 수명 18배, 무엇이 달라졌나 관련 기사 사진'
+imageCredit: '사진: 전기신문 기사에서 발췌'
 sources:
   - title: '전기신문 - 삼성SDI, 소듐 배터리 수명 연장 기술 개발'
     url: 'https://www.electimes.com/news/articleView.html?idxno=375538'

@@ -3,9 +3,9 @@ title: '종부세 고지서 급증, 누가 얼마나 내나'
 description: '올해 종합부동산세 고지 결과를 보면 납부자의 7%가 세액의 절반을 부담합니다. 공시가격 상승 배경과 내년 개편안이 세 부담을 어떻게 바꾸는지 정리했습니다.'
 pubDate: 2026-11-29
 tags: ['종부세', '종합부동산세', '공시가격', '부동산세제']
-image: '/images/blog/2026-11-29-jongbuse-bill-surge.jpg'
-imageAlt: '서울 강남구 대치동의 아파트 단지'
-imageCredit: '사진: kallerna / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-jongbuse-bill-surge-news.jpg'
+imageAlt: '종부세 고지서 급증, 누가 얼마나 내나 관련 기사 사진'
+imageCredit: '사진: 연합인포맥스 기사에서 발췌'
 sources:
   - title: '한국경제 - "집값 내가 올렸냐?"…3700만원 찍힌 고지서에 ''부글부글'''
     url: 'https://www.hankyung.com/article/202611296957i'

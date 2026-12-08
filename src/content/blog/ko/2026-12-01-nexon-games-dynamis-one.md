@@ -3,9 +3,9 @@ title: '넥슨게임즈 vs 디나미스원, 무엇이 쟁점인가'
 description: '넥슨게임즈가 12월 1일 사내 공지로 디나미스원 관련 포렌식 증거 일부를 공개했습니다. 사건의 배경과 양측 입장, 아직 확인되지 않은 부분을 정리했습니다.'
 pubDate: 2026-12-01
 tags: ['디나미스원', '넥슨게임즈', '블루 아카이브', '프로젝트 KV']
-image: '/images/blog/2026-12-01-nexon-games-dynamis-one.jpg'
-imageAlt: '모던한 작업 공간의 책상 위 컴퓨터 키보드'
-imageCredit: '사진: Shixart1985 / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-nexon-games-dynamis-one-news.jpg'
+imageAlt: '넥슨게임즈 vs 디나미스원, 무엇이 쟁점인가 관련 기사 사진'
+imageCredit: '사진: 인벤 기사에서 발췌'
 sources:
   - title: '글로벌E - 넥슨게임즈 "디나미스원, 내부 자료 무단 도용 확인···책임 물을 것"'
     url: 'https://www.globale.co.kr/news/articleView.html?idxno=41965'

@@ -3,9 +3,9 @@ title: '셰필드 유나이티드 1-1 웨스트햄, 논란의 골 두 개 총정
 description: '챔피언십 셰필드 유나이티드와 웨스트햄이 1-1로 비겼습니다. 오프사이드 의혹 골, 핸드볼 의혹 동점골, 퇴장까지 논란 장면을 정리했습니다.'
 pubDate: 2026-12-05
 tags: ['챔피언십', '셰필드 유나이티드', '웨스트햄', '잉글랜드 축구', 'VAR']
-image: '/images/blog/2026-12-05-sheffield-westham.jpg'
-imageAlt: '셰필드 유나이티드의 홈구장 브라몰 레인'
-imageCredit: '사진: Arne Müseler / CC BY-SA 3.0 de (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-sheffield-westham-news.jpg'
+imageAlt: '셰필드 유나이티드 1-1 웨스트햄, 논란의 골 두 개 총정리 관련 기사 사진'
+imageCredit: '사진: Sky Sports 기사에서 발췌'
 sources:
   - title: 'Sky Sports - Sheffield United 1-1 West Ham: contentious goals in draw at Bramall Lane'
     url: 'https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham'

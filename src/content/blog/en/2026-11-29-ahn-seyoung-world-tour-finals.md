@@ -3,9 +3,9 @@ title: 'An Se-young Chases a 12th Title at BWF Finals'
 description: 'World No. 1 An Se-young enters the BWF World Tour Finals in Hangzhou as the second seed, with a record 12th title and a 60-match winning streak in reach.'
 pubDate: 2026-11-29
 tags: ['An Se-young', 'Badminton', 'BWF', 'World Tour Finals']
-image: '/images/blog/2026-11-29-ahn-seyoung-world-tour-finals.jpg'
-imageAlt: 'A player competing in a women''s singles badminton match'
-imageCredit: 'Photo: Wikisquack / CC BY 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-29-ahn-seyoung-world-tour-finals-news.jpg'
+imageAlt: 'Photo from news coverage: An Se-young Chases a 12th Title at BWF Finals'
+imageCredit: 'Photo: excerpted from a 머니투데이 news article'
 sources:
   - title: 'Sports Chosun - An Se-young eyes unprecedented 12th title (Korean)'
     url: 'https://www.sportschosun.com/sports-news/2026-11-27/202611270100170550015746'

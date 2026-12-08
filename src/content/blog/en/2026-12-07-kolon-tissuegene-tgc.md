@@ -3,9 +3,9 @@ title: 'Kolon TissueGene''s TG-C Fails a Second US Phase 3: Why'
 description: 'Kolon TissueGene''s knee osteoarthritis drug TG-C, formerly Invossa in Korea, missed its primary endpoint again. Here are the numbers, the company''s post-hoc claim and what comes next.'
 pubDate: 2026-12-07
 tags: ['Kolon TissueGene', 'TG-C', 'Invossa', 'Phase 3', 'osteoarthritis']
-image: '/images/blog/2026-12-07-kolon.jpg'
-imageAlt: 'A medicine bottle and tablet'
-imageCredit: 'Photo: Yinan Chen / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-07-kolon-tissuegene-tgc-news.jpg'
+imageAlt: 'Photo from news coverage: Kolon TissueGene''s TG-C Fails a Second US Phase 3: Why'
+imageCredit: 'Photo: excerpted from a 경향신문 news article'
 sources:
   - title: 'Etoday - Kolon TissueGene TG-C fails second US Phase 3'
     url: 'https://www.etoday.co.kr/news/view/2657908'

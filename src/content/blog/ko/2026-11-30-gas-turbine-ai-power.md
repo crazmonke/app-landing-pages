@@ -3,9 +3,9 @@ title: '가스터빈 공급난, AI 데이터센터와 두산에너빌리티'
 description: 'AI 데이터센터 전력 수요로 가스터빈 납기가 5~6년까지 늘었다. 지난달 대미 수출 6,500만 달러가 찍힌 배경과 공급난의 구조를 정리했다.'
 pubDate: 2026-11-30
 tags: ['가스터빈', 'AI 데이터센터', '두산에너빌리티', '전력']
-image: '/images/blog/2026-11-30-gas-turbine-ai-power.jpg'
-imageAlt: '가스터빈 발전소 전경'
-imageCredit: '사진: Pro-Per Energy Services / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-gas-turbine-ai-power-news.jpg'
+imageAlt: '가스터빈 공급난, AI 데이터센터와 두산에너빌리티 관련 기사 사진'
+imageCredit: '사진: turbomachinerymag.com 기사에서 발췌'
 sources:
   - title: '한국경제 - AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다'
     url: 'https://www.hankyung.com/article/2026112972701'

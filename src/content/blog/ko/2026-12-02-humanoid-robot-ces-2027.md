@@ -3,9 +3,9 @@ title: 'CES 2027 휴머노이드, 삼성과 LG는 무엇을 내놓나'
 description: '삼성전자가 내년 CES에서 첫 휴머노이드를, LG전자가 두 발로 걷는 클로이드를 공개할 것으로 알려졌습니다. 보도된 내용과 아직 확인되지 않은 부분을 정리했습니다.'
 pubDate: 2026-12-02
 tags: ['휴머노이드 로봇', 'CES 2027', '삼성전자', 'LG전자']
-image: '/images/blog/2026-12-02-humanoid-robot-ces-2027.jpg'
-imageAlt: '전시장에 서 있는 휴머노이드 로봇'
-imageCredit: '사진: Sven Volkens / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-02-humanoid-robot-ces-2027-news.jpg'
+imageAlt: 'CES 2027 휴머노이드, 삼성과 LG는 무엇을 내놓나 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '머니투데이 - 두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁'
     url: 'https://www.mt.co.kr/industry/2026/12/02/2026120119561134645'

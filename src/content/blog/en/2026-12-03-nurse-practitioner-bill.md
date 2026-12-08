@@ -3,9 +3,9 @@ title: 'Korea''s Dedicated-Nurse Bill: Why Nurses Are Split'
 description: 'Korea''s nursing association wants a new "dedicated nurse" qualification in law. Some in nursing warn it is too broad.'
 pubDate: 2026-12-03
 tags: ['nurses', 'Nursing Act', 'healthcare policy']
-image: '/images/blog/2026-12-03-nurse-practitioner-bill.jpg'
-imageAlt: 'A nurse working in a hospital'
-imageCredit: 'Photo: Bualong Sebulke / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-nurse-practitioner-bill-news.jpg'
+imageAlt: 'Photo from news coverage: Korea''s Dedicated-Nurse Bill: Why Nurses Are Split'
+imageCredit: 'Photo: excerpted from a news1.kr news article'
 sources:
   - title: '"전담간호사 법제화 시급"…간호법 개정 국회촉구 (Newsis)'
     url: 'https://www.newsis.com/view/NISX20261201_0003891077'

@@ -3,9 +3,9 @@ title: '정유미 검사장 2심도 승소, 법원은 왜 "위법"이라 했나'
 description: '대장동 항소 포기를 비판한 뒤 대전고검 검사로 발령 난 정유미 검사가 인사명령 취소 소송 2심에서도 승소했습니다. 법원 판단과 남은 쟁점을 정리했습니다.'
 pubDate: 2026-12-03
 tags: ['정유미', '항소', '대장동', '법무부', '인사명령']
-image: '/images/blog/2026-12-03-jung-yumi-appeal.jpg'
-imageAlt: '법정의 재판 망치'
-imageCredit: '사진: U.S. Air Force / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-jung-yumi-appeal-news.jpg'
+imageAlt: '정유미 검사장 2심도 승소, 법원은 왜 "위법"이라 했나 관련 기사 사진'
+imageCredit: '사진: MBC 뉴스 기사에서 발췌'
 sources:
   - title: '한겨레 - ‘대장동 항소 포기’ 비판한 정유미 검사…‘부당 인사’ 소송 2심도 승소'
     url: 'https://www.hani.co.kr/arti/society/society_general/1290406.html'

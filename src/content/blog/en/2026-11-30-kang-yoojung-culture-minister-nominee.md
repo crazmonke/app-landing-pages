@@ -3,9 +3,9 @@ title: 'Culture Minister Nominee Kang Yoo-jung: Assets and Complaint'
 description: 'Facts on South Korea''s culture minister nominee Kang Yoo-jung: her asset disclosure, a police complaint over leftover donations paid to aides, and industry reaction.'
 pubDate: 2026-11-30
 tags: ['Kang Yoo-jung', 'culture minister', 'confirmation hearing', 'South Korea']
-image: '/images/blog/2026-11-30-kang-yoojung-culture-minister-nominee.jpg'
-imageAlt: 'The Ministry of Culture, Sports and Tourism building'
-imageCredit: 'Photo: Minseong Kim, CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-kang-yoojung-culture-minister-nominee-news.jpg'
+imageAlt: 'Photo from news coverage: Culture Minister Nominee Kang Yoo-jung: Assets and Complaint'
+imageCredit: 'Photo: excerpted from a 문화일보 news article'
 sources:
   - title: 'Munhwa Ilbo - Complaint over farewell payments from political donations'
     url: 'https://www.munhwa.com/article/11635145'

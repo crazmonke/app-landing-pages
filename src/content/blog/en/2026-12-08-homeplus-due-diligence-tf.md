@@ -3,9 +3,9 @@ title: 'Homeplus Buyout Talks: Due Diligence Could Start This Week'
 description: 'A consortium led by The Wise Group may begin due diligence on Korea''s shuttered Homeplus supermarkets as soon as December 9. Here is what is on the table.'
 pubDate: 2026-12-08
 tags: ['Homeplus', 'M&A', 'retail', 'Korea', 'The Wise Group']
-image: '/images/blog/2026-12-08-homeplus.jpg'
-imageAlt: 'A woman shopping for groceries'
-imageCredit: 'Photo: Bill Branson / Public domain (Wikimedia Commons)'
+image: '/images/blog/2026-12-08-homeplus-due-diligence-tf-news.jpg'
+imageAlt: 'Photo from news coverage: Homeplus Buyout Talks: Due Diligence Could Start This Week'
+imageCredit: 'Photo: excerpted from a YTN news article'
 sources:
   - title: 'YTN - The Wise Group to start Homeplus due diligence as early as the 9th'
     url: 'https://www.ytn.co.kr/_ln/0102_202612072323555340'

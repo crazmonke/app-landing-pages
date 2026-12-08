@@ -3,9 +3,9 @@ title: '신인감독 김연경2 필승 원더독스, 현대건설 상대로 5연
 description: '신인감독 김연경2에서 4연승을 달린 필승 원더독스가 6일 방송되는 9회에서 프로 강호 현대건설과 맞붙습니다. 관전 포인트를 정리했습니다.'
 pubDate: 2026-12-03
 tags: ['신인감독 김연경', '김연경', '필승 원더독스', '현대건설', '배구']
-image: '/images/blog/2026-12-03-kim-yeonkoung-wonderdogs.jpg'
-imageAlt: '여자 배구 경기에서 공격하는 선수들'
-imageCredit: '사진: Olos88 / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-kim-yeonkoung-wonderdogs-news.jpg'
+imageAlt: '신인감독 김연경2 필승 원더독스, 현대건설 상대로 5연승 가능할까? 관련 기사 사진'
+imageCredit: '사진: Chosunbiz 기사에서 발췌'
 sources:
   - title: 'Chosunbiz - Kim Yeon-koung’s Wonderdogs face V League powerhouse Hyundai Engineering & Construction'
     url: 'https://biz.chosun.com/en/en-entertainment/2026/12/03/GXO7HZTHMRGCVDNRRJC7LVLWK4/'

@@ -3,9 +3,9 @@ title: '런닝맨 원희·나연·채령 출격, 오늘 뭐가 터질까?'
 description: '6일 SBS 런닝맨에 트와이스 나연, 있지 채령, 아일릿 원희가 출연합니다. 댄스 미션과 추리 레이스 관전 포인트를 정리했습니다.'
 pubDate: 2026-12-06
 tags: ['런닝맨', '원희', '나연', '채령', '아일릿']
-image: '/images/blog/2026-12-06-runningman-girlgroup.jpg'
-imageAlt: '방송 스튜디오의 텔레비전 카메라'
-imageCredit: '사진: ArildV / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-runningman-nayeon-chaeryeong-wonhee-news.jpg'
+imageAlt: '런닝맨 원희·나연·채령 출격, 오늘 뭐가 터질까? 관련 기사 사진'
+imageCredit: '사진: 국제뉴스 기사에서 발췌'
 sources:
   - title: '국제뉴스 - 트와이스 나연·있지 채령·아일릿 원희 ''런닝맨'' 총출동'
     url: 'https://www.gukjenews.com/news/articleView.html?idxno=3773671'

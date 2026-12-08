@@ -3,9 +3,9 @@ title: 'Homeplus Stores Are Shut: Can the Retailer Be Sold?'
 description: 'Korean retailer Homeplus halted hypermarket operations on Nov. 27. Due diligence on a possible sale starts this month, but price gaps and funding doubts remain.'
 pubDate: 2026-12-03
 tags: ['Homeplus', 'rehabilitation', 'M&A', 'retail', 'Korea']
-image: '/images/blog/2026-12-03-homeplus-ma.jpg'
-imageAlt: 'Exterior of a Homeplus store in Seoul'
-imageCredit: 'Photo: LERK / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-03-homeplus-ma-news.jpg'
+imageAlt: 'Photo from news coverage: Homeplus Stores Are Shut: Can the Retailer Be Sold?'
+imageCredit: 'Photo: excerpted from a 매일경제(연합뉴스) news article'
 sources:
   - title: 'Maeil Business (Yonhap) - Homeplus M&A due diligence expected this month, deal uncertain'
     url: 'https://stock.mk.co.kr/news/view/1210848'

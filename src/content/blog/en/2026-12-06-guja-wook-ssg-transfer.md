@@ -3,9 +3,9 @@ title: 'Why Koo Ja-wook''s Record 30.8B Won Move to SSG Stunned Korea'
 description: 'Samsung Lions captain Koo Ja-wook signed with SSG Landers for up to 30.8 billion won over eight years. Here is the deal, the compensation and the backlash.'
 pubDate: 2026-12-06
 tags: ['Koo Ja-wook', 'SSG Landers', 'Samsung Lions', 'KBO', 'free agency']
-image: '/images/blog/2026-12-06-guja-wook-ssg.jpg'
-imageAlt: 'A baseball stadium in Daegu, South Korea'
-imageCredit: 'Photo: 0xb200a9e8b2c / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-guja-wook-ssg-transfer-news.jpg'
+imageAlt: 'Photo from news coverage: Why Koo Ja-wook''s Record 30.8B Won Move to SSG Stunned Korea'
+imageCredit: 'Photo: excerpted from a 머니투데이(OSEN) news article'
 sources:
   - title: 'Money Today (OSEN) - Koo Ja-wook fallout: will SSG''s unprotected list lure Samsung?'
     url: 'https://www.mt.co.kr/sports/2026/12/06/202612051738772777O'

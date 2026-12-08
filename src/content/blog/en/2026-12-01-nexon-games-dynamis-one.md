@@ -3,9 +3,9 @@ title: 'Nexon Games vs Dynamis One: What the Dispute Is About'
 description: 'Nexon Games released part of its forensic evidence against Dynamis One on Dec. 1. Here is the background, what each side says, and what remains unconfirmed.'
 pubDate: 2026-12-01
 tags: ['Dynamis One', 'Nexon Games', 'Blue Archive', 'Project KV']
-image: '/images/blog/2026-12-01-nexon-games-dynamis-one.jpg'
-imageAlt: 'Computer keyboard on a desk in a modern workspace'
-imageCredit: 'Photo: Shixart1985 / CC BY 2.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-01-nexon-games-dynamis-one-news.jpg'
+imageAlt: 'Photo from news coverage: Nexon Games vs Dynamis One: What the Dispute Is About'
+imageCredit: 'Photo: excerpted from a 인벤 news article'
 sources:
   - title: 'Global E - Nexon Games says Dynamis One misused internal materials'
     url: 'https://www.globale.co.kr/news/articleView.html?idxno=41965'

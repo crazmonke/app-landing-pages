@@ -3,9 +3,9 @@ title: '박정수 230억 건물 선물설, 진짜일까? 직접 해명'
 description: '배우 박정수가 유퀴즈에서 정을영 PD에게 건물을 선물했다는 소문을 해명했습니다. 그냥사람친구 속 김용건과의 입담도 정리했습니다.'
 pubDate: 2026-12-05
 tags: ['박정수', '김용건', '유퀴즈', '그냥사람친구', '나영석']
-image: '/images/blog/2026-12-05-park-jungsu-youquiz.jpg'
-imageAlt: '방송 스튜디오의 텔레비전 카메라'
-imageCredit: '사진: ArildV / CC BY-SA 3.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-park-jungsu-youquiz-news.jpg'
+imageAlt: '박정수 230억 건물 선물설, 진짜일까? 직접 해명 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '뉴시스 - 박정수, ‘정경호 父’ 정을영에 ‘230억대 건물 선물’ 입 열었다'
     url: 'https://www.newsis.com/view/NISX20261203_0003893370'

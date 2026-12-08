@@ -3,9 +3,9 @@ title: 'Did AI Really Solve the Riemann Hypothesis? Why Math Is Quiet'
 description: 'An Anthropic mathematician says he found a Riemann Hypothesis proof with Claude, and it passed computer checking. Here is why mathematicians are still cautious.'
 pubDate: 2026-12-06
 tags: ['Riemann Hypothesis', 'Mathematics', 'AI', 'Claude', 'Millennium Problems']
-image: '/images/blog/2026-12-06-riemann-ai-proof.jpg'
-imageAlt: 'Domain coloring plot of the Riemann zeta function'
-imageCredit: 'Photo: Nschloe / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-riemann-ai-proof-news.jpg'
+imageAlt: 'Photo from news coverage: Did AI Really Solve the Riemann Hypothesis? Why Math Is Quiet'
+imageCredit: 'Photo: excerpted from a 사이언스타임즈 news article'
 sources:
   - title: '사이언스타임즈 - 167년 묵은 수학계 최대 난제 ‘리만 가설’, 정말 클로드가 풀었나'
     url: 'https://www.sciencetimes.co.kr/nscvrg/view/menu/248?searchCategory=220&nscvrgSn=262741'

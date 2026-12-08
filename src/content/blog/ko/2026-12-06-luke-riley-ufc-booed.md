@@ -3,9 +3,9 @@ title: '루크 라일리, 야유받고 폭발? UFC 사우디 판정승 논란'
 description: '무패 영국 유망주 루크 라일리가 UFC 사우디아라비아에서 가브리엘 산토스에게 3-0 판정승을 거둔 뒤 관중 야유에 거친 반응을 보였습니다.'
 pubDate: 2026-12-06
 tags: ['루크 라일리', 'UFC', '가브리엘 산토스', 'UFC 사우디아라비아', '격투기']
-image: '/images/blog/2026-12-06-luke-riley-ufc.jpg'
-imageAlt: 'UFC 옥타곤 경기장'
-imageCredit: '사진: 미 해병대 / 퍼블릭 도메인 (Wikimedia Commons)'
+image: '/images/blog/2026-12-06-luke-riley-ufc-booed-news.jpg'
+imageAlt: '루크 라일리, 야유받고 폭발? UFC 사우디 판정승 논란 관련 기사 사진'
+imageCredit: '사진: Yahoo Sports 기사에서 발췌'
 sources:
   - title: 'Yahoo Sports - UFC Saudi Arabia results: Luke Riley lashes out at crowd after hard-fought decision win over Gabriel Santos'
     url: 'https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-luke-202407302.html'

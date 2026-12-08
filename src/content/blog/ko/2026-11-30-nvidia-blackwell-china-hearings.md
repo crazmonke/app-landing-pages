@@ -3,9 +3,9 @@ title: '엔비디아 블랙웰 중국 유입 의혹, 쟁점 정리'
 description: '상하이 데이터센터에서 GB300 서버가 확인됐다는 블룸버그 보도 이후 백악관 입장과 12월 1·3일 의회 일정, 수출통제 쟁점을 정리했다.'
 pubDate: 2026-11-30
 tags: ['엔비디아', '수출통제', 'AI 반도체', '젠슨 황']
-image: '/images/blog/2026-11-30-nvidia-blackwell-china-hearings.jpg'
-imageAlt: '엔비디아 지포스 RTX 50 시리즈 그래픽카드'
-imageCredit: '사진: Alphaaloy / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-30-nvidia-blackwell-china-hearings-news.jpg'
+imageAlt: '엔비디아 블랙웰 중국 유입 의혹, 쟁점 정리 관련 기사 사진'
+imageCredit: '사진: 지디넷코리아 기사에서 발췌'
 sources:
   - title: '지디넷코리아 - "GPU 우회반출 증거 없다"던 젠슨 황... 중국서 GB300 발견'
     url: 'https://zdnet.co.kr/view/?no=20261129025205'

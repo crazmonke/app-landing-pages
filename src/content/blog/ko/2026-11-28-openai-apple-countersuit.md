@@ -3,9 +3,9 @@ title: '오픈AI, 애플에 맞소송…무슨 일인가'
 description: '애플의 영업비밀 소송에 오픈AI가 11월 27일 맞소송으로 대응했습니다. 양측 주장과 쟁점, 앞으로의 전개를 정리했습니다.'
 pubDate: 2026-11-28
 tags: ['오픈AI', '애플', '영업비밀', 'AI기기']
-image: '/images/blog/2026-11-28-openai-apple-countersuit.jpg'
-imageAlt: '미국 캘리포니아 쿠퍼티노의 애플 파크 항공 사진'
-imageCredit: '사진: Nils Huenerfuerst / CC0 (Wikimedia Commons)'
+image: '/images/blog/2026-11-28-openai-apple-countersuit-news.jpg'
+imageAlt: '오픈AI, 애플에 맞소송…무슨 일인가 관련 기사 사진'
+imageCredit: '사진: 머니투데이 기사에서 발췌'
 sources:
   - title: '디지털데일리 - 오픈AI, 애플에 맞소송'
     url: 'https://www.ddaily.co.kr/page/view/2026112806383187045'

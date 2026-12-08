@@ -3,9 +3,9 @@ title: '삼성 25점 차 대역전극, KCC 94-93 어떻게 뒤집었나'
 description: '프로농구 서울 삼성이 KCC에 25점 차까지 뒤지다 94-93으로 역전승했습니다. 종료 2초 전 신동혁의 결승 득점까지, 경기 흐름을 정리했습니다.'
 pubDate: 2026-12-05
 tags: ['프로농구', '서울 삼성', 'KCC', '신동혁', '역전승']
-image: '/images/blog/2026-12-05-samsung-kcc-comeback.jpg'
-imageAlt: '실내 경기장에서 열리는 농구 경기'
-imageCredit: '사진: Orenrosenfeld / CC BY-SA 4.0 (Wikimedia Commons)'
+image: '/images/blog/2026-12-05-samsung-kcc-comeback-news.jpg'
+imageAlt: '삼성 25점 차 대역전극, KCC 94-93 어떻게 뒤집었나 관련 기사 사진'
+imageCredit: '사진: 머니투데이(OSEN) 기사에서 발췌'
 sources:
   - title: '머니투데이(OSEN) - 25점 차를 뒤집었다! 삼성, KCC에 94-93 대역전승'
     url: 'https://www.mt.co.kr/sports/2026/12/05/202612050037778908O'
