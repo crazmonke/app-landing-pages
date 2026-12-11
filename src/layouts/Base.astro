@@ -96,5 +96,13 @@ const nav = [
     <a href={`mailto:${CONTACT_EMAIL}`}>{t.contact}</a>
     <a href={`${p}/rss.xml`}>RSS</a>
   </footer>
+  <script is:inline>
+    // 언어 전환 링크를 누르면 그 선택을 기억합니다 (접속 국가보다 우선, functions/_middleware.js 참고).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a.lang-switch');
+      var l = a && a.getAttribute('hreflang');
+      if (l === 'ko' || l === 'en') document.cookie = 'site_lang=' + l + ';path=/;max-age=31536000;samesite=lax';
+    });
+  </script>
 </body>
 </html>
