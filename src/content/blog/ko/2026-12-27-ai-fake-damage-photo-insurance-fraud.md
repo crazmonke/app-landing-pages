@@ -2,6 +2,7 @@
 title: '멀쩡한 내 차가 사고차로? AI 사진 보험 사기, 한국은 괜찮나'
 description: 'SNS에 올린 차 사진에 AI로 흠집을 넣어 보험금을 청구한 사례가 영국에서 적발됐습니다. 국내 사례와 대응 현황을 정리했습니다.'
 pubDate: 2026-12-27
+category: tech
 tags: ['보험 사기', 'AI', '생성형 AI', '금융위원회', '자동차보험']
 image: '/images/blog/2026-12-27-ai-fake-damage-photo-insurance-fraud-news.jpg'
 imageAlt: '뒷범퍼에 긁히고 갈라진 자국이 있는 흰색 차량'

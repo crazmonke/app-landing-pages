@@ -2,6 +2,7 @@
 title: 'Her First Wedding Had $73,000 in Flowers. Her Second Had a Bouquet'
 description: 'K-pop veteran Seo In-young remarried in a small church service with no floral decor and no wedding song. Here is why Koreans noticed.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['Seo In-young', 'Jewelry', 'K-pop', 'Celebrity wedding', 'Korea']
 image: '/images/blog/2026-12-27-seo-inyoung-wedding-no-flowers-news.jpg'
 imageAlt: 'Profile photo of singer Seo In-young in white, resting her head on her arm'

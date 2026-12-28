@@ -2,6 +2,7 @@
 title: '서초 새 아파트가 마포보다 싸다? 분양가상한제 역전 이유'
 description: '분양가상한제가 적용되는 강남권 새 아파트가 비강남권보다 싸게 나오는 역전 현상이 생겼습니다. 숫자와 원인, 제도 실효성 논란을 정리했습니다.'
 pubDate: 2026-12-08
+category: economy
 tags: ['분양가상한제', '분양가', '서울 아파트', '청약', '부동산 정책']
 image: '/images/blog/2026-12-08-price-cap-gangnam-reversal-news.jpg'
 imageAlt: '전망대 망원경 너머로 보이는 서울 고층 아파트와 빌딩'

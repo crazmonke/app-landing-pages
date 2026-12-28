@@ -2,6 +2,7 @@
 title: '대전 청년가구 65.7%가 혼자 산다…2026 대전 청년통계 한눈에'
 description: '대전시가 공표한 2026 청년통계에 따르면 청년 인구는 전체의 29.3%이고 청년가구 3곳 중 2곳은 1인 가구입니다. 숫자 속 의미를 정리했습니다.'
 pubDate: 2026-12-15
+category: society
 tags: ['대전광역시', '대전', '청년통계', '1인 가구', '청년']
 image: '/images/blog/2026-12-15-daejeon-youth-statistics-news.jpg'
 imageAlt: '대전시청 청사 앞 잔디밭에 놓인 Daejeon is U 조형물'

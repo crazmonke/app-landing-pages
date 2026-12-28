@@ -2,6 +2,7 @@
 title: 'India vs Sri Lanka: How Did Two Centuries Still End in Defeat?'
 description: 'India scored 340 and lost. Now Rohit Sharma has hit back-to-back hundreds with the series on the line. A plain-English guide to the India vs Sri Lanka ODIs.'
 pubDate: 2026-12-16
+category: sports
 tags: ['India vs Sri Lanka', 'cricket', 'Rohit Sharma', 'Virat Kohli', 'ODI']
 image: '/images/blog/2026-12-16-india-sri-lanka-second-odi-news.jpg'
 imageAlt: 'India batter Rohit Sharma playing a shot during the second ODI in Bengaluru'

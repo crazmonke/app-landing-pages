@@ -2,6 +2,7 @@
 title: 'Hanwha Re-signs Park Sang-won: Why 1 of 2.7 Billion Won Is Bonuses'
 description: 'Hanwha re-signed workhorse reliever Park Sang-won for up to 2.7 billion won over four years. How the deal works and why Hanwha needed him.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Park Sang-won', 'Hanwha Eagles', 'KBO', 'Free agency', 'Korean baseball']
 image: '/images/blog/2026-12-13-park-sangwon-hanwha-fa-news.jpg'
 imageAlt: 'Park Sang-won in a Hanwha Eagles jacket, fist raised in front of the team logo'

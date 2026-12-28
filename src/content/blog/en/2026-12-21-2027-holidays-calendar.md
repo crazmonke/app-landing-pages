@@ -2,6 +2,7 @@
 title: 'Korea''s 2027 Holidays: 9 Days Off for Just 2 Days of Leave'
 description: 'South Korea''s official 2027 calendar gives five-day workers 119 days off. How to turn Chuseok, October and Lunar New Year into 9- or 10-day breaks.'
 pubDate: 2026-12-21
+category: society
 tags: ['Korea Public Holidays', '2027', 'Chuseok', 'Travel', 'Annual Leave']
 image: '/images/blog/2026-12-21-2027-holidays-calendar-news.jpg'
 imageAlt: 'Crowds of travelers in the departure hall of Incheon International Airport Terminal 1'

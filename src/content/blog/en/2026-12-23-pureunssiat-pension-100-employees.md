@@ -2,6 +2,7 @@
 title: 'Korea''s Pooled Pension Hits 2 Trillion Won. Who Gets In Next?'
 description: 'Pureunssiat, Korea''s public pooled retirement fund for small firms, passed 2 trillion won. What changes in January 2027, and what is still undecided.'
 pubDate: 2026-12-23
+category: economy
 tags: ['Korea pension', 'Pureunssiat', 'retirement', 'small business', 'COMWEL']
 image: '/images/blog/2026-12-23-pureunssiat-pension-100-employees-news.jpg'
 imageAlt: 'A banner promoting the Pureunssiat retirement fund and its individual accounts'

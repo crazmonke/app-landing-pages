@@ -2,6 +2,7 @@
 title: 'AI가 민원 전화를 건다, 공무원이 끊어도 될까? 구청마다 다른 이유'
 description: 'AI 비서가 대신 거는 민원 전화에 구청들이 통화 종료 기준을 만들고 있습니다. 기관별 대응과 찬반 논리, 이달 말 나올 정부 지침을 정리했습니다.'
 pubDate: 2026-12-19
+category: society
 tags: ['공무원', 'AI 대리전화', '피클', '광진구', '민원']
 image: '/images/blog/2026-12-19-ai-proxy-calls-civil-servants-news.jpg'
 imageAlt: '집무실에서 서류를 작성하는 김경호 광진구청장'

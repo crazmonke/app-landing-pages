@@ -2,6 +2,7 @@
 title: '배그 아버지 스튜디오 파산, 크래프톤 10% 지분은?'
 description: '배틀그라운드를 만든 브렌던 그린의 플레이어언노운 프로덕션이 파산했습니다. 파산 사유와 지분 구조, 재무 수치를 정리했습니다.'
 pubDate: 2026-12-05
+category: tech
 tags: ['플레이어언노운', '배틀그라운드', '크래프톤', '파산', '브렌던 그린']
 image: '/images/blog/2026-12-05-playerunknown-productions-bankrupt-news.jpg'
 imageAlt: '배그 아버지 스튜디오 파산, 크래프톤 10% 지분은? 관련 기사 사진'

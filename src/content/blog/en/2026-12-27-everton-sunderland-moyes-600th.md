@@ -2,6 +2,7 @@
 title: 'Moyes'' 600th Everton Game Ended With Sack Chants. How Bad Is It?'
 description: 'Everton lost 2-0 at home to Sunderland in David Moyes'' 600th game in charge. The league table, the boos, and the cup run that complicates it all.'
 pubDate: 2026-12-27
+category: sports
 tags: ['Everton', 'Sunderland', 'David Moyes', 'Premier League table']
 image: '/images/blog/2026-12-27-everton-sunderland-moyes-600th-news.jpg'
 imageAlt: 'Everton manager David Moyes looking down on the touchline'

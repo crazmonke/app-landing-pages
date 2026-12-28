@@ -2,6 +2,7 @@
 title: 'Stoke''s Best Start in 94 Years, but Bae Jun-ho Still Has No Goals'
 description: 'Stoke City face Wrexham in front of a sold-out Boxing Day crowd. For Korea''s Bae Jun-ho, promotion and an expiring contract are colliding.'
 pubDate: 2026-12-26
+category: sports
 tags: ['Bae Jun-ho', 'Stoke City', 'Championship', 'Boxing Day', 'Lyon']
 image: '/images/blog/2026-12-26-bae-junho-stoke-boxing-day-news.jpg'
 imageAlt: 'Bae Jun-ho in a Stoke City shirt'

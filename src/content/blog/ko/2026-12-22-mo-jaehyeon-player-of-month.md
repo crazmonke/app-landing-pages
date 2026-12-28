@@ -2,6 +2,7 @@
 title: '팬투표 3위인데 1등? 강원 FC 모재현, 이달의 선수 된 이유'
 description: '강원 FC 모재현이 K리그 11월 이달의 선수상을 받았습니다. 팬 투표 3위였지만 수상한 이유와 3경기 1골 4도움 활약을 숫자로 풀었습니다.'
 pubDate: 2026-12-22
+category: sports
 tags: ['강원 FC', '모재현', 'K리그', '이달의 선수상', '정경호']
 image: '/images/blog/2026-12-22-mo-jaehyeon-player-of-month-news.jpg'
 imageAlt: '경기 후 관중석을 향해 손을 들어 인사하는 강원 FC 모재현'

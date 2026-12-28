@@ -2,6 +2,7 @@
 title: '레반도프스키 뮌헨 복귀설 진짜일까? CEO 발언·걸림돌 총정리'
 description: '바이에른 CEO가 "절대 안 된다는 법은 없다"고 말하며 레반도프스키 복귀설이 커졌습니다. 구단 공식 입장, 본인 발언, 현실적 걸림돌을 정리했습니다.'
 pubDate: 2026-12-21
+category: sports
 tags: ['레반도프스키', '바이에른 뮌헨', '이적시장', '해리 케인', '시카고 파이어']
 image: '/images/blog/2026-12-21-lewandowski-bayern-return-news.jpg'
 imageAlt: '바이에른 뮌헨 유니폼을 입고 박수를 치는 레반도프스키 (2022년)'

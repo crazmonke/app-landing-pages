@@ -2,6 +2,7 @@
 title: '발목 꺾이고도 41점…웸반야마, 뉴욕 대 샌안토니오 끝낸 이유'
 description: '샌안토니오가 크리스마스에 뉴욕을 93-91로 꺾었습니다. 웸반야마의 41점과 발목 부상, 야투율 33%로 이긴 비결을 정리했습니다.'
 pubDate: 2026-12-26
+category: sports
 tags: ['NBA', '웸반야마', '샌안토니오 스퍼스', '뉴욕 닉스', '크리스마스']
 image: '/images/blog/2026-12-26-wembanyama-41-knicks-christmas-news.jpg'
 imageAlt: '뉴욕 닉스전에서 3점슛을 넣고 귀에 손을 대는 빅터 웸반야마'

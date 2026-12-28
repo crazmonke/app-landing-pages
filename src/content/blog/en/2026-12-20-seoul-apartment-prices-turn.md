@@ -2,6 +2,7 @@
 title: 'Seoul Home Prices Fall at Last, So Why Is Rent Still Soaring?'
 description: 'Both major indexes now show Seoul apartment prices slipping. Gangnam leads the decline while rents jump 15%. A plain guide to the split.'
 pubDate: 2026-12-20
+category: economy
 tags: ['Seoul', 'Real estate', 'Housing', 'Jeonse', 'Korea economy']
 image: '/images/blog/2026-12-20-seoul-apartment-prices-turn-news.jpg'
 imageAlt: 'Apartment blocks in the Yongsan and Mapo districts seen from Namsan Park'

@@ -2,6 +2,7 @@
 title: 'Will South Korea Regain Wartime Command in 2028? What We Know'
 description: 'Seoul and Washington plan to name a target year for the OPCON transfer in early 2027. What is agreed, what is not, and the hurdles that remain.'
 pubDate: 2026-12-24
+category: politics
 tags: ['OPCON', 'South Korea', 'US-Korea alliance', 'USFK', 'SCM']
 image: '/images/blog/2026-12-24-opcon-target-year-2027-news.jpg'
 imageAlt: 'South Korean Defense Minister Kang Shin-chul shaking hands with US Defense Secretary Pete Hegseth at the Pentagon on December 15'

@@ -2,6 +2,7 @@
 title: 'Mail Bikes In, Food Delivery Out: The Seoul Apartment Row Explained'
 description: 'A wealthy Seoul apartment complex bars food delivery motorbikes but lets mail bikes in. Riders call it discrimination; residents cite safety. Both sides explained.'
 pubDate: 2026-12-16
+category: society
 tags: ['Seoul', 'food delivery', 'gig economy', 'Cheongdam-dong', 'human rights']
 image: '/images/blog/2026-12-16-cheongdam-delivery-bike-ban-news.jpg'
 imageAlt: 'Delivery riders holding a banner at a press conference outside an apartment complex in Seoul'

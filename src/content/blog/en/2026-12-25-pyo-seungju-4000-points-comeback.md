@@ -2,6 +2,7 @@
 title: 'She Retired Unsigned. Now Pyo Seung-ju Has 4,000 Points, Report Says'
 description: 'Pyo Seung-ju quit volleyball when no team signed her. A year on, she is reported to have passed 4,000 V-League points.'
 pubDate: 2026-12-25
+category: sports
 tags: ['Pyo Seung-ju', 'volleyball', 'V-League', 'Heungkuk Life', 'South Korea']
 image: '/images/blog/2026-12-25-pyo-seungju-4000-points-comeback-news.jpg'
 imageAlt: 'Pyo Seung-ju of Heungkuk Life hugging teammate Park Su-yeon on December 11'

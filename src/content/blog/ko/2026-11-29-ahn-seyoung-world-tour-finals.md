@@ -2,6 +2,7 @@
 title: '안세영, 월드투어 파이널 12승·60연승 도전'
 description: '안세영이 12월 9일 항저우에서 열리는 BWF 월드투어 파이널에 2번 시드로 출전합니다. 시즌 12승과 여자단식 첫 60연승이 걸린 대회의 관전 포인트를 정리했습니다.'
 pubDate: 2026-11-29
+category: sports
 tags: ['안세영', '배드민턴', 'BWF', '월드투어파이널']
 image: '/images/blog/2026-11-29-ahn-seyoung-world-tour-finals-news.jpg'
 imageAlt: '안세영, 월드투어 파이널 12승·60연승 도전 관련 기사 사진'

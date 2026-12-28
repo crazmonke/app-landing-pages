@@ -2,6 +2,7 @@
 title: 'Yoon''s Free Polling Case: Kim Keon-hee Was Cleared, Is He Next?'
 description: 'Korea''s Supreme Court rules December 24 on whether ex-president Yoon Suk Yeol illegally received 58 free opinion polls from broker Myung Tae-kyun. His wife was already acquitted on the same issue.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Yoon Suk Yeol', 'Myung Tae-kyun', 'Kim Keon-hee', 'Supreme Court of Korea', 'Political funds']
 image: '/images/blog/2026-12-15-yoon-myung-poll-supreme-court-news.jpg'
 imageAlt: 'Seoul High Court courtroom during the appeal verdict hearing attended by former president Yoon Suk Yeol'

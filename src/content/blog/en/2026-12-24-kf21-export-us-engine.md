@@ -2,6 +2,7 @@
 title: 'Why South Korea Needs US Approval to Sell Its Own KF-21 Fighter'
 description: 'KAI will pitch the KF-21 across Southeast Asia and the Middle East in 2027. Its American engine gives Washington a say. Here are the hurdles and buyers.'
 pubDate: 2026-12-24
+category: politics
 tags: ['KF-21', 'Boramae', 'KAI', 'defense exports', 'F414']
 image: '/images/blog/2026-12-24-kf21-export-us-engine-news.jpg'
 imageAlt: 'KF-21 fighters and FA-50 light attack jets flying in formation'

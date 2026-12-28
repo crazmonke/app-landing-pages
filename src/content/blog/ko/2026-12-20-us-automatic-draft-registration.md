@@ -2,6 +2,7 @@
 title: '미국 징병제 부활? 12월 18일부터 자동 등록된다는 말의 진짜 뜻'
 description: '미국 남성을 징병 대상자 명부에 자동으로 올리는 법 조항이 12월 18일 발효됐습니다. 징병 부활과 무엇이 다른지, 한국 국적자도 대상인지 정리했습니다.'
 pubDate: 2026-12-20
+category: world
 tags: ['미국 징병제', '병역', '자동 등록', 'Selective Service', '국방수권법']
 image: '/images/blog/2026-12-20-us-automatic-draft-registration-news.jpg'
 imageAlt: '오른손을 들고 입대 선서를 하는 미국 육군 지원자들(2024년 6월)'

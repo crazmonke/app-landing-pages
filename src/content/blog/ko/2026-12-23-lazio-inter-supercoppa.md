@@ -2,6 +2,7 @@
 title: '인테르 대 라치오 1-2, 무패 선두가 7년 만에 슈퍼컵 든 이유'
 description: '라치오가 인테르를 2-1로 꺾고 7년 만에 이탈리아 슈퍼컵을 들었습니다. 이삭센의 두 골과 만다스의 선방, 1월 6일 재대결까지 한눈에 정리했습니다.'
 pubDate: 2026-12-23
+category: sports
 tags: ['인테르', '라치오', '슈퍼컵', '이삭센', '가투소']
 image: '/images/blog/2026-12-23-lazio-inter-supercoppa-news.jpg'
 imageAlt: '산시로에서 골을 넣고 두 팔을 들어 환호하는 라치오 이삭센과 동료들'

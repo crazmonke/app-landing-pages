@@ -2,6 +2,7 @@
 title: 'Cannes Mayor David Lisnard: Can He Really Beat Marine Le Pen?'
 description: 'From 2% in early summer to around 20% now, Cannes mayor David Lisnard is reshaping France''s 2027 presidential race. The polls, the platform and the doubts.'
 pubDate: 2026-12-12
+category: world
 tags: ['France', 'French election', 'David Lisnard', 'Marine Le Pen', 'Europe']
 image: '/images/blog/2026-12-12-david-lisnard-france-race-news.jpg'
 imageAlt: 'David Lisnard waving to a crowd at a campaign event'

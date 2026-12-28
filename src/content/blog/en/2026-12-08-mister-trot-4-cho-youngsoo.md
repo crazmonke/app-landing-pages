@@ -2,6 +2,7 @@
 title: 'Mister Trot 4 Premieres Dec 17: Why Cho Young-soo''s Return Matters'
 description: 'TV Chosun''s trot audition Mister Trot 4 premieres December 17 with composer Cho Young-soo back on the judging panel and a new pros-vs-amateurs format.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['Mister Trot 4', 'Cho Young-soo', 'TV Chosun', 'trot', 'K-entertainment']
 image: '/images/blog/2026-12-08-mister-trot-4-cho-youngsoo-news.jpg'
 imageAlt: 'Composer Cho Young-soo posing next to the Mister Trot 4 logo'

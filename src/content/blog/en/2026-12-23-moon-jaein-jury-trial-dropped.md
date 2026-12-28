@@ -2,6 +2,7 @@
 title: 'Why South Korea''s Ex-President Moon Gave Up His Jury Trial Bid'
 description: 'Former President Moon Jae-in will not appeal a ruling that denies him a jury trial on bribery charges. What he is accused of, and what happens in March.'
 pubDate: 2026-12-23
+category: politics
 tags: ['Moon Jae-in', 'South Korea politics', 'Jury trial', 'Seoul Central District Court', 'Special counsel']
 image: '/images/blog/2026-12-23-moon-jaein-jury-trial-dropped-news.jpg'
 imageAlt: 'Former South Korean President Moon Jae-in speaking while seated'

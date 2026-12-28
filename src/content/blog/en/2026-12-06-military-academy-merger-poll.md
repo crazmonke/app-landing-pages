@@ -2,6 +2,7 @@
 title: 'Korea''s Military Academy Merger: Why Two Polls Disagree'
 description: 'The Defense Ministry''s cadet survey and a coalition''s public poll point in opposite directions on merging Korea''s three military academies. Here are the key issues.'
 pubDate: 2026-12-06
+category: politics
 tags: ['Military Academy', 'South Korea', 'Defense Ministry', 'Merger', 'Polling']
 image: '/images/blog/2026-12-06-military-academy-merger-poll-news.jpg'
 imageAlt: 'Photo from news coverage: Korea''s Military Academy Merger: Why Two Polls Disagree'

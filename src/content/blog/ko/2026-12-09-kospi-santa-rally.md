@@ -2,6 +2,7 @@
 title: '산타랠리 올까? 코스피 연말 상승 확률은 53.8%뿐인 이유'
 description: '코스피 산타랠리 기대가 커지고 있지만 지난 26년 동안 오른 해는 14번이었습니다. 10일 몰린 FOMC·CPI·동시만기 변수와 함께 정리했습니다.'
 pubDate: 2026-12-09
+category: economy
 tags: ['산타랠리', '코스피', 'FOMC', '연말 증시', '동시만기']
 image: '/images/blog/2026-12-09-kospi-santa-rally-news.jpg'
 imageAlt: '코스피 5,328.41, 코스닥 729.53이 표시된 하나은행 딜링룸 전광판'

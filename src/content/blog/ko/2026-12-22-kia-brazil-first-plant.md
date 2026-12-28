@@ -2,6 +2,7 @@
 title: '기아 브라질 공장, 1조7000억 세금 대신 짓는다? 이유 총정리'
 description: '기아가 브라질과의 60억헤알 세금 분쟁을 끝내는 조건으로 첫 현지 공장을 추진한다는 보도가 나왔습니다. 30년 분쟁의 배경을 정리했습니다.'
 pubDate: 2026-12-22
+category: economy
 tags: ['기아', '브라질', 'BYD', '현대차그룹', '자동차']
 image: '/images/blog/2026-12-22-kia-brazil-first-plant-news.jpg'
 imageAlt: '기아의 멕시코 몬테레이 공장 전경(브라질 신공장이 아닌 기존 공장)'

@@ -2,6 +2,7 @@
 title: '딸기값 왜 이래? 한 달 새 45% 뚝…금딸기 사라진 진짜 이유'
 description: '설향 딸기 500g 소매가가 한 달 만에 45% 떨어졌습니다. 가격이 내린 이유, 맛은 괜찮은지, 겨울 딸기가 된 배경까지 숫자로 정리했습니다.'
 pubDate: 2026-12-14
+category: economy
 tags: ['딸기', '딸기 가격', '설향', '감귤', '물가']
 image: '/images/blog/2026-12-14-strawberry-price-drop-news.jpg'
 imageAlt: '딸기 농장에서 갓 수확한 딸기를 빨간 바구니에 가득 담아 든 모습'

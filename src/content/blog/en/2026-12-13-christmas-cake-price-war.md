@@ -2,6 +2,7 @@
 title: 'Korea''s 600,000-Won Christmas Cake vs the Cheap One Up 292%'
 description: 'Seoul hotels now sell Christmas cakes for up to 600,000 won, while a 45,000-won department store cake saw preorders jump 292%. Why Korea''s cake market split.'
 pubDate: 2026-12-13
+category: economy
 tags: ['Christmas cake', 'Korea', 'Hotels', 'Consumer trends', 'Seoul']
 image: '/images/blog/2026-12-13-christmas-cake-price-war-news.jpg'
 imageAlt: 'Four Vezzly Christmas cakes decorated with strawberries and chocolate in front of a festive display'

@@ -2,6 +2,7 @@
 title: '한우 안심 800g에 21만원? 한우값 1년 새 25% 뛴 이유'
 description: '한우 1등급 등심 소비자가격이 1년 새 24.6% 올랐습니다. 한편 쇠고기 수입량은 역대 최대가 유력합니다. 한우값이 오르는 이유와 수입육 변수를 정리했습니다.'
 pubDate: 2026-12-18
+category: economy
 tags: ['한우', '한우 가격', '쇠고기 수입', '미국산 쇠고기', '설 물가']
 image: '/images/blog/2026-12-18-hanwoo-price-beef-imports-news.jpg'
 imageAlt: '대형마트 정육 코너에서 장을 보는 소비자'

@@ -2,6 +2,7 @@
 title: '차인표가 "신인인 줄" 알았던 윤경호, 24년 차였다…무례 논란 왜?'
 description: '넷플릭스 영화 ''크로스2'' 제작보고회에서 나온 차인표의 윤경호 착각 일화. 실제 발언 순서와 엇갈린 반응, 영화 첫 평가까지 정리했습니다.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['차인표', '윤경호', '크로스2', '넷플릭스', '영화']
 image: '/images/blog/2026-12-25-cha-inpyo-yoon-kyungho-cross-2-news.jpg'
 imageAlt: '넷플릭스 영화 ''크로스2'' 제작보고회에 참석한 배우 차인표(왼쪽)와 윤경호'

@@ -2,6 +2,7 @@
 title: '관세청 해킹 86만 명 유출 추정, 내 여권번호는 괜찮을까?'
 description: '여행자 세관신고 웹이 해킹돼 약 86만 명의 정보가 유출된 것으로 추정됩니다. 새어 나간 항목과 가려진 항목, 확인할 일을 정리했습니다.'
 pubDate: 2026-12-25
+category: society
 tags: ['관세청', '개인정보 유출', '세관신고', '해킹', '여권번호']
 image: '/images/blog/2026-12-25-customs-declaration-web-hack-news.jpg'
 imageAlt: '인천공항에서 세관 직원이 여행자 세관신고 앱의 QR코드를 시연하는 모습'

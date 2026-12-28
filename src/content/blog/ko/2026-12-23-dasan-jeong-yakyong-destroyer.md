@@ -2,6 +2,7 @@
 title: '8200톤 구축함 다산정약용함 조기 인도, 핵심 미사일은 아직?'
 description: '최신예 이지스구축함 다산정약용함이 22일 해군에 인도됐습니다. 세종대왕급과 무엇이 다른지, 탄도미사일 요격의 남은 퍼즐은 무엇인지 정리했습니다.'
 pubDate: 2026-12-23
+category: politics
 tags: ['구축함', '다산정약용함', '이지스함', 'HD현대중공업', '해군']
 image: '/images/blog/2026-12-23-dasan-jeong-yakyong-destroyer-news.jpg'
 imageAlt: '푸른 바다를 항해하는 이지스구축함 다산정약용함'

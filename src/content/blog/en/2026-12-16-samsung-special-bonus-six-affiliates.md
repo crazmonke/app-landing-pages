@@ -2,6 +2,7 @@
 title: 'Samsung''s Christmas Eve Bonus: Up to 300%, but Only for Six Units'
 description: 'Samsung will pay a special bonus of up to 300% of monthly base pay at six affiliates on December 24, reports say. Who gets it, why, and what is unclear.'
 pubDate: 2026-12-16
+category: economy
 tags: ['Samsung', 'Bonus', 'Samsung Electro-Mechanics', 'Samsung Heavy Industries', 'PSU']
 image: '/images/blog/2026-12-16-samsung-special-bonus-six-affiliates-news.jpg'
 imageAlt: 'A Samsung flag flying in front of an office building'

@@ -2,6 +2,7 @@
 title: 'One Bank Visit Now Reveals a Late Parent''s Auto-Payments in Korea'
 description: 'Since December 21, heirs in South Korea can see every auto-payment tied to a deceased relative''s bank accounts with one branch visit. Here is what it misses.'
 pubDate: 2026-12-23
+category: economy
 tags: ['South Korea', 'Personal finance', 'Auto-payments', 'Financial Supervisory Service', 'Consumer info']
 image: '/images/blog/2026-12-23-deceased-account-autopay-lookup-news.jpg'
 imageAlt: 'A hand holding a pen over Korean auto-payment forms and utility bills'

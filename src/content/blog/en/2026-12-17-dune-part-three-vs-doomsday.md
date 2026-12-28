@@ -2,6 +2,7 @@
 title: 'Dune 3 Drew a Sixth of Avengers’ Crowd. Why Is It Winning on Ratings?'
 description: 'Dune: Part Three and Avengers: Doomsday opened the same day in Korea. Avengers won on tickets, Dune on audience scores. Here are the numbers.'
 pubDate: 2026-12-17
+category: entertainment
 tags: ['Dune: Part Three', 'Avengers: Doomsday', 'Dunesday', 'Korean box office', 'Movies']
 image: '/images/blog/2026-12-17-dune-part-three-vs-doomsday-news.jpg'
 imageAlt: 'A Seoul cinema displaying promotions for Avengers: Doomsday and Dune: Part Three'

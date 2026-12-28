@@ -2,6 +2,7 @@
 title: 'Real Madrid 5-0 Osasuna: Vinicius answers exit talk with a stunner'
 description: 'Real Madrid beat Osasuna 5-0 with five different scorers and cut Barcelona''s lead to eight points. Vinicius, at the centre of transfer reports, scored the goal of the night.'
 pubDate: 2026-12-14
+category: sports
 tags: ['Real Madrid', 'Osasuna', 'Vinicius Junior', 'LaLiga', 'Football']
 image: '/images/blog/2026-12-14-real-madrid-osasuna-5-0-news.jpg'
 imageAlt: 'Real Madrid forward Vinicius Junior gesturing toward the crowd after the Osasuna match'

@@ -2,6 +2,7 @@
 title: '주가누르기 방지법 통과, 내 주식에 진짜 달라지는 것'
 description: '국회가 주가 누르기 방지법을 통과시켰습니다. PBR 0.8배 미만 기업의 상속·증여세 평가가 어떻게 바뀌는지, 찬반 논쟁과 함께 정리했습니다.'
 pubDate: 2026-12-05
+category: economy
 tags: ['주가누르기방지법', '상속세', 'PBR', '코리아디스카운트', '주주환원']
 image: '/images/blog/2026-12-05-stock-price-suppression-law-news.jpg'
 imageAlt: '주가누르기 방지법 통과, 내 주식에 진짜 달라지는 것 관련 기사 사진'

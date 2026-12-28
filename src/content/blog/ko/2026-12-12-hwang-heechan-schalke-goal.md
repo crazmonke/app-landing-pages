@@ -2,6 +2,7 @@
 title: '황희찬 281일 만의 골, 왜 하필 친정 함부르크전이었나'
 description: '황희찬이 함부르크 원정에서 9개월 만에 클럽 공식전 골을 넣으며 샬케의 3-1 승리를 이끌었습니다. 경기 내용과 샬케 이적 배경, 앞으로의 과제를 정리했습니다.'
 pubDate: 2026-12-12
+category: sports
 tags: ['황희찬', '샬케 04', '분데스리가', '함부르크', '해외축구']
 image: '/images/blog/2026-12-12-hwang-heechan-schalke-goal-news.jpg'
 imageAlt: '샬케 04 원정 유니폼을 입은 황희찬이 득점 후 미소 짓는 모습'

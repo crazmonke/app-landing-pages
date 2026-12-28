@@ -2,6 +2,7 @@
 title: '이재용 장남 이지호, 왜 UAE 아크부대 파병 자원했나'
 description: '이재용 삼성전자 회장의 장남 이지호 해군 중위가 UAE 아크부대 파견 인원으로 선발됐습니다. 미국 시민권 포기부터 파병까지, 아크부대가 어떤 곳인지 정리했습니다.'
 pubDate: 2026-12-12
+category: society
 tags: ['이지호', '아크부대', '이재용', '해군', '파병']
 image: '/images/blog/2026-12-12-lee-jiho-uae-akh-unit-news.jpg'
 imageAlt: '해군 정복과 정모를 착용한 이지호 중위'

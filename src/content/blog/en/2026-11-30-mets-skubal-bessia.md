@@ -2,6 +2,7 @@
 title: 'Mets Add Alex Vesia After Skubal: Offseason Recap'
 description: 'The Mets agreed to a three-year, $39 million deal with lefty reliever Alex Vesia after landing Tarik Skubal. A recap of their aggressive winter.'
 pubDate: 2026-11-30
+category: sports
 tags: ['MLB', 'New York Mets', 'Tarik Skubal', 'Dodgers']
 image: '/images/blog/2026-11-30-mets-skubal-bessia-news.jpg'
 imageAlt: 'Photo from news coverage: Mets Add Alex Vesia After Skubal: Offseason Recap'

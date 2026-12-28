@@ -2,6 +2,7 @@
 title: '공짜 ''모두의 AI'' 써도 될까? 출시 첫날 ''피클''에 손 내민 이유'
 description: 'SKT·KT·카카오의 무료 AI ''모두의 AI''가 15일 출시됐습니다. 서비스별 차이와 이용 방법, 첫날 오류, 대화 기록 보관 기간, 피클 연동 검토까지 정리했습니다.'
 pubDate: 2026-12-17
+category: tech
 tags: ['모두의 AI', 'LG그룹', '에이닷올', '톡톡박사', '이음큐브', '피클']
 image: '/images/blog/2026-12-17-modu-ai-launch-pickle-news.jpg'
 imageAlt: '‘모두의 AI’ 출시 행사장에 걸린 SKT·KT·카카오 서비스 안내판'

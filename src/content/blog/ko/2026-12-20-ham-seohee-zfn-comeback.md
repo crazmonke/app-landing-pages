@@ -2,6 +2,7 @@
 title: '함서희, 3년 만에 이겼는데 왜 판정 논란이 나왔나'
 description: '함서희가 1177일 만의 복귀전에서 케이트 로터스를 2-0 판정으로 꺾었습니다. 채점표가 뜻하는 것과 판정 논란의 양쪽 이야기를 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['함서희', '케이트 로터스', 'ZFN', '종합격투기', '정찬성']
 image: '/images/blog/2026-12-20-ham-seohee-zfn-comeback-news.jpg'
 imageAlt: 'ZFN 05에서 승자로 호명되며 손을 들어 올린 함서희'

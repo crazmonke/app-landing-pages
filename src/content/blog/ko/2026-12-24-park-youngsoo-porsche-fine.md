@@ -2,6 +2,7 @@
 title: '박영수 전 특검 벌금 1000만원 확정…형량 줄어든 이유'
 description: '대법원이 ''가짜 수산업자'' 포르쉐 사건에서 박영수 전 특검의 벌금 1000만원을 확정했습니다. 형량을 가른 50만원의 의미를 정리했습니다.'
 pubDate: 2026-12-24
+category: politics
 tags: ['박영수', '특별검사', '청탁금지법', '김영란법', '대법원']
 image: '/images/blog/2026-12-24-park-youngsoo-porsche-fine-news.jpg'
 imageAlt: '취재진 앞에 선 박영수 전 특별검사'

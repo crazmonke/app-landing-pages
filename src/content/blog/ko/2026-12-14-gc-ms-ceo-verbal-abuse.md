@@ -2,6 +2,7 @@
 title: '녹십자MS 대표 폭언 논란, "영혼 탈곡기" 녹취 무슨 일?'
 description: 'YTN이 GC녹십자엠에스 김연근 대표의 회의 중 욕설·폭언 녹취를 공개했습니다. 녹취 내용, 직원 주장, 그룹 입장과 남은 쟁점을 정리했습니다.'
 pubDate: 2026-12-14
+category: society
 tags: ['녹십자', 'GC녹십자엠에스', '직장 내 괴롭힘', '갑질', '기업']
 image: '/images/blog/2026-12-14-gc-ms-ceo-verbal-abuse-news.jpg'
 imageAlt: 'GC녹십자엠에스 김연근 대표이사의 프로필 사진'

@@ -2,6 +2,7 @@
 title: 'From 8 Billion Won to a 90% Pay Cut? Yoo Kang-nam''s Lotte Dilemma'
 description: 'Catcher Yoo Kang-nam''s four-year, 8 billion won deal with the Lotte Giants is over. Why his salary could crash, and why he cannot test the market.'
 pubDate: 2026-12-23
+category: sports
 tags: ['Yoo Kang-nam', 'Lotte Giants', 'KBO', 'Korean baseball', 'salary']
 image: '/images/blog/2026-12-23-yoo-kangnam-lotte-salary-news.jpg'
 imageAlt: 'Lotte Giants catcher Yoo Kang-nam in his gear celebrating with a teammate'

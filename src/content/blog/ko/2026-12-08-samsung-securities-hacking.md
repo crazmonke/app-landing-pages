@@ -2,6 +2,7 @@
 title: '삼성증권 1만3895명 유출, 예탁결제원까지 뚫렸다…무슨 일?'
 description: '삼성증권·NH투자증권 해킹으로 경찰이 내사에 착수했고, 한국예탁결제원도 8일 해킹 정황을 발견했습니다. 유출 규모와 보상안, 앞으로의 일정을 정리했습니다.'
 pubDate: 2026-12-08
+category: economy
 tags: ['삼성증권', 'NH투자증권', '한국예탁결제원', '해킹', '개인정보 유출']
 image: '/images/blog/2026-12-08-samsung-securities-hacking-news.jpg'
 imageAlt: '서울 여의도 한국예탁결제원 건물 입구'

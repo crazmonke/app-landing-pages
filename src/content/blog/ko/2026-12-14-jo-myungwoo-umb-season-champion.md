@@ -2,6 +2,7 @@
 title: '조명우, 아시아 최초 3쿠션 월드컵 2연패…진짜 대단한 이유'
 description: '조명우가 UMB 3쿠션 월드컵 시즌 랭킹 1위를 2년 연속 차지했습니다. 아시아 선수 최초 기록의 의미와 숫자, 다음 관전 포인트를 정리했습니다.'
 pubDate: 2026-12-14
+category: sports
 tags: ['조명우', '3쿠션', '당구', 'UMB 월드컵', '스포츠']
 image: '/images/blog/2026-12-14-jo-myungwoo-umb-season-champion-news.jpg'
 imageAlt: '후르가다 3쿠션 월드컵 시상대에서 트로피를 든 조명우와 입상 선수들'

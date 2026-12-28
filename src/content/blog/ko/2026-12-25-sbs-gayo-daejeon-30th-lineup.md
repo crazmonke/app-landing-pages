@@ -2,6 +2,7 @@
 title: '가요대전 라인업 총정리, 22팀+23팀인데 왜 44팀일까?'
 description: '30주년 SBS 가요대전이 처음으로 이틀간 열립니다. 24일과 25일 출연진, MC, 방송 시간, 첫날 화제 무대를 한눈에 정리했습니다.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['가요대전', 'SBS 가요대전', '가요대전 라인업', 'K팝', '크리스마스']
 image: '/images/blog/2026-12-25-sbs-gayo-daejeon-30th-lineup-news.jpg'
 imageAlt: '2026 SBS 가요대전 첫날 MC를 맡은 연준, 안유진, 성찬'

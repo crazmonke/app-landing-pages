@@ -2,6 +2,7 @@
 title: 'ChatGPT Water Use: A Sesame Seed per Query, or 500x More?'
 description: 'OpenAI published its most detailed numbers yet on ChatGPT''s water and power use. The typical query is tiny, but heavy users push the average far higher.'
 pubDate: 2026-12-10
+category: tech
 tags: ['ChatGPT', 'OpenAI', 'AI water use', 'data centers', 'energy']
 image: '/images/blog/2026-12-10-chatgpt-water-energy-report-news.jpg'
 imageAlt: 'Photo illustration of OpenAI CEO Sam Altman drinking water inside a water drop over a data center'

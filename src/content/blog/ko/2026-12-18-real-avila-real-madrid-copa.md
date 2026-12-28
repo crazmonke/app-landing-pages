@@ -2,6 +2,7 @@
 title: '레알 아빌라 vs 레알 마드리드 1-3, 4부 팀이 유효슈팅 6개를 날렸다'
 description: '레알 마드리드가 4부 레알 아빌라를 3-1로 꺾고 코파 델 레이 16강에 올랐습니다. 골 장면과 기록, 아빌라가 어떤 팀인지 정리했습니다.'
 pubDate: 2026-12-18
+category: sports
 tags: ['레알 마드리드', '레알 아빌라', '코파 델 레이', '비니시우스', '해외축구']
 image: '/images/blog/2026-12-18-real-avila-real-madrid-copa-news.jpg'
 imageAlt: '레알 아빌라 골키퍼 앞에서 슈팅하는 레알 마드리드의 비니시우스'

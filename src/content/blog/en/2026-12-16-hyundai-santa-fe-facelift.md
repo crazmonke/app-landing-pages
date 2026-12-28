@@ -2,6 +2,7 @@
 title: 'New Hyundai Santa Fe: Big Changes, but Just 0.1 km/L Better'
 description: 'Hyundai has unveiled the facelifted Santa Fe in Korea with a new hybrid system and a claimed world-first tailgate sensor. What changed and what we still don''t know.'
 pubDate: 2026-12-16
+category: economy
 tags: ['Hyundai', 'Santa Fe', 'Hybrid', 'SUV', 'Cars']
 image: '/images/blog/2026-12-16-hyundai-santa-fe-facelift-news.jpg'
 imageAlt: 'The facelifted Hyundai Santa Fe on display at its unveiling in Goyang, South Korea'

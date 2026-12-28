@@ -2,6 +2,7 @@
 title: '재난지원금 37억 푼다는데…누가 받고 얼마나 받나 총정리'
 description: '경남도가 시금치·사과 농가에 재난지원금 36억 9100만 원을 연내 지급합니다. 대상, 농가당 평균 금액, 빠진 피해를 정리했습니다.'
 pubDate: 2026-12-26
+category: society
 tags: ['재난지원금', '경남도', '시금치', '사과', '농업재해']
 image: '/images/blog/2026-12-26-gyeongnam-farm-disaster-relief-news.jpg'
 imageAlt: '껍질이 갈라진 열과 피해를 입은 경남 농가의 사과'

@@ -2,6 +2,7 @@
 title: '롯데온 714만명 개인정보 유출, 공동현관 비번까지? 확인할 것 총정리'
 description: '롯데온에서 회원 약 714만명의 개인정보가 유출됐습니다. 무엇이 새나갔는지, 왜 규모가 커졌는지, 지금 해야 할 일을 정리했습니다.'
 pubDate: 2026-12-10
+category: tech
 tags: ['롯데온', '개인정보 유출', '해킹', '롯데쇼핑', '보안']
 image: '/images/blog/2026-12-10-lotte-on-data-breach-news.jpg'
 imageAlt: '롯데온 로고가 적힌 공을 든 롯데온 캐릭터'

@@ -2,6 +2,7 @@
 title: 'Why Is a Korean Apartment Builder Giving Away a Free Font?'
 description: 'GS Engineering & Construction will release XI Sans Gyeol, a typeface for its Xi apartment brand, for free in January. What you can and can''t do with it.'
 pubDate: 2026-12-24
+category: economy
 tags: ['GS E&C', 'Xi apartments', 'free font', 'Hangul typography', 'branding']
 image: '/images/blog/2026-12-24-gs-xi-sans-free-font-news.jpg'
 imageAlt: 'Sample signs set in XI Sans Gyeol, the new GS E&C typeface'

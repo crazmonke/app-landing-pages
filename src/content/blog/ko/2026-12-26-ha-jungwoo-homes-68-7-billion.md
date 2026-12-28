@@ -2,6 +2,7 @@
 title: '하정우 68억 차익의 진짜 내막, "손절" 말한 이유는'
 description: '하정우가 집과 스타벅스 건물을 팔아 남긴 매매차익은 단순 계산으로 68억7000만원입니다. 신혼집으로 거론되는 곳과 "손절" 발언의 맥락을 정리했습니다.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['하정우', '차정원', '신혼집', '어퍼하우스 남산', '건물주']
 image: '/images/blog/2026-12-26-ha-jungwoo-homes-68-7-billion-news.jpg'
 imageAlt: '하정우·차정원 웨딩 화보와 신혼집 후보로 거론되는 어퍼하우스 남산 전경'

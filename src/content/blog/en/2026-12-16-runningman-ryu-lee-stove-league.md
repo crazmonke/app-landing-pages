@@ -2,6 +2,7 @@
 title: 'Why Ryu Hyun-jin and Lee Dae-ho Are Both on Running Man'
 description: 'Two Korean baseball greats join SBS variety show Running Man on December 27 for a sequel to its 2020 "Stove League" race. Here is what is known so far.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['Running Man', 'Ryu Hyun-jin', 'Lee Dae-ho', 'Korean variety', 'KBO']
 image: '/images/blog/2026-12-16-runningman-ryu-lee-stove-league-news.jpg'
 imageAlt: 'Ryu Hyun-jin and Lee Dae-ho posing with Running Man cast members in baseball uniforms'

@@ -2,6 +2,7 @@
 title: 'SK하이닉스 HBM 1위 내주나? 삼성 40% 역전 전망의 진짜 의미'
 description: '카운터포인트리서치가 내년 HBM 출하량 점유율에서 삼성전자 40%, SK하이닉스 37%를 전망했습니다. 숫자의 기준과 남은 변수를 정리했습니다.'
 pubDate: 2026-12-22
+category: tech
 tags: ['SK하이닉스', '삼성전자', 'HBM', 'HBM4', '반도체']
 image: '/images/blog/2026-12-22-samsung-hbm-share-overtake-news.jpg'
 imageAlt: '손가락 옆에 놓인 삼성전자 HBM4E 메모리 칩'

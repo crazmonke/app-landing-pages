@@ -2,6 +2,7 @@
 title: 'Why a Student''s Jacket Speech Got 2 Million Views in Korea'
 description: 'A Pusan National University student leader hung his varsity jacket on the podium and went viral. What the gesture meant, what he said, and who disagrees.'
 pubDate: 2026-12-26
+category: society
 tags: ['Korea protests', 'Pusan National University', 'Students', 'Viral']
 image: '/images/blog/2026-12-26-pusan-student-president-jacket-speech-news.jpg'
 imageAlt: 'Choi Yeon-woo speaking at a podium draped with a Pusan National University jacket'

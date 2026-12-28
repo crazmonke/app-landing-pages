@@ -2,6 +2,7 @@
 title: 'KOSPI Plunges 5% and Triggers a Sidecar: What Happened?'
 description: 'South Korea''s KOSPI fell 5.01% to 5,241.55 on December 4, triggering a sidecar. Here is how an OpenAI revenue report and Trump''s Nvidia remarks rattled markets.'
 pubDate: 2026-12-04
+category: economy
 tags: ['KOSPI', 'Sidecar', 'OpenAI', 'Samsung Electronics', 'SK Hynix']
 image: '/images/blog/2026-12-04-kospi-sidecar-news.jpg'
 imageAlt: 'Photo from news coverage: KOSPI Plunges 5% and Triggers a Sidecar: What Happened?'

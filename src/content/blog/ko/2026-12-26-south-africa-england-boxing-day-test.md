@@ -2,6 +2,7 @@
 title: 'South Africa vs England, 세계 1위 남아공은 왜 또 흔들리나'
 description: '크리켓 세계 1위 남아공이 잉글랜드와의 박싱데이 테스트 첫날 점심까지 72점에 4명을 잃었습니다. 1차전 218점 차 패배와 시리즈 전망을 쉽게 풀었습니다.'
 pubDate: 2026-12-26
+category: sports
 tags: ['South Africa vs England', '크리켓', '박싱데이 테스트', '남아공', '잉글랜드']
 image: '/images/blog/2026-12-26-south-africa-england-boxing-day-test-news.jpg'
 imageAlt: '잉글랜드와의 경기에서 타격하는 남아공의 마커스 애커먼'

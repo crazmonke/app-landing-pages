@@ -2,6 +2,7 @@
 title: '신진서, 승률 99% 바둑을 왜 졌나? ''작품'' 욕심 뒤 역전 우승'
 description: '신진서 9단이 명인전 결승 1국에서 AI 승률 99%를 지키지 못한 이유를 직접 밝혔습니다. 역전 우승과 상금 110억원, 17일 개막한 세계기선전까지 정리했습니다.'
 pubDate: 2026-12-17
+category: sports
 tags: ['신진서', '바둑', '명인전', '세계기선전', '박정환']
 image: '/images/blog/2026-12-17-shin-jinseo-99-percent-masterpiece-news.jpg'
 imageAlt: '한국일보와 인터뷰에 앞서 포즈를 취한 신진서 9단'

@@ -2,6 +2,7 @@
 title: '매진돼도 적자? AI 버튜버 뉴로사마가 LA 공연장에 선 이유'
 description: '사람이 연기하지 않는 AI 버튜버 뉴로사마의 첫 실제 공연이 LA에서 열리는 일정으로 매진됐습니다. 적자를 감수한 이유와 버추얼 유튜버와의 차이를 정리했습니다.'
 pubDate: 2026-12-20
+category: tech
 tags: ['버츄얼 유튜버', '뉴로사마', 'AI 버튜버', 'Neuro-sama', '트위치']
 image: '/images/blog/2026-12-20-neuro-sama-first-live-concert-news.jpg'
 imageAlt: '뉴로사마와 이블 뉴로 캐릭터가 그려진 LA 라이브 콘서트 홍보 일러스트'

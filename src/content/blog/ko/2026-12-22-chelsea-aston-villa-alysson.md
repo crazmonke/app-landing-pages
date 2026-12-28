@@ -2,6 +2,7 @@
 title: '첼시 vs 아스톤 빌라 0-2, 레드카드 취소 논란 진짜 쟁점은?'
 description: '아스톤 빌라가 10명으로 싸우고도 스탬퍼드 브리지에서 첼시를 2-0으로 꺾었습니다. 2골을 넣은 알리송의 퇴장이 VAR로 취소된 장면을 정리했습니다.'
 pubDate: 2026-12-22
+category: sports
 tags: ['첼시', '아스톤 빌라', '프리미어리그', 'VAR', '알리송']
 image: '/images/blog/2026-12-22-chelsea-aston-villa-alysson-news.jpg'
 imageAlt: '첼시 원정에서 골을 넣은 뒤 환호하는 아스톤 빌라의 알리송'

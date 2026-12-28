@@ -2,6 +2,7 @@
 title: 'Kim Jong Un''s China State Visit: Why It Matters'
 description: 'Kim Jong Un arrives in China on Dec. 1 for the first North Korean state visit in 44 years. What is confirmed, and what it could mean for US-China and US-North Korea talks.'
 pubDate: 2026-12-01
+category: politics
 tags: ['Kim Jong Un', 'North Korea', 'China', 'Xi Jinping']
 image: '/images/blog/2026-12-01-kim-jong-un-china-state-visit-news.jpg'
 imageAlt: 'Photo from news coverage: Kim Jong Un''s China State Visit: Why It Matters'

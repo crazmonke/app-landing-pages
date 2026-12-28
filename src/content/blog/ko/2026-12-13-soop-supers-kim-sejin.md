@@ -2,6 +2,7 @@
 title: '김세진 감독이 코트에 무릎 꿇은 이유…개막 7연패 SOOP의 반란'
 description: '해체 위기 팀을 인수한 막내 구단 SOOP 수퍼스가 개막 7연패 뒤 2승을 따냈습니다. 김세진 감독의 칭찬 장면과 팀 재건 과정, 남은 숙제를 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['김세진', 'SOOP 수퍼스', 'V리그', '여자배구', '박수빈']
 image: '/images/blog/2026-12-13-soop-supers-kim-sejin-news.jpg'
 imageAlt: 'SOOP 김세진 감독이 코트에 한쪽 무릎을 꿇고 선수에게 이야기하는 모습'

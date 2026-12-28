@@ -2,6 +2,7 @@
 title: 'Netanyahu Is Out After 19 Years: Who Is Gadi Eisenkot?'
 description: 'Israel''s parliament approved Gadi Eisenkot''s coalition 58-50, ending Benjamin Netanyahu''s rule. Who is the new PM, and can a minority government survive?'
 pubDate: 2026-12-11
+category: world
 tags: ['Netanyahu', 'Eisenkot', 'Israel', 'Middle East', 'World']
 image: '/images/blog/2026-12-11-eisenkot-netanyahu-ousted-news.jpg'
 imageAlt: 'New Israeli Prime Minister Gadi Eisenkot being congratulated in the Knesset in Jerusalem'

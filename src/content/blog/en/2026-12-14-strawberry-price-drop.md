@@ -2,6 +2,7 @@
 title: 'Why Korean strawberries just got 45% cheaper in a month'
 description: 'Strawberry prices in South Korea fell 45% in a month. Here is why a near-perfect growing season ended the era of "gold strawberries", and why the fruit is a winter treat in Korea.'
 pubDate: 2026-12-14
+category: economy
 tags: ['Strawberries', 'Korea food prices', 'Seolhyang', 'Tangerines', 'Korean food']
 image: '/images/blog/2026-12-14-strawberry-price-drop-news.jpg'
 imageAlt: 'A red basket full of freshly picked strawberries at a strawberry farm'

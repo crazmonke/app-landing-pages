@@ -2,6 +2,7 @@
 title: 'Why a Korean Sanitation Worker''s Sedan Sparked a Police Report'
 description: 'A citizen called police over a Grandeur sedan marked as a sanitation worker vehicle in Pyeongtaek. Police said it was on official duty, and netizens pushed back.'
 pubDate: 2026-12-08
+category: society
 tags: ['Korea', 'viral', 'sanitation worker', 'Pyeongtaek', 'social media']
 image: '/images/blog/2026-12-08-cleaner-grandeur-police-report-news.jpg'
 imageAlt: 'Photo from news coverage: Why a Korean Sanitation Worker''s Sedan Sparked a Police Report'

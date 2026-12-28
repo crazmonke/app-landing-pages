@@ -2,6 +2,7 @@
 title: 'Did AI Really Solve the Riemann Hypothesis? Why Math Is Quiet'
 description: 'An Anthropic mathematician says he found a Riemann Hypothesis proof with Claude, and it passed computer checking. Here is why mathematicians are still cautious.'
 pubDate: 2026-12-06
+category: tech
 tags: ['Riemann Hypothesis', 'Mathematics', 'AI', 'Claude', 'Millennium Problems']
 image: '/images/blog/2026-12-06-riemann-ai-proof-news.jpg'
 imageAlt: 'Photo from news coverage: Did AI Really Solve the Riemann Hypothesis? Why Math Is Quiet'

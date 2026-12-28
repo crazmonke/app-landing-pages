@@ -2,6 +2,7 @@
 title: 'Why Moon Hyung-bae''s "I Persuaded Them to 8-0" Remark Is Back'
 description: 'The former acting chief of Korea''s Constitutional Court said he worked to secure a unanimous ruling removing Yoon Suk Yeol. The comment is drawing fresh criticism.'
 pubDate: 2026-12-14
+category: politics
 tags: ['Moon Hyung-bae', 'Constitutional Court', 'Yoon Suk Yeol impeachment', 'Korean politics']
 image: '/images/blog/2026-12-14-moon-hyungbae-8-0-remark-news.jpg'
 imageAlt: 'Former acting Constitutional Court chief Moon Hyung-bae and former president Moon Jae-in in a YouTube video'

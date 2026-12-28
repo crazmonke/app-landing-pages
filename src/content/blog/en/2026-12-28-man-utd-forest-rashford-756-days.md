@@ -2,6 +2,7 @@
 title: 'Rashford Ends a 756-Day Wait. Are Man United Actually Safe Now?'
 description: 'Man United beat Nottingham Forest 2-0 to climb from last to 17th. The goals, the table, the protest and why the danger has not passed.'
 pubDate: 2026-12-28
+category: sports
 tags: ['Manchester United', 'Marcus Rashford', 'Nottingham Forest', 'Premier League', 'Pochettino']
 image: '/images/blog/2026-12-28-man-utd-forest-rashford-756-days-news.jpg'
 imageAlt: 'Marcus Rashford celebrating his goal for Manchester United against Nottingham Forest'

@@ -2,6 +2,7 @@
 title: 'Netflix Korea''s Christmas Lineup, and Why Harry Potter Isn''t on It'
 description: 'Brad Pitt''s Cliff Booth film, Cross 2, the end of Emily in Paris and live NFL: what Koreans are streaming this Christmas, with dates.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['Netflix', 'Korean movies', 'K-drama', 'streaming', 'Harry Potter']
 image: '/images/blog/2026-12-25-netflix-christmas-new-releases-news.jpg'
 imageAlt: 'Hwang Jung-min, left, and Yum Jung-ah in a scene from the Netflix film Cross 2'

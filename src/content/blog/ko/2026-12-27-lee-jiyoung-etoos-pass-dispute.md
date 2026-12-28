@@ -2,6 +2,7 @@
 title: '월 1만7천원 vs 46만원…이지영은 왜 이투스 인강을 멈추나'
 description: '사회탐구 강사 이지영이 이투스에 인강 공급 중단을 예고했습니다. 개인 패스 논란의 핵심과 28일 답변 시한, 수강생이 확인할 점을 정리했습니다.'
 pubDate: 2026-12-27
+category: society
 tags: ['이투스교육', '이지영', '이투스', '개인 패스', '인강']
 image: '/images/blog/2026-12-27-lee-jiyoung-etoos-pass-dispute-news.jpg'
 imageAlt: '입장을 밝히는 사회탐구 강사 이지영의 유튜브 영상 장면'

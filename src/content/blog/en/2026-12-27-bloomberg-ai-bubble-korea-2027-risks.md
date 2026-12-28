@@ -2,6 +2,7 @@
 title: 'If the AI Bubble Bursts, Taiwan and Korea Get Hurt Most: Bloomberg'
 description: 'Bloomberg modeled eight risks for 2027. Its AI bust scenario costs the world $1.7 trillion. What the numbers mean for Korea, and what they do not.'
 pubDate: 2026-12-27
+category: economy
 tags: ['AI bubble', 'South Korea', 'Bloomberg', 'Semiconductors', '2027 outlook']
 image: '/images/blog/2026-12-27-bloomberg-ai-bubble-korea-2027-risks-news.jpg'
 imageAlt: 'Visitors looking at a server DRAM display at a semiconductor exhibition in Seoul'

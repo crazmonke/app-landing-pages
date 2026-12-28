@@ -2,6 +2,7 @@
 title: '현대 싼타페 확 바뀌었는데 연비는 0.1 차이? 한눈에 총정리'
 description: '16일 공개된 더 뉴 싼타페의 달라진 점을 정리했습니다. 차세대 하이브리드, 세계 최초 테일게이트 센서, 그리고 아직 나오지 않은 가격까지 짚었습니다.'
 pubDate: 2026-12-16
+category: economy
 tags: ['싼타페', '현대차', '하이브리드', 'SUV', '신차']
 image: '/images/blog/2026-12-16-hyundai-santa-fe-facelift-news.jpg'
 imageAlt: '현대모터스튜디오 고양에서 공개된 녹색 계열의 더 뉴 싼타페'

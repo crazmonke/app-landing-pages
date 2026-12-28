@@ -2,6 +2,7 @@
 title: 'Jeju Airport Flights Cancelled by Gale: What Travelers Should Know'
 description: 'A strong wind advisory covered all of Jeju on December 5, cancelling and delaying dozens of flights. Here is the latest and what to expect.'
 pubDate: 2026-12-05
+category: society
 tags: ['Jeju', 'Jeju Airport', 'flight cancellations', 'wind advisory', 'Korea travel']
 image: '/images/blog/2026-12-05-jeju-wind-flights-news.jpg'
 imageAlt: 'Photo from news coverage: Jeju Airport Flights Cancelled by Gale: What Travelers Should Know'

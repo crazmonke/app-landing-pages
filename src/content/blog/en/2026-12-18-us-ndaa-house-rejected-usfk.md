@@ -2,6 +2,7 @@
 title: 'The US Defense Bill Failed Again. What It Means for Troops in Korea'
 description: 'The House rejected the annual defense bill 205-216, putting a 65-year streak at risk. What its limits on US troop cuts in Korea say, and what''s next.'
 pubDate: 2026-12-18
+category: world
 tags: ['NDAA', 'US Forces Korea', 'OPCON', 'US Congress', 'defense']
 image: '/images/blog/2026-12-18-us-ndaa-house-rejected-usfk-news.jpg'
 imageAlt: 'File photo of House Armed Services Chairman Mike Rogers, left, and ranking member Adam Smith'

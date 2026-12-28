@@ -2,6 +2,7 @@
 title: '아레마 대 페르십 6-3, 80분까지 지던 팀이 어떻게 뒤집었나'
 description: '인도네시아 슈퍼리그에서 페르십 반둥이 아레마 FC에 세 번 뒤지고도 6-3으로 이겼습니다. 골 순서와 역전의 이유, 달라진 순위를 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['아레마 FC', '페르십 반둥', 'arema fc vs persib bandung', '인도네시아 축구', '슈퍼리그']
 image: '/images/blog/2026-12-20-persib-arema-6-3-comeback-news.jpg'
 imageAlt: '비가 내리는 칸주루한 경기장에서 달리는 아레마와 페르십 선수들'

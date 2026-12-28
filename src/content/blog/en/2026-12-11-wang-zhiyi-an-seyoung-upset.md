@@ -2,6 +2,7 @@
 title: 'Wang Zhiyi Stuns An Se-young Again: Why 2 Wins Weren''t Enough'
 description: 'China''s Wang Zhiyi beat world No. 1 An Se-young at the BWF World Tour Finals, ending her 57-match streak and knocking her out on a tiebreaker.'
 pubDate: 2026-12-11
+category: sports
 tags: ['Wang Zhiyi', 'An Se-young', 'Badminton', 'BWF World Tour Finals']
 image: '/images/blog/2026-12-11-wang-zhiyi-an-seyoung-upset-news.jpg'
 imageAlt: 'An Se-young and Wang Zhiyi greet each other at the net after their match'

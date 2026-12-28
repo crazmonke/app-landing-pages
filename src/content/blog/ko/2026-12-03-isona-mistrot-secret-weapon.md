@@ -2,6 +2,7 @@
 title: '이소나 "교도소 드나들어" 비밀병기 정체? 미스트롯 포유'
 description: '미스트롯 포유 27회 예고에서 이소나가 비밀병기를 소개하다 "교도소를 많이 드나드셨다"고 말해 MC 붐이 당황했다.'
 pubDate: 2026-12-03
+category: entertainment
 tags: ['미스트롯 포유', '이소나', 'TV조선', '트로트']
 image: '/images/blog/2026-12-03-isona-mistrot-secret-weapon-news.jpg'
 imageAlt: '이소나 "교도소 드나들어" 비밀병기 정체? 미스트롯 포유 관련 기사 사진'

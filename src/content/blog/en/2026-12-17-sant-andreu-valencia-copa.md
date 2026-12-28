@@ -2,6 +2,7 @@
 title: 'Third-Tier Sant Andreu Had Valencia Beaten. Then Came Two Penalties'
 description: 'Valencia needed a stoppage-time penalty to escape third-tier Sant Andreu 2-1 in the Copa del Rey. How a Barcelona neighborhood club nearly did it.'
 pubDate: 2026-12-17
+category: sports
 tags: ['Sant Andreu', 'Valencia', 'Copa del Rey', 'Hugo Duro', 'football']
 image: '/images/blog/2026-12-17-sant-andreu-valencia-copa-news.jpg'
 imageAlt: 'Valencia and Sant Andreu players chasing the ball during the Copa del Rey tie at the Narcís Sala'

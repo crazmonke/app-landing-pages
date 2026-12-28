@@ -2,6 +2,7 @@
 title: '에브라 "맨유 강등되길 원한다"…진짜 강등되면 벌어질 일'
 description: '맨유 레전드 에브라가 친정팀의 강등을 바란다고 말했습니다. 구단주가 팔고 떠나길 기대한다는 이유인데, ESPN의 분석은 정반대입니다.'
 pubDate: 2026-12-17
+category: sports
 tags: ['맨체스터 유나이티드', '에브라', '루니', '글레이저', '해외축구']
 image: '/images/blog/2026-12-17-evra-man-utd-relegation-news.jpg'
 imageAlt: '크리스털 팰리스전 도중 벤치에서 머리를 감싸 쥔 맨유 포체티노 감독'

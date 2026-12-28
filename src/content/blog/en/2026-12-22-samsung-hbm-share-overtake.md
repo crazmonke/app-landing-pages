@@ -2,6 +2,7 @@
 title: 'Is SK hynix About to Lose the HBM Crown? Samsung''s 40% Forecast'
 description: 'Counterpoint Research expects Samsung to ship 40% of the world''s HBM next year versus SK hynix''s 37%. What the numbers measure, and what could still change.'
 pubDate: 2026-12-22
+category: tech
 tags: ['SK hynix', 'Samsung Electronics', 'HBM', 'HBM4', 'Semiconductors']
 image: '/images/blog/2026-12-22-samsung-hbm-share-overtake-news.jpg'
 imageAlt: 'A Samsung HBM4E memory chip placed next to a fingertip'

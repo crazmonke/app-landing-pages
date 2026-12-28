@@ -2,6 +2,7 @@
 title: 'ICE가 체포한 미국 시민 6835명, 홈페이지엔 왜 6명일까'
 description: '미국 이민세관단속국(ICE)이 시민권자 6835명을 체포했다고 의회에 알렸습니다. 숫자에 무엇이 섞여 있는지, 확인된 것과 모르는 것을 나눠 정리했습니다.'
 pubDate: 2026-12-26
+category: world
 tags: ['미국 이민세관단속국', 'ICE', '미국 이민', '시민권자', '트럼프']
 image: '/images/blog/2026-12-26-ice-6835-us-citizens-arrested-news.jpg'
 imageAlt: '워싱턴 ICE 본부 앞 집회에 참석한 델리아 라미레스 미 하원의원'

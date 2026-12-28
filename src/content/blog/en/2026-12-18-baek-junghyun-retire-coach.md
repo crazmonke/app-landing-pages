@@ -2,6 +2,7 @@
 title: 'Baek Jung-hyun Retires: Why the Samsung Lifer Flew to Australia'
 description: 'Samsung Lions lefty Baek Jung-hyun ended a 20-year, one-club career and went straight to Australia to train as a coach. His message and numbers.'
 pubDate: 2026-12-18
+category: sports
 tags: ['Baek Jung-hyun', 'Samsung Lions', 'KBO', 'retirement', 'Korean baseball']
 image: '/images/blog/2026-12-18-baek-junghyun-retire-coach-news.jpg'
 imageAlt: 'Baek Jung-hyun pitching in a blue Samsung Lions uniform'

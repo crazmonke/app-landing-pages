@@ -2,6 +2,7 @@
 title: 'Why DeNA wants ex-Astros slugger Nelson Velázquez: the DH arrives'
 description: 'Japanese media report that outfielder Nelson Velázquez, released by Houston to play in Asia, is joining the Yokohama DeNA BayStars. Stats, context and why Japan, not Korea.'
 pubDate: 2026-12-14
+category: sports
 tags: ['Nelson Velázquez', 'Yokohama DeNA BayStars', 'NPB', 'Designated hitter', 'Baseball']
 image: '/images/blog/2026-12-14-velazquez-dena-baystars-news.jpg'
 imageAlt: 'Nelson Velázquez in a Houston Astros uniform high-fiving teammates in the dugout'

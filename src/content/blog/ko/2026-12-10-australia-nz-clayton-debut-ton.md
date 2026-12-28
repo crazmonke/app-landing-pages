@@ -2,6 +2,7 @@
 title: '호주 vs 뉴질랜드 1차 테스트, 데뷔전 100점 클레이턴은 누구?'
 description: '호주와 뉴질랜드의 크리켓 테스트 시리즈 1차전 첫날, 데뷔전에 나선 잭 클레이턴이 109점 무패로 호주를 294-6으로 이끌었습니다. 핵심 장면과 숫자를 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['australia vs new zealand', '크리켓', '테스트 매치', '잭 클레이턴', '퍼스']
 image: '/images/blog/2026-12-10-australia-nz-clayton-debut-ton-news.jpg'
 imageAlt: '데뷔 테스트에서 100점을 달성한 뒤 헬멧과 배트를 들어 올리는 호주 잭 클레이턴'

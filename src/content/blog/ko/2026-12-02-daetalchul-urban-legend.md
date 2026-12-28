@@ -2,6 +2,7 @@
 title: '대탈출 도시괴담 첫방, 김동현도 비명? 달라진 점 총정리'
 description: '티빙 오리지널 ''대탈출: 도시괴담''이 2일 공개됩니다. 첫 대장 김종민, 공포에 질린 탈출러들, 부활한 대장 제도 등 알려진 정보를 정리했습니다.'
 pubDate: 2026-12-02
+category: entertainment
 tags: ['대탈출', '도시괴담', '티빙', '예능']
 image: '/images/blog/2026-12-02-daetalchul-urban-legend-news.jpg'
 imageAlt: '대탈출 도시괴담 첫방, 김동현도 비명? 달라진 점 총정리 관련 기사 사진'

@@ -2,6 +2,7 @@
 title: 'Kim Yeon-koung''s Wonderdogs Face a Pro Giant: Rookie Coach 2'
 description: 'In episode 9 of MBC variety show Rookie Coach Kim Yeon-koung 2, the Wonderdogs play pro club Hyundai E&C. Here is the context for international fans.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['Kim Yeon-koung', 'volleyball', 'Korean variety', 'Wonderdogs', 'MBC']
 image: '/images/blog/2026-12-08-new-coach-kim-yeonkoung-hyundai-news.jpg'
 imageAlt: 'Photo from news coverage: Kim Yeon-koung''s Wonderdogs Face a Pro Giant: Rookie Coach 2'

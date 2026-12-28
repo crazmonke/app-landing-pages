@@ -2,6 +2,7 @@
 title: 'Kim Hyung-yeon vs Han Dong-hoon: TV Clash Over Impeaching Top Judge'
 description: 'A former judge and a former prosecutor debated on KBS whether impeaching Chief Justice Cho Hee-dae is justified. Here is what each side argued.'
 pubDate: 2026-12-11
+category: politics
 tags: ['Kim Hyung-yeon', 'Han Dong-hoon', 'Cho Hee-dae', 'Impeachment', 'Korean politics']
 image: '/images/blog/2026-12-11-han-donghoon-kim-hyungyeon-debate-news.jpg'
 imageAlt: 'Kim Hyung-yeon and Han Dong-hoon debating in a KBS studio'

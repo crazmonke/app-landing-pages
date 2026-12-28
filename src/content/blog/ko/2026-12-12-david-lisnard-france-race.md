@@ -2,6 +2,7 @@
 title: '프랑스 대선 판 흔든 칸 시장 리스나르, 르펜 이길 수 있나'
 description: '여름까지 지지율 2%였던 칸 시장 다비드 리스나르가 프랑스 대선 3강으로 떠올랐습니다. 여론조사 숫자, 공약, 르펜과의 결선 가능성을 정리했습니다.'
 pubDate: 2026-12-12
+category: world
 tags: ['프랑스', '프랑스 대선', '다비드 리스나르', '마린 르펜', '칸']
 image: '/images/blog/2026-12-12-david-lisnard-france-race-news.jpg'
 imageAlt: '청중 앞에서 손을 흔드는 다비드 리스나르 칸 시장'

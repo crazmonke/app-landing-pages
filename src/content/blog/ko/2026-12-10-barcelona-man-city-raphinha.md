@@ -2,6 +2,7 @@
 title: '챔스 바르사, 맨시티 2-1 격파…요즘 ''하피냐 시대''인 이유'
 description: '바르셀로나가 챔스 리그 페이즈 6차전에서 맨시티를 2-1로 꺾었습니다. 결승골 하피냐의 시즌 기록과 발롱도르 거론 배경을 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['챔스', '챔피언스리그', '바르셀로나', '맨체스터 시티', '하피냐']
 image: '/images/blog/2026-12-10-barcelona-man-city-raphinha-news.jpg'
 imageAlt: '캄노우에서 골을 넣은 뒤 공중으로 뛰어올라 기뻐하는 바르셀로나 하피냐'

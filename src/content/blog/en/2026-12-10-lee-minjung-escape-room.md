@@ -2,6 +2,7 @@
 title: 'Lee Min-jung Laughs at a Fake Lee Byung-hun: "That''s Not Him"'
 description: 'Actress Lee Min-jung''s YouTube escape-room episode went viral after two comedians showed up dressed as her husband, Squid Game star Lee Byung-hun.'
 pubDate: 2026-12-10
+category: entertainment
 tags: ['Lee Min-jung', 'Lee Byung-hun', 'Kim Hae-jun', 'Hwang Je-sung', 'K-entertainment']
 image: '/images/blog/2026-12-10-lee-minjung-escape-room-news.jpg'
 imageAlt: 'Actors Lee Min-jung and Lee Byung-hun arriving together at an event'

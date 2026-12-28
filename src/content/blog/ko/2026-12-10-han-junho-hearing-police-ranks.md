@@ -2,6 +2,7 @@
 title: '경찰 계급 몇 개? 한준호 청문회 오답 논란 한눈에'
 description: '한준호 행안부 장관 후보자가 10일 인사청문회에서 경찰 계급과 일반조정교부금 질문에 부정확하게 답했습니다. 무엇이 틀렸고 왜 논란인지 정리했습니다.'
 pubDate: 2026-12-10
+category: politics
 tags: ['한준호', '경찰 계급', '인사청문회', '행정안전부', '일반조정교부금']
 image: '/images/blog/2026-12-10-han-junho-hearing-police-ranks-news.jpg'
 imageAlt: '국회 행정안전위원회 인사청문회에서 답변하는 한준호 행정안전부 장관 후보자'

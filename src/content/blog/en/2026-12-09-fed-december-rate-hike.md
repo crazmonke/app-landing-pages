@@ -2,6 +2,7 @@
 title: 'Hawkish Fed Set to Hike: Why 2027 Is the Real Question'
 description: 'Wall Street expects the Fed to raise rates by 25 basis points in December. The real debate is how many more hikes come in 2027, and Trump is pushing back.'
 pubDate: 2026-12-09
+category: economy
 tags: ['Federal Reserve', 'FOMC', 'interest rates', 'dot plot', 'hawkish']
 image: '/images/blog/2026-12-09-fed-december-rate-hike-news.jpg'
 imageAlt: 'A speaker at the Federal Reserve press briefing podium'

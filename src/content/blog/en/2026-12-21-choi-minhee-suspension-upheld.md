@@ -2,6 +2,7 @@
 title: 'Why Korea''s Ruling Party Just Benched Choi Min-hee for Two Years'
 description: 'The Democratic Party''s ethics tribunal rejected Choi Min-hee''s appeal, confirming a two-year suspension that costs her a leadership seat and a 2028 nomination.'
 pubDate: 2026-12-21
+category: politics
 tags: ['Choi Min-hee', 'Democratic Party', 'South Korea politics', 'Party discipline', 'Jung Chung-rae']
 image: '/images/blog/2026-12-21-choi-minhee-suspension-upheld-news.jpg'
 imageAlt: 'Choi Min-hee speaking at a press conference in front of the South Korean flag'

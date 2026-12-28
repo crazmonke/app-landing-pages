@@ -2,6 +2,7 @@
 title: '김신영 봄동비빔국수가 최고의 1분, 나혼산 덩어리즈 파티 총정리'
 description: '25일 ‘나 혼자 산다’에서 김신영이 구성환, 이선민과 크리스마스 파티를 열었습니다. 메뉴와 생일 선물, 시청률 흐름, 베스트 커플상까지 정리했습니다.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['김신영', '나 혼자 산다', '덩어리즈', '구성환', '이선민']
 image: '/images/blog/2026-12-26-kim-shinyoung-i-live-alone-christmas-news.jpg'
 imageAlt: '‘나 혼자 산다’ 덩어리즈 구성환, 김신영, 이선민'

@@ -2,6 +2,7 @@
 title: '9 Goal Contributions in Two Years, 11 Already: Eom Ji-sung''s Surge'
 description: 'Swansea''s South Korean winger Eom Ji-sung set up a goal in the 2-2 draw at Wolves. What changed this season, in numbers and tactics.'
 pubDate: 2026-12-27
+category: sports
 tags: ['Eom Ji-sung', 'Swansea City', 'Wolves', 'Championship', 'South Korea']
 image: '/images/blog/2026-12-27-eom-jisung-wolves-assist-career-high-news.jpg'
 imageAlt: 'Eom Ji-sung celebrating a goal for Swansea City'

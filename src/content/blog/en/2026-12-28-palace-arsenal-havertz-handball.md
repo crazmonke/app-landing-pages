@@ -2,6 +2,7 @@
 title: 'Was It Handball? The Havertz Goal That Still Didn''t Save Arsenal'
 description: 'Arsenal drew 1-1 at Crystal Palace after a disputed Havertz goal survived VAR. Why it stood, what went wrong and how the title race looks.'
 pubDate: 2026-12-28
+category: sports
 tags: ['Arsenal', 'Crystal Palace', 'Kai Havertz', 'VAR', 'Premier League']
 image: '/images/blog/2026-12-28-palace-arsenal-havertz-handball-news.jpg'
 imageAlt: 'Crystal Palace''s Axel Disasi beside Arsenal goalkeeper David Raya on the ground'

@@ -2,6 +2,7 @@
 title: '신인감독 김연경2, 김연경 보고 만든 팀과 격돌…경일대전 총정리'
 description: '신인감독 김연경2 10회 원더독스의 상대는 김연경의 올림픽 활약을 보고 창단한 경일대였습니다. 단체 기합 사연, 선발 세터 김다솔, 시청률 흐름을 정리했습니다.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['신인감독 김연경', '김연경', '원더독스', '경일대', 'MBC 예능']
 image: '/images/blog/2026-12-14-kim-yeonkoung-kyungil-news.jpg'
 imageAlt: '신인감독 김연경2 방송 화면 속 김연경 감독과 경일대 코칭스태프'

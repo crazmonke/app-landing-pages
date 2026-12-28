@@ -2,6 +2,7 @@
 title: '하정우♥차정원 결혼식, 사회·축가·하객 라인업 한눈에'
 description: '하정우와 차정원이 13일 서울 신라호텔에서 비공개로 결혼했습니다. 김남길·주지훈 사회, 성시경·잔나비 축가, 박찬욱·나홍진 등 하객까지 정리했습니다.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['하정우', '차정원', '결혼식', '연예', '영화']
 image: '/images/blog/2026-12-14-ha-jungwoo-cha-jungwon-wedding-news.jpg'
 imageAlt: '공식 행사에 참석한 배우 하정우(왼쪽)와 차정원(오른쪽)'

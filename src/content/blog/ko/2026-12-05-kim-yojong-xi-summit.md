@@ -2,6 +2,7 @@
 title: '김주애는 왜 안 보였나, 김여정 북중회담 배석 이유'
 description: '김정은의 중국 국빈방문에서 딸 김주애는 보이지 않았고, 김여정이 북중 정상회담에 배석했습니다. 이 장면이 주목받는 이유를 정리했습니다.'
 pubDate: 2026-12-05
+category: politics
 tags: ['김주애', '김여정', '북중 정상회담', '김정은', '시진핑']
 image: '/images/blog/2026-12-05-kim-yojong-xi-summit-news.jpg'
 imageAlt: '김주애는 왜 안 보였나, 김여정 북중회담 배석 이유 관련 기사 사진'

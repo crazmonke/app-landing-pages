@@ -2,6 +2,7 @@
 title: 'A 4.96 ERA and a New Deal: Why Lotte Kept Jeremy Beasley'
 description: 'The Lotte Giants re-signed Jeremy Beasley ($1.1M) and Elvin Rodriguez ($1.3M), keeping all four foreign players after a third straight 7th-place finish.'
 pubDate: 2026-12-11
+category: sports
 tags: ['Jeremy Beasley', 'Lotte Giants', 'KBO', 'Baseball']
 image: '/images/blog/2026-12-11-beasley-lotte-re-sign-news.jpg'
 imageAlt: 'A Lotte Giants foreign pitcher throwing in a road uniform'

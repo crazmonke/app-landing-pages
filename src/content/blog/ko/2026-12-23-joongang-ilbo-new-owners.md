@@ -2,6 +2,7 @@
 title: '중앙일보 새 주인은 둘? 47.27% 대 47.27% 공동경영 총정리'
 description: '공정위가 다우키움·CJ 컨소시엄의 중앙일보 인수를 승인했습니다. 5200억 원의 구조, 지분이 똑같은 이유, 새 대표와 남은 논란을 한눈에 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['중앙일보', '다우키움', 'CJ', '신세계', '워크아웃']
 image: '/images/blog/2026-12-23-joongang-ilbo-new-owners-news.jpg'
 imageAlt: '서울에 있는 중앙일보 사옥 외관'

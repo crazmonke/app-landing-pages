@@ -2,6 +2,7 @@
 title: 'Why Two Korean Stars Son Hid His Name and Loaded Parcels'
 description: 'Yoo Ji-sang, son of actors Yoo Dong-geun and Jeon In-hwa, told a KBS show about warehouse shifts, a JYP offer and auditioning in secret.'
 pubDate: 2026-12-19
+category: entertainment
 tags: ['Yoo Ji-sang', 'Jeon In-hwa', 'Yoo Dong-geun', 'Korean variety shows', 'Super Band']
 image: '/images/blog/2026-12-19-yoo-jisang-jeon-inhwa-son-news.jpg'
 imageAlt: 'Yoo Ji-sang being interviewed on the KBS show Stars Top Recipe at Fun-Staurant'

@@ -2,6 +2,7 @@
 title: 'Why Kang Sung-tae Says a Perfect Exam Won''t Get You Into SNU'
 description: 'Korean study YouTuber Kang Sung-tae attacked Seoul National University''s plan to double the weight of high school records in its exam-based admissions. Here is what changes and what each side says.'
 pubDate: 2026-12-12
+category: society
 tags: ['Kang Sung-tae', 'Seoul National University', 'Korean college admissions', 'Suneung', 'Education']
 image: '/images/blog/2026-12-12-kang-sungtae-snu-jeongsi-news.jpg'
 imageAlt: 'Kang Sung-tae speaking into a studio microphone'

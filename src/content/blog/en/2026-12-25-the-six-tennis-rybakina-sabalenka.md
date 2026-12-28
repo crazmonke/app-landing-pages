@@ -2,6 +2,7 @@
 title: 'Why Are Tennis''s Top 3 Women in Korea for Christmas?'
 description: 'Rybakina, Andreeva, Sabalenka and three more stars meet in Incheon for The Six. Schedule, prize money and what to watch.'
 pubDate: 2026-12-25
+category: sports
 tags: ['tennis', 'Elena Rybakina', 'Aryna Sabalenka', 'Naomi Osaka', 'South Korea']
 image: '/images/blog/2026-12-25-the-six-tennis-rybakina-sabalenka-news.jpg'
 imageAlt: 'The six players of The Six lined up at a press conference'

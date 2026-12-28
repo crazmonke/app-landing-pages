@@ -2,6 +2,7 @@
 title: 'Why Is Lee Junho Tearing Down His $12M Seoul Building?'
 description: '2PM star Lee Junho is reportedly demolishing a Gangnam building he bought for 17.5 billion won to build a new one. The numbers, the history and what is unconfirmed.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['Lee Junho', '2PM', 'K-pop', 'Seoul real estate', 'Gangnam']
 image: '/images/blog/2026-12-18-lee-junho-sinsa-building-news.jpg'
 imageAlt: '2PM member and actor Lee Junho in a denim jacket'

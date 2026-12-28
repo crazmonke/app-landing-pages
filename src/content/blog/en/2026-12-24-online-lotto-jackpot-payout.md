@@ -2,6 +2,7 @@
 title: 'Korea Lotto Jackpots Go Online: Why Winners Can Skip the Bank'
 description: 'From January 9, online Lotto winners in Korea can collect even a jackpot without a bank visit. Seven other lottery games are being scrapped.'
 pubDate: 2026-12-24
+category: society
 tags: ['Korea lottery', 'Lotto', 'Speetto 2000', 'electronic lottery', 'Daily Ball']
 image: '/images/blog/2026-12-24-online-lotto-jackpot-payout-news.jpg'
 imageAlt: 'A person viewing the number selection screen for online Lotto on a smartphone'

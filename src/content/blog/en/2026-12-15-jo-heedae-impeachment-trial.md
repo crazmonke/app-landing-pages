@@ -2,6 +2,7 @@
 title: 'Korea''s first chief justice impeachment trial: what starts Dec 29'
 description: 'Korea''s Constitutional Court will open preparatory hearings on Chief Justice Jo Hee-dae''s impeachment on Dec 29. Who is on the bench, who defends him, and the key fights.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Jo Hee-dae', 'Impeachment', 'Constitutional Court', 'South Korea', 'Judiciary']
 image: '/images/blog/2026-12-15-jo-heedae-impeachment-trial-news.jpg'
 imageAlt: 'The stone gate sign of the Constitutional Court of Korea in Seoul'

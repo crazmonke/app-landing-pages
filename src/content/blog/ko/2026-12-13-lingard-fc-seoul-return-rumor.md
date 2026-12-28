@@ -2,6 +2,7 @@
 title: '린가드 FC서울 복귀설, 진짜일까? 브라질 보도와 본인 속내 정리'
 description: '브라질 매체가 린가드의 코린치안스 결별과 FC서울 등 한국 구단의 관심을 보도했습니다. 확인된 사실과 아직 보도뿐인 내용을 나눠 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['제시 린가드', 'FC서울', '코린치안스', 'K리그', '이적설']
 image: '/images/blog/2026-12-13-lingard-fc-seoul-return-rumor-news.jpg'
 imageAlt: 'FC서울 유니폼을 입은 린가드가 머플러를 두르고 관중에게 손을 흔드는 모습'

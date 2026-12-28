@@ -2,6 +2,7 @@
 title: 'He Texted a "Rookie" Advice. The Rookie Had 24 Years of Credits'
 description: 'Cha In-pyo mistook Cross 2 co-star Yoon Kyung-ho for a newcomer. What he said, why Koreans are split, and an early review of the Netflix film.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['Cha In-pyo', 'Yoon Kyung-ho', 'Cross 2', 'Netflix', 'Korean film']
 image: '/images/blog/2026-12-25-cha-inpyo-yoon-kyungho-cross-2-news.jpg'
 imageAlt: 'Actors Cha In-pyo (left) and Yoon Kyung-ho at the press event for the Netflix film Cross 2'

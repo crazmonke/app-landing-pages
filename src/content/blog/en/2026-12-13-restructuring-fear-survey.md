@@ -2,6 +2,7 @@
 title: '1 in 3 Korean Workers Fear Layoffs. Why High Earners Worry Most'
 description: 'A survey by labour group Gapjil 119 found 32.8% of Korean workers think they could be restructured out within a year, with big-company, high-paid staff seeing the most buyouts.'
 pubDate: 2026-12-13
+category: economy
 tags: ['South Korea', 'Layoffs', 'Jobs', 'Restructuring', 'Labour']
 image: '/images/blog/2026-12-13-restructuring-fear-survey-news.jpg'
 imageAlt: 'Office workers crossing a street in Seoul on their way to work'

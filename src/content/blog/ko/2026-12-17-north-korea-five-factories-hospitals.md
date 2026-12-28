@@ -2,6 +2,7 @@
 title: '북한 공장 5개 지역 동시 준공, 그런데 ''병원''은 왜 안 보일까'
 description: '북한이 개성 판문구역 등 5개 지역에서 지방공장을 같은 날 준공했습니다. 올해 함께 짓겠다던 병원 소식은 아직 없습니다. 지방발전 20×10의 현재를 정리했습니다.'
 pubDate: 2026-12-17
+category: politics
 tags: ['북한', '지방공장', '지방발전 20×10', '개성 판문구역', '김정은']
 image: '/images/blog/2026-12-17-north-korea-five-factories-hospitals-news.jpg'
 imageAlt: '남포시 대안구역 종합봉사소 앞에 모인 북한 주민들'

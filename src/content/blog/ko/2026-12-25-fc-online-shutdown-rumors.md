@@ -2,6 +2,7 @@
 title: 'FC온라인 서비스 종료설, 진짜일까? 2027년 계약의 비밀'
 description: '넥슨이 FC온라인 2027년 일정을 공개하며 종료설에 선을 그었습니다. 그래도 불안이 남는 이유를 계약과 차기작 이야기로 정리했습니다.'
 pubDate: 2026-12-25
+category: tech
 tags: ['FC온라인', '피파온라인', '넥슨', 'EA', '게임']
 image: '/images/blog/2026-12-25-fc-online-shutdown-rumors-news.jpg'
 imageAlt: '탁자에 마주 앉아 이야기하는 FC온라인 운영 계획 영상 속 두 출연자'

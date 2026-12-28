@@ -2,6 +2,7 @@
 title: '컬리푸드페스타에 왜 캐리어를? CJ제일제당 햇반 파티 총정리'
 description: '컬리푸드페스타 2026 사전 티켓 2만 3천여 장이 완판됐습니다. CJ제일제당 햇반 30주년 부스와 1시간 대기 부스, 온라인 기획전을 정리했습니다.'
 pubDate: 2026-12-19
+category: economy
 tags: ['CJ제일제당', '컬리푸드페스타', '햇반', '컬리', '대상']
 image: '/images/blog/2026-12-19-kurly-food-festa-hetbahn-30-news.jpg'
 imageAlt: '관람객으로 붐비는 컬리푸드페스타 2026의 CJ제일제당 햇반 30주년 부스'

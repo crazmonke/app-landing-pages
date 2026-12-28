@@ -2,6 +2,7 @@
 title: '문재인은 왜 국민참여재판을 포기했나…3월 재판 쟁점 총정리'
 description: '문재인 전 대통령 측이 국민참여재판 배제 결정에 항고하지 않기로 했습니다. 배심원 재판이 무산된 이유와 양측 주장, 3월 첫 공판 일정을 정리했습니다.'
 pubDate: 2026-12-23
+category: politics
 tags: ['문재인', '국민참여재판', '이상직', '서울중앙지법', '특검']
 image: '/images/blog/2026-12-23-moon-jaein-jury-trial-dropped-news.jpg'
 imageAlt: '자리에 앉아 이야기하는 문재인 전 대통령'

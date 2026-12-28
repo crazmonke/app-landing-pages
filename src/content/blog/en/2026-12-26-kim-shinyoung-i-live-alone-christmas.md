@@ -2,6 +2,7 @@
 title: 'Kim Shin-young''s Christmas Noodles Won the Night on I Live Alone'
 description: 'Spicy noodles were the most-watched minute of I Live Alone''s Christmas episode. Meet the trio behind them and see what the ratings say.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['Kim Shin-young', 'I Live Alone', 'Home Alone', 'MBC', 'Korean variety show']
 image: '/images/blog/2026-12-26-kim-shinyoung-i-live-alone-christmas-news.jpg'
 imageAlt: 'Koo Sung-hwan, Kim Shin-young and Lee Sun-min on I Live Alone'

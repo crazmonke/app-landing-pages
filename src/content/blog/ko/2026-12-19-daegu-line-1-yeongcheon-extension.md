@@ -2,6 +2,7 @@
 title: '대구 1호선 영천 연장, 노선 왜 또 바뀌었나? 총정리'
 description: '대구도시철도 1호선 영천 금호 연장 노선이 다시 조정됐습니다. 바뀐 이유와 사업비 15% 제한, 분담금, 개통 목표를 정리했습니다.'
 pubDate: 2026-12-19
+category: society
 tags: ['대구 도시철도 1호선', '영천 연장', '금호읍', '하양역', '경산']
 image: '/images/blog/2026-12-19-daegu-line-1-yeongcheon-extension-news.jpg'
 imageAlt: '18일 영천 금호읍에서 열린 대구도시철도 1호선 연장 공청회에 참석한 주민과 토론자들'

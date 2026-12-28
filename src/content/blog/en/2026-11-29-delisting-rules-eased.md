@@ -2,6 +2,7 @@
 title: 'Korea Eases Delisting Rules for Profitable Small Caps'
 description: 'Korea Exchange will let companies below the market-cap floor avoid watchlist status if they are profitable. What changes, and when it takes effect.'
 pubDate: 2026-11-29
+category: economy
 tags: ['Korea Stock Market', 'Delisting', 'KOSDAQ', 'Korea Exchange']
 image: '/images/blog/2026-11-29-delisting-rules-eased-news.jpg'
 imageAlt: 'Photo from news coverage: Korea Eases Delisting Rules for Profitable Small Caps'

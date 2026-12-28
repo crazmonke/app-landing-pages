@@ -2,6 +2,7 @@
 title: '방어진 앞바다 북한 추정 목선, 오리발·배낭과는 무슨 관계?'
 description: '울산 방어진 동쪽 30km 해상에서 북한 것으로 추정되는 목선이 발견됐습니다. 당국의 결론과 과거 사례, 남은 의문을 정리했습니다.'
 pubDate: 2026-12-19
+category: politics
 tags: ['방어진', '울산', '북한 목선', '울산해경', '동해']
 image: '/images/blog/2026-12-19-ulsan-bangeojin-wooden-boat-news.jpg'
 imageAlt: '표류 목선을 인양한 울산해양경찰서 청사 전경(목선 사진은 공개 보도에서 확인되지 않음)'

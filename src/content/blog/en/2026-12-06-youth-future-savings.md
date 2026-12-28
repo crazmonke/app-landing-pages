@@ -2,6 +2,7 @@
 title: 'Korea''s Youth Future Savings Account: What Changes in 2027'
 description: '414,000 young Koreans opened a Youth Future Savings account in round two. Round three drops the income cap and raises government matching. Here is what changes.'
 pubDate: 2026-12-06
+category: economy
 tags: ['Youth Future Savings', 'savings', 'South Korea', 'Financial Services Commission', 'young adults']
 image: '/images/blog/2026-12-06-youth-future-savings-news.jpg'
 imageAlt: 'Photo from news coverage: Korea''s Youth Future Savings Account: What Changes in 2027'

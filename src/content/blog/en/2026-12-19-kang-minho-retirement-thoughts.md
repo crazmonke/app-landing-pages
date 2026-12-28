@@ -2,6 +2,7 @@
 title: 'He Finally Won a Title at 41. Why Is Kang Min-ho Pondering the End?'
 description: 'Samsung Lions catcher Kang Min-ho says he is unsure about playing beyond 2027. What he said, his numbers and why Choi Hyoung-woo differs.'
 pubDate: 2026-12-19
+category: sports
 tags: ['Kang Min-ho', 'Samsung Lions', 'KBO', 'Choi Hyoung-woo', 'baseball']
 image: '/images/blog/2026-12-19-kang-minho-retirement-thoughts-news.jpg'
 imageAlt: 'Samsung catcher Kang Min-ho putting on a winner''s medal beside the Korean Series trophy'

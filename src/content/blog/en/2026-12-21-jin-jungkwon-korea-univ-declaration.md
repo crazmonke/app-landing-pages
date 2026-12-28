@@ -2,6 +2,7 @@
 title: '"Now You''re Chun Doo-hwan": Jin Joong-kwon''s Student Protest Clash'
 description: 'Over 2,000 Korea University students condemned the impeachment of Korea''s chief justice. A "class background" critique sparked a sharp reply from Jin Joong-kwon.'
 pubDate: 2026-12-21
+category: politics
 tags: ['Jin Joong-kwon', 'Korea University', 'Student protest', 'Jo Hee-dae', 'South Korea']
 image: '/images/blog/2026-12-21-jin-jungkwon-korea-univ-declaration-news.jpg'
 imageAlt: 'Korea University students carrying a flag at night on their way to a student general assembly'

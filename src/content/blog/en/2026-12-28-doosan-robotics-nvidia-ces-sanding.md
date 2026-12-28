@@ -2,6 +2,7 @@
 title: 'Doosan’s Nvidia-Powered Robot Decides How to Sand a Car Door Itself'
 description: 'Doosan Robotics will debut an AI sanding robot at CES 2027. What the 84% speed claim really measures, and what the company has not said.'
 pubDate: 2026-12-28
+category: tech
 tags: ['Doosan Robotics', 'Nvidia', 'CES 2027', 'Robotics', 'Physical AI']
 image: '/images/blog/2026-12-28-doosan-robotics-nvidia-ces-sanding-news.jpg'
 imageAlt: 'A Doosan collaborative robot in a promotional image for its Agentic Sanding solution'

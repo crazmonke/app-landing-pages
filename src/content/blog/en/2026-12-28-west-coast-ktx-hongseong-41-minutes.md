@@ -2,6 +2,7 @@
 title: 'How 4 Miles of New Track Cuts a 2-Hour Korean Train Ride to 41 Minutes'
 description: 'A short rail link will let KTX trains reach South Korea’s west coast from Seoul. The route, the cost and why opening slipped to 2035.'
 pubDate: 2026-12-28
+category: society
 tags: ['KTX', 'South Korea', 'High-speed rail', 'Seoul', 'Travel']
 image: '/images/blog/2026-12-28-west-coast-ktx-hongseong-41-minutes-news.jpg'
 imageAlt: 'A KTX-Cheongryong high-speed train on the tracks'

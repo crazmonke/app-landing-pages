@@ -2,6 +2,7 @@
 title: '퇴직연금 푸른씨앗, 1월부터 100인 미만도 된다? 총정리'
 description: '중소기업 퇴직연금 푸른씨앗 적립금이 2조 원을 넘었습니다. 2027년 1월 달라지는 가입 대상, 지원금의 함정, 수익률을 볼 때 주의할 점을 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['연금', '푸른씨앗', '퇴직연금', '근로복지공단', '중소기업']
 image: '/images/blog/2026-12-23-pureunssiat-pension-100-employees-news.jpg'
 imageAlt: '퇴직연금과 IRP를 알리는 푸른씨앗 홍보 현수막'

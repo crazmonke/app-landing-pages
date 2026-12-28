@@ -2,6 +2,7 @@
 title: '김연경은 왜 화났나…매 경기 뛰어도 FA 못 되는 새 기준 논란'
 description: '김연경이 배구연맹의 여자부 보수 축소와 FA 기준 변경을 공개 비판했습니다. 무엇이 바뀌고 누가 손해를 보는지 숫자로 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['김연경', 'KOVO', '여자배구', 'FA', '샐러리캡']
 image: '/images/blog/2026-12-20-kim-yeonkoung-kovo-fa-rule-news.jpg'
 imageAlt: '두 손을 모으고 생각에 잠긴 김연경'

@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import ListNav from './ListNav.astro';
+import { UI, prefix, getMonths, formatMonth, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = UI[lang];
+const months = [...(await getMonths(lang))];
+const alternates = [{ lang: 'ko' as Lang, href: '/archive/' }, { lang: 'en' as Lang, href: '/en/archive/' }];
+---
+<Base lang={lang} title={t.archive} alternates={alternates}>
+  <h1 class="page-title">{t.archive}</h1>
+  <p class="page-sub">{t.siteDescription}</p>
+  <ListNav lang={lang} current="archive" />
+  <ul class="month-list">
+    {months.map(([key, posts]) => (
+      <li><a href={`${prefix(lang)}/archive/${key}/`}><span>{formatMonth(key, lang)}</span><span class="count">{posts.length}</span></a></li>
+    ))}
+  </ul>
+</Base>

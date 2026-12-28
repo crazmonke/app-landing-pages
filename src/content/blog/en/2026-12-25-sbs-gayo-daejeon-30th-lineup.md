@@ -2,6 +2,7 @@
 title: 'SBS Gayo Daejeon 2026 Lineup: Why 22 + 23 Acts Makes 44'
 description: 'Korea''s Christmas K-pop show marks its 30th edition with two nights for the first time. The full lineup, hosts, broadcast times and day-one highlights.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['K-pop', 'SBS Gayo Daejeon', 'SHINee', 'Stray Kids', 'South Korea']
 image: '/images/blog/2026-12-25-sbs-gayo-daejeon-30th-lineup-news.jpg'
 imageAlt: 'Yeonjun, An Yujin and Sungchan hosting day one of the 2026 SBS Gayo Daejeon'

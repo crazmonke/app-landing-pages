@@ -2,6 +2,7 @@
 title: 'Why Did the USMNT Pick Roberto Martínez? The Korea Link, Explained'
 description: 'Roberto Martínez will coach the US men''s team through the 2030 World Cup. His record, the five boxes he had to tick, and why the news is trending in Korea.'
 pubDate: 2026-12-22
+category: sports
 tags: ['Roberto Martínez', 'USMNT', 'U.S. Soccer', 'South Korea', '2030 World Cup']
 image: '/images/blog/2026-12-22-roberto-martinez-usmnt-news.jpg'
 imageAlt: 'Roberto Martínez standing on a staircase beneath the U.S. Soccer crest'

@@ -2,6 +2,7 @@
 title: '비니시우스 아스널 임대설 진짜? 무리뉴 ‘매각 금지’ 요청 보도 나왔다'
 description: '스카이스포츠는 레알이 비니시우스 임대에 열려 있다고 했고, 디 애슬레틱발 보도는 무리뉴가 1월 매각 금지를 요청했다고 전합니다. 엇갈린 두 보도를 비교했습니다.'
 pubDate: 2026-12-26
+category: sports
 tags: ['비니시우스', '무리뉴', '아스널', '레알 마드리드', '이적시장']
 image: '/images/blog/2026-12-26-vinicius-arsenal-loan-mourinho-news.jpg'
 imageAlt: '벤치에 앉아 턱을 괸 비니시우스 주니어'

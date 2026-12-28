@@ -2,6 +2,7 @@
 title: '최민희 재심 기각, 당원권 정지 2년 확정…최고위원·총선 출마는?'
 description: '민주당 윤리심판원이 최민희 최고위원의 재심 신청을 기각해 당원권 정지 2년이 확정됐습니다. 징계 이유와 파장, 친명·친청 갈등 전망을 정리했습니다.'
 pubDate: 2026-12-21
+category: politics
 tags: ['최민희', '더불어민주당', '윤리심판원', '정청래', '김민석']
 image: '/images/blog/2026-12-21-choi-minhee-suspension-upheld-news.jpg'
 imageAlt: '태극기 앞에서 원고를 들고 기자회견을 하는 최민희 최고위원'

@@ -2,6 +2,7 @@
 title: '이대호 ''은퇴'' 선언? 런닝맨 연봉 5천원이 4만5천원 된 이유'
 description: '27일 런닝맨에서 이대호가 연봉 협상 중 ''방송 은퇴''까지 꺼내며 몸값을 끌어올렸습니다. 금액이 오른 과정과 류현진과의 차이, 게임 규칙을 정리했습니다.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['이대호', '런닝맨', '류현진', '유재석', '스토브리그']
 image: '/images/blog/2026-12-27-lee-daeho-running-man-contract-news.jpg'
 imageAlt: '''2027 드래프트'' 배경 앞에서 엄지를 든 이대호와 주먹을 쥔 유재석'

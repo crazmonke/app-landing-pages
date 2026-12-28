@@ -2,6 +2,7 @@
 title: '신민아, 美 할리우드 한인 시상식 수상…재혼황후 진짜 성적은?'
 description: '신민아가 LA에서 열린 제2회 KALH 아너스에서 재혼 황후로 여배우상을 받았습니다. 어떤 상인지, 함께 수상한 이창동·이성진, 작품 성과를 정리했습니다.'
 pubDate: 2026-12-15
+category: entertainment
 tags: ['신민아', '재혼 황후', 'KALH', '이창동', '이성진']
 image: '/images/blog/2026-12-15-shin-mina-kalh-award-news.jpg'
 imageAlt: '검은 드레스를 입은 신민아가 KALH 아너스 시상식 무대와 포토월에서 트로피를 들고 있는 모습'

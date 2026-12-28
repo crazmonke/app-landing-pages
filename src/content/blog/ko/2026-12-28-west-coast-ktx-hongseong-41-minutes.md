@@ -2,6 +2,7 @@
 title: '서울~홍성 2시간이 41분? 서해안 KTX, 6.3km가 바꾸는 것'
 description: '용산~홍성 41분, 군산 72분. 서해선과 경부고속선을 잇는 6.3km 연결선의 노선과 사업비, 개통이 2035년으로 밀린 배경을 정리했습니다.'
 pubDate: 2026-12-28
+category: society
 tags: ['서해안 KTX', '고속철도', '서해선', '홍성', '군산']
 image: '/images/blog/2026-12-28-west-coast-ktx-hongseong-41-minutes-news.jpg'
 imageAlt: '선로 위를 달리는 KTX-청룡 열차'

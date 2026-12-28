@@ -2,6 +2,7 @@
 title: 'Five Goals, All Off the Bench: Why Won''t Beşiktaş Start Oh?'
 description: 'South Korea striker Oh Hyeon-gyu scored twice within nine minutes of coming on for Beşiktaş. All five of his league goals have come as a substitute.'
 pubDate: 2026-12-17
+category: sports
 tags: ['Oh Hyeon-gyu', 'Beşiktaş', 'Süper Lig', 'Dušan Vlahović', 'South Korea football']
 image: '/images/blog/2026-12-17-oh-hyeon-gyu-super-sub-news.jpg'
 imageAlt: 'Oh Hyeon-gyu celebrating in his Beşiktaş No. 9 shirt'

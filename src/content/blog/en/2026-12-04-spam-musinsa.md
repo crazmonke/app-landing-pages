@@ -2,6 +2,7 @@
 title: 'Spam T-Shirts? CJ CheilJedang and Musinsa Team Up'
 description: 'CJ CheilJedang is teaming with Musinsa Standard custom-tee service Mutankku to put Spam designs on T-shirts. Details, locations and the reason why.'
 pubDate: 2026-12-04
+category: economy
 tags: ['Spam', 'CJ CheilJedang', 'Musinsa', 'collaboration', 'Korean food']
 image: '/images/blog/2026-12-04-spam-musinsa-news.jpg'
 imageAlt: 'Photo from news coverage: Spam T-Shirts? CJ CheilJedang and Musinsa Team Up'

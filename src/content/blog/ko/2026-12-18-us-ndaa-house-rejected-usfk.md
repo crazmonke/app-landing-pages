@@ -2,6 +2,7 @@
 title: '美 국방수권법 65년 만의 위기, 주한미군 조항은 어떻게 되나'
 description: '미 하원이 국방수권법안을 205 대 216으로 부결했습니다. 주한미군 감축 제한과 전작권 조항의 내용, 앞으로의 일정을 정리했습니다.'
 pubDate: 2026-12-18
+category: world
 tags: ['국방수권법', 'NDAA', '주한미군', '전작권', '미국 의회']
 image: '/images/blog/2026-12-18-us-ndaa-house-rejected-usfk-news.jpg'
 imageAlt: '미 하원 군사위원회의 마이크 로저스 위원장(왼쪽)과 애덤 스미스 민주당 간사(자료사진)'

@@ -2,6 +2,7 @@
 title: '김종국 "살다 살다 이 멘트를"…KBS 연예대상 수상자 총정리'
 description: '김종국이 2026 KBS 연예대상에서 베스트 엔터테이너상을 받고 아내에게 감사 인사를 전했습니다. 대상 김영희까지 수상 결과를 한눈에 정리했습니다.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['김종국', 'KBS 연예대상', '김영희', '말자쇼', '옥탑방의 문제아들']
 image: '/images/blog/2026-12-27-kbs-entertainment-awards-kim-jongkook-news.jpg'
 imageAlt: '2026 KBS 연예대상에서 수상 소감을 말하는 김종국'

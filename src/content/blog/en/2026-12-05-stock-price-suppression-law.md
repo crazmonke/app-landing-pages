@@ -2,6 +2,7 @@
 title: 'Korea Passes Law Against Owners Suppressing Share Prices'
 description: 'South Korea passed a law targeting owners who allegedly keep share prices low to cut inheritance tax. Here is what changes and who objects.'
 pubDate: 2026-12-05
+category: economy
 tags: ['Korea', 'inheritance tax', 'stock market', 'Korea discount', 'chaebol']
 image: '/images/blog/2026-12-05-stock-price-suppression-law-news.jpg'
 imageAlt: 'Photo from news coverage: Korea Passes Law Against Owners Suppressing Share Prices'

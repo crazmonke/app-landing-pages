@@ -2,6 +2,7 @@
 title: '리사 "결혼 빨리 하고 싶다"…비서진에서 나온 말 한눈에'
 description: '블랙핑크 리사가 SBS ''비서진''에서 라스베이거스 마지막 공연 날을 공개했습니다. 결혼관, 집 3채, 스태프 선물까지 정리했습니다.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['리사', '비서진', '블랙핑크', '이서진', '김광규']
 image: '/images/blog/2026-12-26-lisa-biseojin-las-vegas-news.jpg'
 imageAlt: '라스베이거스 야외 테이블에서 이야기하는 김광규, 리사, 이서진'

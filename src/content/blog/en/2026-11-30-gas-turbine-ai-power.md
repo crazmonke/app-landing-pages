@@ -2,6 +2,7 @@
 title: 'Gas Turbine Shortage: AI Power Demand Meets Korea'
 description: 'AI data centers have pushed gas turbine lead times to five or six years. Why Korea exported $65 million of turbines to the US in October, and what it means.'
 pubDate: 2026-11-30
+category: economy
 tags: ['Gas Turbine', 'AI Data Centers', 'Doosan Enerbility', 'Power']
 image: '/images/blog/2026-11-30-gas-turbine-ai-power-news.jpg'
 imageAlt: 'Photo from news coverage: Gas Turbine Shortage: AI Power Demand Meets Korea'

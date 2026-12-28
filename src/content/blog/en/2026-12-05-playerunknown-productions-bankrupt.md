@@ -2,6 +2,7 @@
 title: 'PUBG Creator''s Studio Goes Bankrupt: Krafton Held 10%'
 description: 'PlayerUnknown Productions, founded by PUBG creator Brendan Greene, was declared bankrupt in August. Here is what the court filings say.'
 pubDate: 2026-12-05
+category: tech
 tags: ['PUBG', 'Krafton', 'PlayerUnknown', 'bankruptcy', 'gaming']
 image: '/images/blog/2026-12-05-playerunknown-productions-bankrupt-news.jpg'
 imageAlt: 'Photo from news coverage: PUBG Creator''s Studio Goes Bankrupt: Krafton Held 10%'

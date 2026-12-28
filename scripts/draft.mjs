@@ -154,6 +154,7 @@ Titles should match what people search for, be specific, and stay under 60 chara
 
 Answer in exactly this format and nothing else:
 <slug>short-english-kebab-case-slug</slug>
+<category>exactly one of: politics, economy, society, world, entertainment, sports, tech</category>
 <ko_title>...</ko_title>
 <ko_description>one or two sentences, under 150 characters</ko_description>
 <ko_tags>tag1, tag2, tag3</ko_tags>
@@ -170,6 +171,9 @@ markdown
 Source title | https://url
 </sources>`;
 }
+
+// src/categories.ts 와 같은 목록
+const CATEGORIES = ['politics', 'economy', 'society', 'world', 'entertainment', 'sports', 'tech'];
 
 // 웹에서 읽은 내용이 섞일 수 있으므로 HTML 태그와 http(s)가 아닌 링크를 제거합니다.
 const stripHtml = (s) => s.replace(/<\/?[a-zA-Z!][^>]*>/g, '');
@@ -207,6 +211,7 @@ async function writeArticle(topic, trend) {
   });
   const article = {
     slug: pick(text, 'slug').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, ''),
+    category: CATEGORIES.includes(pick(text, 'category')) ? pick(text, 'category') : 'society',
     ko: lang('ko'),
     en: lang('en'),
     sources,
@@ -232,6 +237,7 @@ function saveArticle(article) {
       `title: ${yamlStr(a.title)}`,
       `description: ${yamlStr(a.description)}`,
       `pubDate: ${today}`,
+      `category: ${article.category}`,
       `tags: [${a.tags.map(yamlStr).join(', ')}]`,
       'sources:',
       ...article.sources.map((s) => `  - title: ${yamlStr(s.title)}\n    url: ${yamlStr(s.url)}`),

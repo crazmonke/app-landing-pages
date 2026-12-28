@@ -2,6 +2,7 @@
 title: 'Baseball Legend Jokes He''ll Quit TV Over a 5,000-Won Offer'
 description: 'Lee Dae-ho joked about retiring from television until his Running Man salary jumped from 5,000 won to a reported 45,000. How the bidding war unfolded.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['Running Man', 'Lee Dae-ho', 'Ryu Hyun-jin', 'Yoo Jae-suk', 'Korean variety']
 image: '/images/blog/2026-12-27-lee-daeho-running-man-contract-news.jpg'
 imageAlt: 'Lee Dae-ho gives a thumbs-up beside Yoo Jae-suk in front of a 2027 draft backdrop'

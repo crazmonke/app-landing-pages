@@ -2,6 +2,7 @@
 title: 'Evra Wants Man Utd Relegated. His Plan Has One Big Flaw'
 description: 'Patrice Evra says relegation could push the Glazers to sell Manchester United. ESPN''s analysis suggests the opposite, and points to a date in February.'
 pubDate: 2026-12-17
+category: sports
 tags: ['Manchester United', 'Patrice Evra', 'Wayne Rooney', 'Glazers', 'football']
 image: '/images/blog/2026-12-17-evra-man-utd-relegation-news.jpg'
 imageAlt: 'Manchester United coach Mauricio Pochettino holding his head on the bench at Crystal Palace'

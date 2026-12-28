@@ -2,6 +2,7 @@
 title: 'Is the US Draft Back? What Automatic Registration Really Means'
 description: 'A law that took effect December 18 puts eligible men on the US draft list automatically. It is not a draft. Here is what changed and what is unclear.'
 pubDate: 2026-12-20
+category: world
 tags: ['US draft', 'Selective Service', 'military', 'conscription', 'NDAA']
 image: '/images/blog/2026-12-20-us-automatic-draft-registration-news.jpg'
 imageAlt: 'US Army recruits raising their right hands during an oath of enlistment in June 2024'

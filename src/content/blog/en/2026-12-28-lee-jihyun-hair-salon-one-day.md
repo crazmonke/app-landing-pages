@@ -2,6 +2,7 @@
 title: 'K-Pop Star Turned Hairdresser Denies Working Just One Day a Week'
 description: 'A booking page showed ex-Jewelry singer Lee Ji-hyun off six days a week. She says she works five, and explains how the mix-up happened.'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['Lee Ji-hyun', 'Jewelry', 'K-pop', 'Naver']
 image: '/images/blog/2026-12-28-lee-jihyun-hair-salon-one-day-news.jpg'
 imageAlt: 'Former Jewelry member Lee Ji-hyun at work in a hair salon'

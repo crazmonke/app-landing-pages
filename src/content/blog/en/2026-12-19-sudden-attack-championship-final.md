@@ -2,6 +2,7 @@
 title: 'Sudden Attack Final: Why Did 91% of Fans Back the Same Team?'
 description: 'Knight met black+ for 40 million won in Seoul. Why fans were so sure, why a 91% poll is not a 91% chance, and the record at stake.'
 pubDate: 2026-12-19
+category: tech
 tags: ['Sudden Attack', 'Nexon', 'Esports', 'FPS', 'South Korea']
 image: '/images/blog/2026-12-19-sudden-attack-championship-final-news.jpg'
 imageAlt: 'Official artwork for the 2026 Sudden Attack Championship Season 2'

@@ -2,6 +2,7 @@
 title: '포포비치, 호주 대표팀 떠나 울산행? 확정된 것과 아닌 것'
 description: '월드컵 32강을 이끈 포포비치 감독이 호주 대표팀에서 물러났습니다. 울산 HD 부임설의 근거와 남은 변수를 정리했습니다.'
 pubDate: 2026-12-28
+category: sports
 tags: ['포포비치', '울산 HD', 'K리그1', '호주 축구대표팀']
 image: '/images/blog/2026-12-28-popovic-ulsan-hd-socceroos-news.jpg'
 imageAlt: '팔짱을 끼고 경기를 지켜보는 토니 포포비치 감독'

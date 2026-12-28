@@ -2,6 +2,7 @@
 title: 'BTS 日 국립경기장 7회 ‘사상 처음’…아리랑 투어 피날레 총정리'
 description: 'BTS가 내년 4월 도쿄 MUFG 스타디움(국립경기장)에서 7회 공연을 열고 월드투어 아리랑을 마무리합니다. 일정, 관객 규모, 기록의 의미를 정리했습니다.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['방탄소년단', 'BTS', '아리랑 투어', '일본 공연', 'K팝']
 image: '/images/blog/2026-12-14-bts-tokyo-national-stadium-7-shows-news.jpg'
 imageAlt: '폭죽이 터지는 무대에서 공연하는 방탄소년단 일곱 멤버와 객석의 응원봉'

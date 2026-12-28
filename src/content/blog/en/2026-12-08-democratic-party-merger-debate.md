@@ -2,6 +2,7 @@
 title: 'Why Korea''s Ruling Party Merger Talk Keeps Causing a Fight'
 description: 'Ex-leader Jung Chung-rae urged a merger with the Rebuilding Korea Party, which said it was not consulted. Here is who said what and why it matters.'
 pubDate: 2026-12-08
+category: politics
 tags: ['Korea politics', 'Democratic Party', 'Rebuilding Korea Party', 'Jung Chung-rae', 'Cho Kuk']
 image: '/images/blog/2026-12-08-democratic-party-merger-debate-news.jpg'
 imageAlt: 'Photo from news coverage: Why Korea''s Ruling Party Merger Talk Keeps Causing a Fight'

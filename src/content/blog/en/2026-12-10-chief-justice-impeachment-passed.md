@@ -2,6 +2,7 @@
 title: 'Korea Impeaches Its Chief Justice for the First Time: Why?'
 description: 'South Korea''s National Assembly voted 169 to 4 to impeach Chief Justice Cho Hee-dae, suspending him. Here are the six charges, his rebuttal and what comes next.'
 pubDate: 2026-12-10
+category: politics
 tags: ['South Korea', 'Cho Hee-dae', 'impeachment', 'Constitutional Court', 'judiciary']
 image: '/images/blog/2026-12-10-chief-justice-impeachment-passed-news.jpg'
 imageAlt: 'Chief Justice Cho Hee-dae speaking at a podium at the Supreme Court of Korea'

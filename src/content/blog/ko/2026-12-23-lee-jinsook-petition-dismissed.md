@@ -2,6 +2,7 @@
 title: '이진숙 헌법소원, 448일 만에 각하된 이유…합헌은 아니다?'
 description: '헌재가 이진숙 의원의 방미통위법 헌법소원을 전원일치로 각하했습니다. 합헌 판단이 아닌 이유, 양측 논리와 남은 쟁점을 정리했습니다.'
 pubDate: 2026-12-23
+category: politics
 tags: ['이진숙', '헌법재판소', '방미통위법', '헌법소원', '방송통신위원회']
 image: '/images/blog/2026-12-23-lee-jinsook-petition-dismissed-news.jpg'
 imageAlt: '헌법재판소 앞에서 취재진 질문에 답하는 이진숙 국민의힘 의원'

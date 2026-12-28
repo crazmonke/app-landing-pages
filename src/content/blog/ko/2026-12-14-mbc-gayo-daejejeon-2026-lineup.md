@@ -2,6 +2,7 @@
 title: 'MBC 가요대제전 2026 라인업 37팀 한눈에…카리나 첫 MC'
 description: '2026 MBC 가요대제전 샤라웃 출연진 37팀과 MC, 방송 시간, 올해 콘셉트까지 한눈에 정리했습니다.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['MBC 가요대제전', '카리나', '민호', '도훈', 'K팝', '연말 가요제']
 image: '/images/blog/2026-12-14-mbc-gayo-daejejeon-2026-lineup-news.jpg'
 imageAlt: '2026 MBC 가요대제전 MC를 맡은 에스파 카리나'

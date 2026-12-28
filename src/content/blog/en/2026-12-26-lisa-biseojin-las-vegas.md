@@ -2,6 +2,7 @@
 title: 'Lisa Says She Wants to Marry Soon: What She Really Said on Korean TV'
 description: 'Blackpink''s Lisa opened up on SBS about marriage, her three homes and the last night of her Las Vegas residency. Here is what was and was not said.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['Lisa', 'BLACKPINK', 'K-pop', 'Las Vegas', 'Korean TV']
 image: '/images/blog/2026-12-26-lisa-biseojin-las-vegas-news.jpg'
 imageAlt: 'Kim Kwang-kyu, Lisa and Lee Seo-jin talking at an outdoor table in Las Vegas'

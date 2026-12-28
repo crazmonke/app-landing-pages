@@ -2,6 +2,7 @@
 title: 'Is FC Online Shutting Down? Why Korean Players Still Worry'
 description: 'Nexon has published a 2027 plan for FC Online and says service will go on. Here is why the shutdown rumors have not gone away.'
 pubDate: 2026-12-25
+category: tech
 tags: ['FC Online', 'Nexon', 'EA', 'gaming', 'South Korea']
 image: '/images/blog/2026-12-25-fc-online-shutdown-rumors-news.jpg'
 imageAlt: 'Two presenters talking at a table in the FC Online 2027 plan video'

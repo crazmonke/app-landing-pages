@@ -2,6 +2,7 @@
 title: 'Why Korean Hanwoo Beef Costs 25% More Than a Year Ago'
 description: 'Prices of Korea''s premium hanwoo beef jumped about 25% in a year as herds shrank, while beef imports head for a record. What is driving it and what comes next.'
 pubDate: 2026-12-18
+category: economy
 tags: ['hanwoo', 'Korean beef', 'food prices', 'beef imports', 'Korea economy']
 image: '/images/blog/2026-12-18-hanwoo-price-beef-imports-news.jpg'
 imageAlt: 'A shopper at the meat counter of a Korean supermarket'

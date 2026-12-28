@@ -2,6 +2,7 @@
 title: 'Jeon Sang-hyun Skips Free Agency: Inside KIA''s 5.6 Billion Won Deal'
 description: 'KIA Tigers reliever Jeon Sang-hyun signed a four-year, 5.6 billion won extension a year before free agency. Here is the deal, his numbers and why he stayed.'
 pubDate: 2026-12-09
+category: sports
 tags: ['Jeon Sang-hyun', 'KIA Tigers', 'KBO', 'contract extension', 'Korean baseball']
 image: '/images/blog/2026-12-09-jeon-sanghyun-kia-contract-news.jpg'
 imageAlt: 'KIA Tigers pitcher Jeon Sang-hyun throwing a pitch during a playoff game'

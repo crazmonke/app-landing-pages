@@ -2,6 +2,7 @@
 title: '성심당 딸기시루가 19만 9천원? 구매대행 논란 총정리'
 description: '출시도 안 된 성심당 딸기시루에 15만원 구매대행 글이 올라왔습니다. 엇갈린 가격 보도, 출시일과 판매 매장, 성심당의 입장을 정리했습니다.'
 pubDate: 2026-12-19
+category: society
 tags: ['딸기', '성심당', '딸기시루', '구매대행', '크리스마스 케이크']
 image: '/images/blog/2026-12-19-sungsimdang-strawberry-siru-proxy-news.jpg'
 imageAlt: '딸기를 층층이 쌓은 성심당 겨울 한정 케이크 딸기시루'

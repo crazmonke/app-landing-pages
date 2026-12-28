@@ -2,6 +2,7 @@
 title: 'Diana''s Revenge Dress Sells for $7.2M, 19x Its Top Estimate'
 description: 'Princess Diana''s 1994 "revenge dress" sold at Sotheby''s New York for about $7.2 million with fees, a record for fashion at auction. Why Korea is talking about it too.'
 pubDate: 2026-12-10
+category: world
 tags: ['Princess Diana', 'revenge dress', 'Sotheby''s', 'auction', 'British royals']
 image: '/images/blog/2026-12-10-diana-revenge-dress-auction-news.jpg'
 imageAlt: 'Princess Diana''s black revenge dress on display beside a photo of her wearing it in 1994'

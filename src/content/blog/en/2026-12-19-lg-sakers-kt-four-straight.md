@@ -2,6 +2,7 @@
 title: 'He Scored 37 and Lost: How LG Beat KT for a Fourth Straight Win'
 description: 'Changwon LG let Paris Bass score 37 and still won 101-90. Inside the plan, Assem Marei''s triple-double and a crowded KBL table.'
 pubDate: 2026-12-19
+category: sports
 tags: ['KBL', 'Changwon LG Sakers', 'Suwon KT Sonicboom', 'Assem Marei', 'Paris Bass']
 image: '/images/blog/2026-12-19-lg-sakers-kt-four-straight-news.jpg'
 imageAlt: 'Changwon LG centre Assem Marei clenches a fist during the game against Suwon KT'

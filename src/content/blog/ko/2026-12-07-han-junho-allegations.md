@@ -2,6 +2,7 @@
 title: '한준호 후보자 사과했지만…조종사 합격 의혹 논란 총정리'
 description: '한준호 행안부 장관 후보자가 사과에도 불구하고 조종사 합격 발언을 둘러싼 의혹이 이어지고 있습니다. 주장과 해명, 야당 반응을 구분해 정리했습니다.'
 pubDate: 2026-12-07
+category: politics
 tags: ['한준호', '인사청문회', '행정안전부', '장관 후보자', '논란']
 image: '/images/blog/2026-12-07-han-junho-allegations-news.jpg'
 imageAlt: '한준호 후보자 사과했지만…조종사 합격 의혹 논란 총정리 관련 기사 사진'

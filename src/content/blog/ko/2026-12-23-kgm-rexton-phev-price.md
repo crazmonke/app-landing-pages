@@ -2,6 +2,7 @@
 title: '렉스턴 PHEV 4390만원, 141km 가려면 진짜 가격은?'
 description: 'KGM이 렉스턴 PHEV 사전계약을 시작했습니다. 전기 141km 모델의 실제 가격, 쏘렌토·싼타페 하이브리드와의 차이, 체리 플랫폼 논쟁까지 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['렉스턴', 'KGM', 'PHEV', '플러그인 하이브리드', 'SUV']
 image: '/images/blog/2026-12-23-kgm-rexton-phev-price-news.jpg'
 imageAlt: '쇼케이스 무대에서 공개된 KGM 렉스턴 PHEV의 앞모습'

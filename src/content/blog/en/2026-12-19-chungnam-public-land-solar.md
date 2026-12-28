@@ -2,6 +2,7 @@
 title: 'Can Solar Earn Ten Times the Rent? Inside a Korean "Sunshine Pension"'
 description: 'A Korean province wants to turn rented farmland into a 116 MW solar complex and share the profit. The numbers, and what is still undecided.'
 pubDate: 2026-12-19
+category: society
 tags: ['Solar power', 'South Chungcheong', 'Sunshine pension', 'Renewable energy', 'South Korea']
 image: '/images/blog/2026-12-19-chungnam-public-land-solar-news.jpg'
 imageAlt: 'Officials from South Chungcheong Province and partner organisations hold signed agreements for the solar project'

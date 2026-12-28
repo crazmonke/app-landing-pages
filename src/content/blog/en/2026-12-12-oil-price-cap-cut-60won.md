@@ -2,6 +2,7 @@
 title: 'Korea Cuts Its Fuel Price Cap by 60 Won: Will Pump Prices Follow?'
 description: 'South Korea lowered its ceiling on gasoline, diesel and kerosene supply prices by 60 won a liter from December 12. How the cap works, where pump prices stand, and why an exit is being discussed.'
 pubDate: 2026-12-12
+category: economy
 tags: ['Gasoline prices', 'South Korea', 'Fuel price cap', 'Oil', 'Energy policy']
 image: '/images/blog/2026-12-12-oil-price-cap-cut-60won-news.jpg'
 imageAlt: 'Price board at a Seoul gas station showing gasoline and diesel prices'

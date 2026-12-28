@@ -2,6 +2,7 @@
 title: 'Samsung SDI Claims 18x Longer Sodium Battery Life'
 description: 'Samsung SDI published a coating technique said to extend anode-free sodium metal battery life about 18 times. What it does, why it matters, and what is unverified.'
 pubDate: 2026-12-02
+category: tech
 tags: ['Samsung SDI', 'sodium battery', 'batteries', 'energy storage']
 image: '/images/blog/2026-12-02-samsung-sdi-sodium-battery-news.jpg'
 imageAlt: 'Photo from news coverage: Samsung SDI Claims 18x Longer Sodium Battery Life'

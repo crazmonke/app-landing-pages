@@ -2,6 +2,7 @@
 title: 'LPBA Final: Park Jung-hyun vs Kim Jin-a as Billiards Stars Fall'
 description: 'Korea''s women''s pro billiards tour has an unexpected final: Park Jung-hyun against first-time finalist Kim Jin-a, after Sruong Pheavy beat Kim Ga-young and then lost a five-set semifinal.'
 pubDate: 2026-12-12
+category: sports
 tags: ['LPBA', 'Billiards', 'Three-cushion', 'Sruong Pheavy', 'Korean sports']
 image: '/images/blog/2026-12-12-lpba-7th-tour-final-news.jpg'
 imageAlt: 'A player lining up a shot at the LPBA seventh tour event'

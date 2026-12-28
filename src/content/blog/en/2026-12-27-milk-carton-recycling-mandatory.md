@@ -2,6 +2,7 @@
 title: 'Korea''s New Milk Carton Rule: Rinse It, Flatten It, Don''t Dry It'
 description: 'From January 1, 2027, large Korean apartment complexes must recycle cartons separately from paper. Who is covered, what to do and why only 14% get recycled.'
 pubDate: 2026-12-27
+category: society
 tags: ['Recycling', 'South Korea', 'Milk cartons', 'Apartment living', 'Environment']
 image: '/images/blog/2026-12-27-milk-carton-recycling-mandatory-news.jpg'
 imageAlt: 'Piles of used milk cartons collected for recycling'

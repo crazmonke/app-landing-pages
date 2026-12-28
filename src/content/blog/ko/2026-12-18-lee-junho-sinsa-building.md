@@ -2,6 +2,7 @@
 title: '월세 2천만 원 빌딩을 허문다? 이준호 175억 건물 신축 이유'
 description: '2PM 이준호가 2024년 175억 원에 산 신사동 빌딩을 철거하고 신축을 준비 중이라는 보도가 나왔습니다. 건물 이력, 숫자, 아직 확인 안 된 부분을 정리했습니다.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['이준호', '2PM', '연예인 빌딩', '신사동', '압구정로데오']
 image: '/images/blog/2026-12-18-lee-junho-sinsa-building-news.jpg'
 imageAlt: '청재킷을 입은 2PM 이준호의 화보 사진'

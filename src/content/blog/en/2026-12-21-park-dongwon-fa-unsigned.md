@@ -2,6 +2,7 @@
 title: 'Two Titles, No Deal: Why Catcher Park Dong-won Is Still Unsigned'
 description: 'Park Dong-won caught for two LG Twins championships, yet a month into KBO free agency he has no contract. Age, compensation rules and a tighter LG budget explain why.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Park Dong-won', 'LG Twins', 'KBO', 'Free Agency', 'Baseball']
 image: '/images/blog/2026-12-21-park-dongwon-fa-unsigned-news.jpg'
 imageAlt: 'Park Dong-won celebrating in front of the dugout in an LG Twins uniform during a Korean Series game'

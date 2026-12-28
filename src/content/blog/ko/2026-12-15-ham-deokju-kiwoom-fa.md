@@ -2,6 +2,7 @@
 title: 'LG 떠난 함덕주, 키움행 12억…꼴찌팀 4년 만의 FA 이유'
 description: '옵트아웃으로 LG를 떠난 함덕주가 키움과 2년 12억원에 계약했습니다. 키움의 4년 만의 외부 FA 영입 배경, 샐러리캡 하한액 문제를 정리했습니다.'
 pubDate: 2026-12-15
+category: sports
 tags: ['함덕주', '키움 히어로즈', 'LG 트윈스', 'FA', '샐러리캡']
 image: '/images/blog/2026-12-15-ham-deokju-kiwoom-fa-news.jpg'
 imageAlt: '키움 히어로즈 로고 앞에서 브이 포즈를 취한 함덕주'

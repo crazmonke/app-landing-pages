@@ -2,6 +2,7 @@
 title: 'Why Korea''s Best-Known Restaurateur Is Selling Pizza From an LA Truck'
 description: 'Paik Jong-won is testing bulgogi pizza on Los Angeles streets while his franchise empire shrinks at home. What the food truck is really for.'
 pubDate: 2026-12-20
+category: entertainment
 tags: ['Paik Jong-won', 'Baek Jong-won', 'Korean food', 'Los Angeles', 'Culinary Class Wars']
 image: '/images/blog/2026-12-20-baek-jongwon-la-pizza-truck-news.jpg'
 imageAlt: 'Paik Jong-won, head of Theborn Korea, gesturing while speaking in a dark suit'

@@ -2,6 +2,7 @@
 title: 'Great Escape: Urban Legends Premieres Today on TVING'
 description: 'TVING''s Korean variety show Great Escape: Urban Legends launches Dec. 2. Here is what is known about the horror setup, the new captain system and the cast.'
 pubDate: 2026-12-02
+category: entertainment
 tags: ['Great Escape', 'Korean variety', 'TVING', 'horror']
 image: '/images/blog/2026-12-02-daetalchul-urban-legend-news.jpg'
 imageAlt: 'Photo from news coverage: Great Escape: Urban Legends Premieres Today on TVING'

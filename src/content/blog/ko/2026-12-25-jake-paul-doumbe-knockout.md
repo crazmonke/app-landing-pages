@@ -2,6 +2,7 @@
 title: '제이크 폴 KO패, "지면 은퇴" 약속은 진짜 지킬까?'
 description: '제이크 폴이 프로복싱 1전뿐이던 세드릭 둠베에게 6라운드 KO패했습니다. 경기 흐름과 은퇴 약속, KSI 난입까지 정리했습니다.'
 pubDate: 2026-12-25
+category: sports
 tags: ['제이크 폴', '세드릭 둠베', '복싱', 'KSI', 'KO패']
 image: '/images/blog/2026-12-25-jake-paul-doumbe-knockout-news.jpg'
 imageAlt: '두바이 경기에서 주먹을 주고받는 제이크 폴(왼쪽)과 세드릭 둠베'

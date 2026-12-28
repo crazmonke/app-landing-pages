@@ -2,6 +2,7 @@
 title: '욕망의 덫 70회 줄거리, 고은설 반격 시작? 71회 정선 고백까지'
 description: 'KBS2 일일드라마 욕망의 덫 70회 줄거리와 71회 예고, 시청률 8.8%를 정리했습니다. 고은설이 증거 수집에 나서고 주미란이 맞불을 놓습니다.'
 pubDate: 2026-12-04
+category: entertainment
 tags: ['욕망의 덫', 'KBS2', '일일드라마', '줄거리', '전혜원']
 image: '/images/blog/2026-12-04-yokmang-deot-news.jpg'
 imageAlt: '욕망의 덫 70회 줄거리, 고은설 반격 시작? 71회 정선 고백까지 관련 기사 사진'

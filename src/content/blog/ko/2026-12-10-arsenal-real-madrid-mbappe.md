@@ -2,6 +2,7 @@
 title: '아스널 2-4 레알, 전반에만 6골…음바페 멀티골에 무너진 이유'
 description: '레알 마드리드가 아스널 원정에서 4-2로 이기며 챔스 6전 전승으로 1위에 올랐습니다. 전반 6골 난타전의 흐름과 무리뉴 효과를 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['아스널', '레알 마드리드', '음바페', '챔피언스리그', '무리뉴']
 image: '/images/blog/2026-12-10-arsenal-real-madrid-mbappe-news.jpg'
 imageAlt: '에미레이츠 스타디움에서 골을 넣은 뒤 세리머니하는 레알 마드리드 킬리안 음바페'

@@ -2,6 +2,7 @@
 title: 'Samsung''s Humanoid Robot Sparks a Fight Over Hyundai''s Suppliers'
 description: 'Samsung plans to unveil its own humanoid robot at CES 2027. A Korean report says Samsung and LG are now courting the parts makers Hyundai relies on.'
 pubDate: 2026-12-09
+category: tech
 tags: ['humanoid robot', 'Samsung Electronics', 'Hyundai', 'CES 2027', 'robotics']
 image: '/images/blog/2026-12-09-samsung-humanoid-suppliers-news.jpg'
 imageAlt: 'People walking past the Samsung logo at Samsung Electronics headquarters in Suwon'

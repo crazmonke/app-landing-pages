@@ -2,6 +2,7 @@
 title: 'Kim So-hyun and Song Kang Reunite: MBC''s 2027 K-Drama Lineup'
 description: 'MBC unveiled eight dramas for 2027, including a fake-dating romance that reunites the "Love Alarm" leads, a Park Eun-bin historical drama and a Kim Hee-sun thriller.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['Kim So-hyun', 'Song Kang', 'MBC', 'K-drama', 'White Scandal']
 image: '/images/blog/2026-12-11-mbc-2027-drama-lineup-news.jpg'
 imageAlt: 'Kim So-hyun and Song Kang laughing at an earlier Love Alarm press event'

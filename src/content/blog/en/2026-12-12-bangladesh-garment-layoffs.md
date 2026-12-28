@@ -2,6 +2,7 @@
 title: 'A 36% Pay Rise, Then 2,500 Fired? Bangladesh''s Garment Wage Fight'
 description: 'After protests won Bangladesh garment workers a 36% minimum wage rise, about 2,500 were dismissed or suspended, a worker representative says. Factories deny wage-related firings.'
 pubDate: 2026-12-12
+category: world
 tags: ['Bangladesh', 'Minimum wage', 'Garment industry', 'Labor rights', 'Fashion supply chain']
 image: '/images/blog/2026-12-12-bangladesh-garment-layoffs-news.jpg'
 imageAlt: 'Garment workers protesting for higher wages on a road in Gazipur, Bangladesh'

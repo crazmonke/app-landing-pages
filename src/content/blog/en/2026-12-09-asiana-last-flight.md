@@ -2,6 +2,7 @@
 title: 'Asiana Airlines'' Last Flight: Why a 38-Year-Old Airline Disappears'
 description: 'The final flight under the Asiana Airlines name, OZ1035 from Tokyo Haneda, lands at Seoul Gimpo on Dec 16. On Dec 17 the merged Korean Air takes over.'
 pubDate: 2026-12-09
+category: economy
 tags: ['Asiana Airlines', 'Korean Air', 'airline merger', 'OZ1035', 'Gimpo Airport']
 image: '/images/blog/2026-12-09-asiana-last-flight-news.jpg'
 imageAlt: 'An Asiana Airlines tail fin in front of Korean Air jets taxiing at Gimpo Airport'

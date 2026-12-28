@@ -2,6 +2,7 @@
 title: 'He Lost the Bid to Remove His Judge. Why Was the Trial Still Void?'
 description: 'South Korea''s Supreme Court says a trial must stop while a request to remove the judge is pending, even if that request later fails.'
 pubDate: 2026-12-28
+category: society
 tags: ['South Korea', 'Supreme Court', 'Judge recusal', 'Criminal procedure', 'Fair trial']
 image: '/images/blog/2026-12-28-supreme-court-judge-recusal-ruling-news.jpg'
 imageAlt: 'The front of the Supreme Court of Korea building with a court flag'

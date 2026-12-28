@@ -2,6 +2,7 @@
 title: '1호선 방학역 왜 멈췄나…사다리차가 전선 덮친 사고 총정리'
 description: '14일 오후 방학역~창동역 사이에서 사다리차가 넘어져 전차선을 덮치면서 1호선 의정부~창동 구간 운행이 중단됐습니다. 경위와 대체 경로를 정리했습니다.'
 pubDate: 2026-12-14
+category: society
 tags: ['1호선', '방학역', '창동역', '코레일', '지하철 운행 중단']
 image: '/images/blog/2026-12-14-line1-banghak-ladder-truck-news.jpg'
 imageAlt: '방학역 인근 선로 위 전선 쪽으로 쓰러진 사다리차 레일'

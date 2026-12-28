@@ -2,6 +2,7 @@
 title: 'Solbi and Lee Kyu-han Reveal Wedding Photos Ahead of April Vows'
 description: 'Singer-painter Solbi and actor Lee Kyu-han shared wedding photos shot on Japan''s Ishigaki Island ahead of their April 2027 wedding. Here is their story.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['Solbi', 'Lee Kyu-han', 'K-entertainment', 'celebrity wedding', 'Korean variety shows']
 image: '/images/blog/2026-12-08-solbi-lee-kyuhan-wedding-photos-news.jpg'
 imageAlt: 'Collage of Solbi and Lee Kyu-han''s wedding photo shoot on a beach and in a forest'

@@ -2,6 +2,7 @@
 title: '스토브리그에 류현진·이대호가 런닝맨에? 6년 만의 시즌2 총정리'
 description: '류현진과 이대호가 12월 27일 SBS 런닝맨에 함께 나옵니다. 2020년 화제였던 불꽃 튀는 스토브리그의 시즌2 내용과 방송 일정을 정리했습니다.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['스토브리그', '런닝맨', '류현진', '이대호', 'SBS 예능']
 image: '/images/blog/2026-12-16-runningman-ryu-lee-stove-league-news.jpg'
 imageAlt: '야구 유니폼 차림의 런닝맨 멤버들과 함께 선 류현진, 이대호'

@@ -2,6 +2,7 @@
 title: 'Gold Down 24% in Korea: Why 2026 Is the KRX Market''s Worst Year'
 description: 'Gold on the Korea Exchange is down 24% this year, its biggest annual drop since the market opened in 2014. Here is what drove the slide and what analysts expect.'
 pubDate: 2026-12-13
+category: economy
 tags: ['gold', 'Korea Exchange', 'interest rates', 'Korean won']
 image: '/images/blog/2026-12-13-krx-gold-price-worst-year-news.jpg'
 imageAlt: 'Gold bars arranged in a fan shape on a black background'

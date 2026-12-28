@@ -2,6 +2,7 @@
 title: 'Man City Won, So Why Is Everyone Talking About Donnarumma?'
 description: 'Man City beat Newcastle 2-1 to go second, but Donnarumma threw the ball straight to Jacob Murphy for a goal. His error count and what comes next.'
 pubDate: 2026-12-27
+category: sports
 tags: ['Manchester City', 'Newcastle', 'Donnarumma', 'Jeremy Doku', 'Premier League']
 image: '/images/blog/2026-12-27-newcastle-man-city-donnarumma-error-news.jpg'
 imageAlt: 'Manchester City goalkeeper Gianluigi Donnarumma holding his head at St James'' Park'

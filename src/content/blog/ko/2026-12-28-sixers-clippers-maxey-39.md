@@ -2,6 +2,7 @@
 title: '르브론 빠진 필라델피아, 6승 팀 클리퍼스에 진땀승한 이유'
 description: '필라델피아가 LA 클리퍼스를 119-117로 꺾었습니다. 맥시 39점, 엠비드 복귀, 마지막 10초까지 이어진 접전을 숫자로 풀었습니다.'
 pubDate: 2026-12-28
+category: sports
 tags: ['필라델피아 세븐티식서스', 'LA 클리퍼스', 'NBA', '타이리스 맥시', '르브론 제임스']
 image: '/images/blog/2026-12-28-sixers-clippers-maxey-39-news.jpg'
 imageAlt: '포효하는 필라델피아 가드 타이리스 맥시 (12월 25일 레이커스전)'

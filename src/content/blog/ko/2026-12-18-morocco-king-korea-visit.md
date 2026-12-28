@@ -2,6 +2,7 @@
 title: '모로코 국왕 비공개 방한, 잠수함·FA-50 주목받는 이유'
 description: '모하메드 6세 모로코 국왕이 사적 방문 형식으로 한국에 온 것으로 알려졌습니다. 일정은 비공개지만 잠수함·전투기·조선소 협력 가능성에 관심이 쏠립니다.'
 pubDate: 2026-12-18
+category: politics
 tags: ['모로코', '모하메드 6세', '방산', '잠수함', 'FA-50']
 image: '/images/blog/2026-12-18-morocco-king-korea-visit-news.jpg'
 imageAlt: '2022년 라바트 왕궁에서 스페인 총리 일행과 회담하는 모하메드 6세 모로코 국왕(가운데)'

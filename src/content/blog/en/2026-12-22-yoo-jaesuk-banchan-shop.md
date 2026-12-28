@@ -2,6 +2,7 @@
 title: 'Did Yoo Jae-suk Save a Side-Dish Shop With $350 a Week?'
 description: 'A viral post claims Korea''s top TV host bought about 500,000 won of side dishes every week to keep a struggling shop alive during COVID. What we know, and what is unconfirmed.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['Yoo Jae-suk', 'Korean entertainment', 'Viral story', 'COVID-19', 'Korea']
 image: '/images/blog/2026-12-22-yoo-jaesuk-banchan-shop-news.jpg'
 imageAlt: 'TV host Yoo Jae-suk smiling and making a finger heart on a red carpet'

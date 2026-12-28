@@ -2,6 +2,7 @@
 title: 'Kim Ji-won''s Gangnam Building: Really Worth 1 Billion Won More?'
 description: 'Kim Ji-won''s company paid 6.3 billion won for a small Gangnam building in 2021. Estimates now say 7.2–7.8 billion won. What the numbers really mean.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['Kim Ji-won', 'Nonhyeon-dong building', 'Korean celebrity real estate', 'Gangnam', 'K-drama']
 image: '/images/blog/2026-12-18-kim-jiwon-nonhyeon-building-news.jpg'
 imageAlt: 'Actress Kim Ji-won in a black dress smiling in front of a white wall'

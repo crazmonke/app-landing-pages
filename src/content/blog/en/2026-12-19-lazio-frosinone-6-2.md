@@ -2,6 +2,7 @@
 title: 'Frosinone 2-6 Lazio: Is a First Title Since 2000 Really On?'
 description: 'Unbeaten Lazio hit six at Frosinone and reached 42 points. Why that number matters, how Inter answered the same night, and what comes next.'
 pubDate: 2026-12-19
+category: sports
 tags: ['Lazio', 'Frosinone', 'Serie A', 'Nicolo Rovella', 'Gennaro Gattuso']
 image: '/images/blog/2026-12-19-lazio-frosinone-6-2-news.jpg'
 imageAlt: 'Lazios Nicolo Rovella celebrating with a teammate against Frosinone'

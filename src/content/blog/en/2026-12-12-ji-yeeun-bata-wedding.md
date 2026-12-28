@@ -2,6 +2,7 @@
 title: 'Ji Ye-eun and Bata Marry Today, With Yoo Jae-suk as Host'
 description: 'Running Man star Ji Ye-eun and Street Man Fighter dancer Bata marry on December 12. Who they are, how they met, and the star-studded wedding lineup.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['Ji Ye-eun', 'Bata', 'Running Man', 'Yoo Jae-suk', 'K-entertainment']
 image: '/images/blog/2026-12-12-ji-yeeun-bata-wedding-news.jpg'
 imageAlt: 'Wedding photo of Bata in a black suit and Ji Ye-eun in a white gown, smiling side by side'

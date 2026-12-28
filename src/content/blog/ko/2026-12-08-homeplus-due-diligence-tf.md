@@ -2,6 +2,7 @@
 title: '홈플러스 인수 실사 모레 시작? 더와이즈그룹 계획, 진짜 될까'
 description: '더와이즈그룹이 이르면 9일 홈플러스 실사에 들어갑니다. 투자액 9천억원, 한 달 내 인수 목표, 대형마트 업황까지 쟁점을 정리했습니다.'
 pubDate: 2026-12-08
+category: economy
 tags: ['홈플러스', '더와이즈그룹', '인수합병', '대형마트', '실사']
 image: '/images/blog/2026-12-08-homeplus-due-diligence-tf-news.jpg'
 imageAlt: '홈플러스 인수 실사 모레 시작? 더와이즈그룹 계획, 진짜 될까 관련 기사 사진'

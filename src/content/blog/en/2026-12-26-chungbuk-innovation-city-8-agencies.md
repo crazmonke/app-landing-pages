@@ -2,6 +2,7 @@
 title: 'Korea''s Olympic Committee Is Leaving Seoul for a Town of 31,000'
 description: 'Eight public agencies, including the Korean Sport & Olympic Committee, are moving to Chungbuk Innovation City. The hard part may be persuading families to follow.'
 pubDate: 2026-12-26
+category: society
 tags: ['Chungbuk Innovation City', 'Korea', 'Regional development', 'Korean Sport & Olympic Committee']
 image: '/images/blog/2026-12-26-chungbuk-innovation-city-8-agencies-news.jpg'
 imageAlt: 'Signs for the Korean Sport & Olympic Committee, the Korea Sports Promotion Foundation and Korea Airports Corporation'

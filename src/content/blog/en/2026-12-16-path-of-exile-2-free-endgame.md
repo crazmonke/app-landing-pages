@@ -2,6 +2,7 @@
 title: 'Path of Exile 2 Went Free and Hit 958,000 Players. What''s New?'
 description: 'Path of Exile 2 left early access, dropped its entry price and drew 958,000 concurrent players. The new endgame, the new classes and a Korean gripe.'
 pubDate: 2026-12-16
+category: tech
 tags: ['Path of Exile 2', 'Grinding Gear Games', 'Action RPG', 'Endgame', 'Gaming']
 image: '/images/blog/2026-12-16-path-of-exile-2-free-endgame-news.jpg'
 imageAlt: 'Path of Exile 2 gameplay showing a character surrounded by swirling fire'

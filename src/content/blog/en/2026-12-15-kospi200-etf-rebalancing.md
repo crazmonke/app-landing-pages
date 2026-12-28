@@ -2,6 +2,7 @@
 title: 'KOSPI 200 Reshuffle: Why Index Changes Move Korean Stocks'
 description: 'Korea''s KOSPI 200 swapped 11 stocks in and 12 out on December 11, forcing ETFs to trade. Why newly added shares surged on the announcement, then fell on the day.'
 pubDate: 2026-12-15
+category: economy
 tags: ['ETF', 'KOSPI 200', 'Index rebalancing', 'Korea stocks', 'Passive investing']
 image: '/images/blog/2026-12-15-kospi200-etf-rebalancing-news.jpg'
 imageAlt: 'A dealing-room screen at Hana Bank showing the KOSPI at 5,351.09 and the KOSDAQ at 733.78'

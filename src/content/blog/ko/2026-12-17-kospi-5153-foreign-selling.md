@@ -2,6 +2,7 @@
 title: '외국인 10일째 팔았는데 코스피 5153, 오른 진짜 이유는?'
 description: '17일 주식시장에서 코스피가 2.26% 올라 5,153.66에 마감했습니다. 반도체와 보험주가 오른 배경, 수급, 남은 변수를 정리했습니다.'
 pubDate: 2026-12-17
+category: economy
 tags: ['주식시장', '코스피', '삼성전자', 'SK하이닉스', '보험주']
 image: '/images/blog/2026-12-17-kospi-5153-foreign-selling-news.jpg'
 imageAlt: '17일 코스피 종가 5,153.66이 표시된 서울 하나은행 딜링룸'

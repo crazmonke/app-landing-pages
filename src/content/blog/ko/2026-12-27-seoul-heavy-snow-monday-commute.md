@@ -2,6 +2,7 @@
 title: '서울 전역 대설주의보, 28일 출근길 언제가 고비? 한눈에 정리'
 description: '27일 오후 5시 40분 서울 25개 구 전역에 대설주의보가 내려졌습니다. 시간대별 눈 전망과 지역별 적설량, 제설 상황, 출근길 주의 구간을 정리했습니다.'
 pubDate: 2026-12-27
+category: society
 tags: ['대설주의보', '제설', '서울 날씨', '출근길', '빙판길']
 image: '/images/blog/2026-12-27-seoul-heavy-snow-monday-commute-news.jpg'
 imageAlt: '눈 내리는 서울 시청역 인근 도로에서 제설제를 뿌리는 제설 차량'

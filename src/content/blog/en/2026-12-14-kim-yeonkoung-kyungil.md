@@ -2,6 +2,7 @@
 title: 'Rookie Coach Kim Yeon-koung 2: her team faces a club inspired by her'
 description: 'In episode 10 of MBC''s volleyball show, Kim Yeon-koung''s Wonderdogs meet Kyungil University, a team founded after watching Kim at the Olympics. What we know so far.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['Kim Yeon-koung', 'Wonderdogs', 'Korean TV', 'Volleyball', 'MBC']
 image: '/images/blog/2026-12-14-kim-yeonkoung-kyungil-news.jpg'
 imageAlt: 'Kim Yeon-koung and a Kyungil University coach in scenes from the MBC show'

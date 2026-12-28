@@ -2,6 +2,7 @@
 title: 'Fury vs Joshua Result: Why AJ''s Big Win Was Met With Boos'
 description: 'Anthony Joshua beat Tyson Fury by majority decision in Cardiff to win the WBA super heavyweight title. The scores, the rounds that mattered, the booing and what comes next.'
 pubDate: 2026-12-12
+category: sports
 tags: ['Tyson Fury', 'Anthony Joshua', 'Boxing', 'Heavyweight', 'Netflix']
 image: '/images/blog/2026-12-12-fury-joshua-result-news.jpg'
 imageAlt: 'Tyson Fury and Anthony Joshua face off before their fight'

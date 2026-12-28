@@ -2,6 +2,7 @@
 title: '서장훈 28억 빌딩이 450억? 홍대까지 650억 매물 총정리'
 description: '서장훈이 양재역 빌딩에 이어 홍대 KJ빌딩도 200억원에 내놨다는 보도가 나왔습니다. 두 건물의 매입가, 희망가, 숫자의 함정을 정리했습니다.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['서장훈', '건물주', '빌딩 매각', '양재역', '홍대']
 image: '/images/blog/2026-12-22-seo-janghoon-buildings-sale-news.jpg'
 imageAlt: '행사장에서 엄지를 들어 보이며 웃는 방송인 서장훈'

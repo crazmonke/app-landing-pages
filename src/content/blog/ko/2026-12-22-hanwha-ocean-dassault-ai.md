@@ -2,6 +2,7 @@
 title: '한화오션이 다쏘와 만드는 조선 AI, 챗GPT와 뭐가 다를까?'
 description: '한화오션과 다쏘시스템이 조선 산업 특화 AI를 함께 개발하는 업무협약을 맺었습니다. 무엇을 만들고, 언제부터, 왜 지금인지 정리했습니다.'
 pubDate: 2026-12-22
+category: tech
 tags: ['한화오션', '다쏘시스템', '조선', 'AI', '부산']
 image: '/images/blog/2026-12-22-hanwha-ocean-dassault-ai-news.jpg'
 imageAlt: '다쏘시스템 부산 테크노센터에서 업무협약서를 들고 선 정운성 다쏘시스템 코리아 대표와 이길섭 한화오션 AX 사업부장'

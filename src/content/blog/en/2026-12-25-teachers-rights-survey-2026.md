@@ -2,6 +2,7 @@
 title: '42% of Teachers in a Korean Survey Faced Abuse. Why So Few Sought Help'
 description: 'In a union survey, 41.8% of South Korean teachers reported abuse or malicious complaints, but only 7.7% of them went to a review committee.'
 pubDate: 2026-12-25
+category: society
 tags: ['South Korea', 'teachers', 'education', 'school policy', 'teachers unions']
 image: '/images/blog/2026-12-25-teachers-rights-survey-2026-news.jpg'
 imageAlt: 'Song Soo-youn, president of the Korean Federation of Teachers'' Unions, speaking at a rally in Seoul on May 14'

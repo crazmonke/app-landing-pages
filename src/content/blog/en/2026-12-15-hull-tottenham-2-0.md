@@ -2,6 +2,7 @@
 title: 'Hull 2-0 Spurs: how a promoted side reached 6th with 20% of the ball'
 description: 'Newly promoted Hull City beat Tottenham 2-0 to climb to sixth in the Premier League. A Kinsky own goal, a Kudus handball and Spurs'' finishing problem explained.'
 pubDate: 2026-12-15
+category: sports
 tags: ['Hull City', 'Tottenham Hotspur', 'Premier League', 'Oli McBurnie', 'Football']
 image: '/images/blog/2026-12-15-hull-tottenham-2-0-news.jpg'
 imageAlt: 'A Hull City player in the amber and black striped kit leaping in celebration at the MKM Stadium'

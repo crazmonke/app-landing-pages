@@ -2,6 +2,7 @@
 title: 'Will MBK''s Michael Kim Be Charged? Homeplus Case Panel Meets Dec 17'
 description: 'An outside panel meets on 17 December to advise on whether to indict MBK Partners executives over the Homeplus bond case. What is at stake.'
 pubDate: 2026-12-13
+category: economy
 tags: ['MBK Partners', 'Homeplus', 'Michael Kim', 'South Korea', 'Private equity']
 image: '/images/blog/2026-12-13-mbk-homeplus-review-committee-news.jpg'
 imageAlt: 'MBK Partners chairman Kim Byung-ju arriving at court in front of reporters'

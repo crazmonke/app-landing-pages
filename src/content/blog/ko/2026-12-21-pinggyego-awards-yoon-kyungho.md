@@ -2,6 +2,7 @@
 title: '한지민도 울린 핑계고 시상식, 대상 윤경호 60.6% 득표 총정리'
 description: '제4회 핑계고 시상식에서 윤경호가 60.6% 득표로 대상을 받았고, 한지민·박보영·한효주의 BH 투샷이 화제가 됐습니다. 수상자와 화제 장면을 한눈에 정리했습니다.'
 pubDate: 2026-12-21
+category: entertainment
 tags: ['한지민', '핑계고', '윤경호', '유재석', '박보영']
 image: '/images/blog/2026-12-21-pinggyego-awards-yoon-kyungho-news.jpg'
 imageAlt: '흰 슈트를 입은 윤경호가 핑계고 시상식 무대에서 수상 소감을 말하는 모습'

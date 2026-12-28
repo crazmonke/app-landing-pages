@@ -2,6 +2,7 @@
 title: 'ICE Arrested 6,835 US Citizens. Why Does Its Website Say Six?'
 description: 'DHS told Congress that ICE arrested 6,835 American citizens in about 18 months. What that number includes, what it leaves out, and what is still unknown.'
 pubDate: 2026-12-26
+category: world
 tags: ['ICE', 'US immigration', 'DHS', 'Congress']
 image: '/images/blog/2026-12-26-ice-6835-us-citizens-arrested-news.jpg'
 imageAlt: 'Rep. Delia Ramirez at a rally outside ICE headquarters in Washington'

@@ -2,6 +2,7 @@
 title: 'He Had a 99% Chance and Lost: Go Star Shin Jin-seo Explains Why'
 description: 'The world’s top Go player lost a title game the AI said he had won. Shin Jin-seo says he wanted a masterpiece. Then he came back to take the title.'
 pubDate: 2026-12-17
+category: sports
 tags: ['Shin Jin-seo', 'Go', 'Baduk', 'Myeongin', 'South Korea']
 image: '/images/blog/2026-12-17-shin-jinseo-99-percent-masterpiece-news.jpg'
 imageAlt: 'Go player Shin Jin-seo posing before an interview with the Hankook Ilbo'

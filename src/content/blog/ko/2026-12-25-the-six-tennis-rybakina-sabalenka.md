@@ -2,6 +2,7 @@
 title: '세계 1·2·3위가 왜 인천에? 리바키나·사발렌카 ''더 식스'' 한눈에'
 description: '여자 테니스 스타 6명이 성탄 연휴 인천에서 맞붙습니다. 대진과 경기 시간, 중계, 상금과 관전 포인트를 한눈에 정리했습니다.'
 pubDate: 2026-12-25
+category: sports
 tags: ['테니스', '리바키나', '사발렌카', '오사카 나오미', '더 식스']
 image: '/images/blog/2026-12-25-the-six-tennis-rybakina-sabalenka-news.jpg'
 imageAlt: '기자회견에서 나란히 선 더 식스 출전 선수 6명'

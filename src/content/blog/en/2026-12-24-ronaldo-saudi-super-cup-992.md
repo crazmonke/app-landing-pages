@@ -2,6 +2,7 @@
 title: 'Ronaldo Hits 992: Why the Saudi Super Cup Win Mattered So Much'
 description: 'Al-Nassr beat Al-Ahli 3-1 in Kuwait. Cristiano Ronaldo is eight goals from 1,000 and finally has a Saudi domestic cup to show for it.'
 pubDate: 2026-12-24
+category: sports
 tags: ['Cristiano Ronaldo', 'Al-Nassr', 'Al-Ahli', 'Saudi Super Cup', 'football']
 image: '/images/blog/2026-12-24-ronaldo-saudi-super-cup-992-news.jpg'
 imageAlt: 'Cristiano Ronaldo smiling with the Saudi Super Cup trophy'

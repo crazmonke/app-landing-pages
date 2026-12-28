@@ -2,6 +2,7 @@
 title: '미스트롯 김소유 결혼, 송가인 축가까지…10년 가수 인생 한눈에'
 description: '미스트롯 출신 트로트 가수 김소유가 20일 서울의 한 호텔에서 결혼했습니다. 송가인·박구윤이 축가를 불렀습니다. 결혼 소식과 김소유의 활동을 정리했습니다.'
 pubDate: 2026-12-21
+category: entertainment
 tags: ['김소유', '송가인', '미스트롯', '트로트', '결혼']
 image: '/images/blog/2026-12-21-kim-soyu-wedding-news.jpg'
 imageAlt: '흰 드레스를 입고 미소 짓는 트로트 가수 김소유의 프로필 사진'

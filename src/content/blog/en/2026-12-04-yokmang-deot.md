@@ -2,6 +2,7 @@
 title: 'Trap of Desire Recap: Episode 70 and Why 71 Is Trending'
 description: 'Recap of Episode 70 of KBS2 daily drama Trap of Desire (욕망의 덫), the 8.8% ratings, and what Episode 71''s confession scene is about.'
 pubDate: 2026-12-04
+category: entertainment
 tags: ['Trap of Desire', 'KBS2', 'Korean drama', 'Recap']
 image: '/images/blog/2026-12-04-yokmang-deot-news.jpg'
 imageAlt: 'Photo from news coverage: Trap of Desire Recap: Episode 70 and Why 71 Is Trending'

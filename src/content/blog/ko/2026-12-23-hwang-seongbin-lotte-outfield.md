@@ -2,6 +2,7 @@
 title: '도루왕 황성빈, 주전 확정이 아니다? 롯데가 FA 안 산 이유'
 description: '55도루로 생애 첫 도루왕에 오른 롯데 황성빈. 그런데 중견수 자리는 아직 경쟁 중입니다. FA 시장을 지나친 롯데의 계산과 경쟁자들을 정리했습니다.'
 pubDate: 2026-12-23
+category: sports
 tags: ['황성빈', '롯데 자이언츠', '이동욱 감독', '중견수', 'FA']
 image: '/images/blog/2026-12-23-hwang-seongbin-lotte-outfield-news.jpg'
 imageAlt: '타격 후 1루로 달려나가려는 롯데 자이언츠 황성빈'

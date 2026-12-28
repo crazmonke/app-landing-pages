@@ -2,6 +2,7 @@
 title: '배준호, 94년 만의 돌풍 속 0골…오늘 밤 박싱데이가 중요한 이유'
 description: '스토크시티가 94년 만에 최고의 전반기를 보내고 있습니다. 배준호의 렉섬전 일정과 승격 경쟁, 리옹 이적설을 한눈에 정리했습니다.'
 pubDate: 2026-12-26
+category: sports
 tags: ['배준호', '스토크시티', '챔피언십', '박싱데이', '리옹']
 image: '/images/blog/2026-12-26-bae-junho-stoke-boxing-day-news.jpg'
 imageAlt: '스토크시티 유니폼을 입은 배준호'

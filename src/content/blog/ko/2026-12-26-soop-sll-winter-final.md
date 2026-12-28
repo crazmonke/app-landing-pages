@@ -2,6 +2,7 @@
 title: 'SLL 결승 칸 vs 너구리, 쇼메이커는 왜 못 볼까? 한눈에 총정리'
 description: 'SOOP SLL 윈터 결승이 27일 오후 6시 잠실에서 열립니다. 대진과 로스터, 티켓, 상금, 식스맨 규정, 하드 피어리스까지 정리했습니다.'
 pubDate: 2026-12-26
+category: tech
 tags: ['SLL', 'SOOP', '리그 오브 레전드', '칸', '너구리']
 image: '/images/blog/2026-12-26-soop-sll-winter-final-news.jpg'
 imageAlt: 'SLL 윈터 결승에 오른 교톰사고와 낙구리방범대 선수들의 결승전 안내 이미지'

@@ -2,6 +2,7 @@
 title: '맨유 꼴찌 탈출, 래시포드 756일 만의 골…진짜 살아났나'
 description: '맨유가 노팅엄을 2대0으로 꺾고 17위로 올라섰습니다. 래시포드의 756일 만의 골과 강등권 승점 차, 다음 일정을 정리했습니다.'
 pubDate: 2026-12-28
+category: sports
 tags: ['맨유', '래시포드', '노팅엄 포레스트', '프리미어리그', '포체티노']
 image: '/images/blog/2026-12-28-man-utd-forest-rashford-756-days-news.jpg'
 imageAlt: '노팅엄전 골을 넣고 포효하는 맨체스터 유나이티드 마커스 래시포드'

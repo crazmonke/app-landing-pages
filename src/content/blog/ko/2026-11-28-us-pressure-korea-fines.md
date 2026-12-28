@@ -2,6 +2,7 @@
 title: '쿠팡 과징금 두고 미국 압박…한미 쟁점 정리'
 description: '공정위의 쿠팡이츠 제재와 개인정보위 과징금을 두고 미 국무부가 대응을 검토 중입니다. 쟁점과 온플법 상황을 정리했습니다.'
 pubDate: 2026-11-28
+category: economy
 tags: ['과징금', '쿠팡', '공정위', '한미관계']
 image: '/images/blog/2026-11-28-us-pressure-korea-fines-news.jpg'
 imageAlt: '쿠팡 과징금 두고 미국 압박…한미 쟁점 정리 관련 기사 사진'

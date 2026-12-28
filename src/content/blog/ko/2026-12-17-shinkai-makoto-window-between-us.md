@@ -2,6 +2,7 @@
 title: '신카이 마코토 신작 ''창'' 공개, 배경이 지구가 아니라고?'
 description: '스즈메의 문단속 이후 5년 만의 신작 제목은 창입니다. 지금까지 나온 줄거리와 주연, 한국 개봉 정보를 한눈에 정리했습니다.'
 pubDate: 2026-12-17
+category: entertainment
 tags: ['창', '신카이 마코토', '이나가키 쿠루미', '애니메이션', '스즈메의 문단속']
 image: '/images/blog/2026-12-17-shinkai-makoto-window-between-us-news.jpg'
 imageAlt: '거대한 빛이 뜬 하늘 아래 돌다리에 두 인물이 있는 신카이 마코토 신작 창의 티저 이미지'

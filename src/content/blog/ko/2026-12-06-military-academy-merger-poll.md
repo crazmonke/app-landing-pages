@@ -2,6 +2,7 @@
 title: '사관학교 통폐합 논란 총정리, 설문 17.9%의 진실'
 description: '국군사관학교 창설안을 둘러싸고 국방부 설문의 집계 방식과 150여 개 단체의 여론조사가 맞서고 있습니다. 쟁점을 한눈에 정리했습니다.'
 pubDate: 2026-12-06
+category: politics
 tags: ['사관학교', '국군사관학교', '국방부', '육사', '통폐합']
 image: '/images/blog/2026-12-06-military-academy-merger-poll-news.jpg'
 imageAlt: '사관학교 통폐합 논란 총정리, 설문 17.9%의 진실 관련 기사 사진'

@@ -2,6 +2,7 @@
 title: '임금 36% 올랐는데 2500명 해고? 방글라데시 봉제공장 논란'
 description: '최저임금 인상을 요구한 방글라데시 의류 노동자 약 2500명이 해고·정직됐다는 주장이 나왔습니다. 무슨 일이 있었는지, 양측 주장과 배경을 정리했습니다.'
 pubDate: 2026-12-12
+category: world
 tags: ['임금', '방글라데시', '최저임금', '의류 산업', '노동']
 image: '/images/blog/2026-12-12-bangladesh-garment-layoffs-news.jpg'
 imageAlt: '방글라데시 가지푸르 도로에서 임금 인상 시위를 벌이는 의류 노동자들'

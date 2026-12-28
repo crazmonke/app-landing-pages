@@ -2,6 +2,7 @@
 title: 'Two in Three Young Households in Daejeon Live Alone: 2026 Youth Data'
 description: 'Daejeon''s 2026 youth statistics show people aged 18-39 make up 29.3% of the city, 65.7% of young households are single-person, and jobs drive who comes and goes.'
 pubDate: 2026-12-15
+category: society
 tags: ['Daejeon', 'Korea demographics', 'Youth', 'Single-person households', 'Housing']
 image: '/images/blog/2026-12-15-daejeon-youth-statistics-news.jpg'
 imageAlt: 'The Daejeon is U sculpture on the lawn in front of Daejeon City Hall'

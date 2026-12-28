@@ -2,6 +2,7 @@
 title: 'Why New Gangnam Apartments Now Cost Less Than Ones Across Seoul'
 description: 'Seoul''s apartment price cap has flipped the market: capped new flats in Seocho now sell for less than uncapped ones elsewhere. Here is how it happened.'
 pubDate: 2026-12-08
+category: economy
 tags: ['Seoul housing', 'price cap', 'Gangnam', 'Korean real estate', 'housing policy']
 image: '/images/blog/2026-12-08-price-cap-gangnam-reversal-news.jpg'
 imageAlt: 'A person looking through an observation telescope toward Seoul high-rise buildings'

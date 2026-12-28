@@ -2,6 +2,7 @@
 title: '노종면은 왜 언론에 화났나…외신 ''정치 보복'' 질문 논란 총정리'
 description: '민주당의 조희대 대법원장 탄핵 외신 설명회에서 나온 질문 하나가 논란이 됐습니다. 실제 오간 말과 노종면 의원의 반박, 야당과 외신 반응을 정리했습니다.'
 pubDate: 2026-12-16
+category: politics
 tags: ['노종면', '조희대 탄핵', '외신 설명회', '민주당', '언론']
 image: '/images/blog/2026-12-16-noh-jongmyun-foreign-press-news.jpg'
 imageAlt: '회의장에서 마이크 앞에 앉아 있는 노종면 더불어민주당 의원'

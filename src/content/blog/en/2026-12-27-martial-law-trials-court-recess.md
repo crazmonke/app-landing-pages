@@ -2,6 +2,7 @@
 title: 'Korea''s Courts Close for Two Weeks. The Martial Law Trials Won''t'
 description: 'Most Korean courts pause from December 28, but hearings for ex-President Yoon and other martial law defendants go on. The schedule and the reason.'
 pubDate: 2026-12-27
+category: politics
 tags: ['South Korea', 'Martial law', 'Yoon Suk Yeol', 'Courts', 'Insurrection trial']
 image: '/images/blog/2026-12-27-martial-law-trials-court-recess-news.jpg'
 imageAlt: 'Seoul Central District Court building seen behind a stop sign'

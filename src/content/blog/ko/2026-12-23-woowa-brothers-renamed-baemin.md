@@ -2,6 +2,7 @@
 title: '16년 만에 사라지는 ''우아한형제들''…배민 주인도 우버로?'
 description: '배달의민족 운영사 우아한형제들이 내년 1월부터 ''배민''으로 이름을 바꿉니다. 앱은 어떻게 되는지, 우버 인수와 과징금까지 한눈에 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['음식 배달', '배민', '우아한형제들', '우버', '딜리버리히어로']
 image: '/images/blog/2026-12-23-woowa-brothers-renamed-baemin-news.jpg'
 imageAlt: 'BAEMIN 새 사명이 적힌 무대에서 발표하는 김범석 우아한형제들 대표'

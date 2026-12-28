@@ -2,6 +2,7 @@
 title: 'A Suspected North Korean Boat and Stray Swim Fins: What Is Known?'
 description: 'A wooden boat was found adrift off Ulsan on the day swim fins turned up on shore. What investigators concluded and what they have not explained.'
 pubDate: 2026-12-19
+category: politics
 tags: ['Ulsan', 'North Korea', 'Wooden boat', 'Korea Coast Guard', 'East Sea']
 image: '/images/blog/2026-12-19-ulsan-bangeojin-wooden-boat-news.jpg'
 imageAlt: 'The Ulsan Coast Guard station, whose crews recovered the drifting boat'

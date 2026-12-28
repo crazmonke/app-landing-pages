@@ -2,6 +2,7 @@
 title: 'Why Are Koreans Taking Suitcases to a Food Fair?'
 description: 'Kurly Food Festa sold out 23,000 tickets before opening. Inside the Seoul fair, from a birthday party for instant rice to hour-long sauce queues.'
 pubDate: 2026-12-19
+category: economy
 tags: ['Kurly', 'CJ CheilJedang', 'Hetbahn', 'Korean food', 'Seoul']
 image: '/images/blog/2026-12-19-kurly-food-festa-hetbahn-30-news.jpg'
 imageAlt: 'Visitors at CJ CheilJedang''s Hetbahn 30th anniversary booth at Kurly Food Festa 2026'

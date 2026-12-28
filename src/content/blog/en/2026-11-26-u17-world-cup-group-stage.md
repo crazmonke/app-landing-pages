@@ -2,6 +2,7 @@
 title: 'South Korea U-17 Sweeps Group Stage at World Cup'
 description: 'South Korea beat Ecuador 3-2 to win all three U-17 World Cup group games and reach the round of 32, a first at a FIFA tournament.'
 pubDate: 2026-11-26
+category: sports
 tags: ['U-17 World Cup', 'football', 'South Korea', 'youth soccer']
 image: '/images/blog/2026-11-26-u17-world-cup-group-stage-news.jpg'
 imageAlt: 'Photo from news coverage: South Korea U-17 Sweeps Group Stage at World Cup'

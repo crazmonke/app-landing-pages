@@ -2,6 +2,7 @@
 title: 'Is Seoul''s Subway Line 2 Really Going to Gimpo? Not So Fast'
 description: 'A 2.6 trillion won plan would extend a Line 2 branch to Gimpo. Why some reports call it confirmed, what is still undecided and why commuters care.'
 pubDate: 2026-12-16
+category: society
 tags: ['Seoul Subway', 'Line 2', 'Gimpo', 'Transport', 'South Korea']
 image: '/images/blog/2026-12-16-line-2-gimpo-extension-news.jpg'
 imageAlt: 'A Seoul Subway Line 2 train on an above-ground section of track'

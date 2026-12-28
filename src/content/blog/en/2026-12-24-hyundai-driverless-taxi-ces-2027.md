@@ -2,6 +2,7 @@
 title: 'Hyundai''s Driverless Taxis Are Real. Now Its Chairman Heads to Vegas'
 description: 'Motional''s Ioniq 5 robotaxis carry Uber riders in Las Vegas with no one at the wheel. Hyundai''s chairman is due in town for CES 2027.'
 pubDate: 2026-12-24
+category: tech
 tags: ['robotaxi', 'Hyundai', 'Motional', 'CES 2027', 'Atlas']
 image: '/images/blog/2026-12-24-hyundai-driverless-taxi-ces-2027-news.jpg'
 imageAlt: 'A Motional Ioniq 5 robotaxi driving on a road in Las Vegas'

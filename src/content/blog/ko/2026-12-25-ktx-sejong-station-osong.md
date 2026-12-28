@@ -2,6 +2,7 @@
 title: 'KTX 세종역 진짜 생기나? 이달 말 결정 앞둔 논란 총정리'
 description: '고속철도 세종연결선이 국가철도망 계획안에 들어가며 KTX 세종역 논란이 다시 불붙었습니다. 연결선과 역의 차이, 양쪽 주장을 정리했습니다.'
 pubDate: 2026-12-25
+category: society
 tags: ['세종역', 'KTX 세종역', '세종연결선', '오송역', '국가철도망']
 image: '/images/blog/2026-12-25-ktx-sejong-station-osong-news.jpg'
 imageAlt: 'KTX 오송역 앞에서 세종연결선과 세종역 반대 기자회견을 하는 오송읍 주민들'

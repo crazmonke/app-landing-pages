@@ -2,6 +2,7 @@
 title: 'Why Hanwha Ocean Is Building Its Own Shipbuilding AI With Dassault'
 description: 'Korean shipbuilder Hanwha Ocean and France''s Dassault Systèmes signed an MOU to develop AI made specifically for ship design. What they plan, when, and why generic AI is not enough.'
 pubDate: 2026-12-22
+category: tech
 tags: ['Hanwha Ocean', 'Dassault Systemes', 'Shipbuilding', 'Industrial AI', 'Busan']
 image: '/images/blog/2026-12-22-hanwha-ocean-dassault-ai-news.jpg'
 imageAlt: 'Executives of Dassault Systèmes Korea and Hanwha Ocean holding the signed agreement at the Dassault Busan Techno Center'

@@ -2,6 +2,7 @@
 title: 'Parasite Actress Jung Ji-so Explains Why She Changed Her Surname'
 description: 'Jung Ji-so of Parasite and The Glory once worked as Hyun Seung-min. She says she changed her surname for the sake of her younger sibling.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['Jung Ji-so', 'Hyun Seung-min', 'The Glory', 'Parasite', 'Korean names']
 image: '/images/blog/2026-12-26-jung-jiso-name-change-news.jpg'
 imageAlt: 'Actress Jung Ji-so speaking on the YouTube channel Sul Bitneun Yoon Jumo'

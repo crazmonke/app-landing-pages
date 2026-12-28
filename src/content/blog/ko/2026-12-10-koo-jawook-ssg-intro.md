@@ -2,6 +2,7 @@
 title: '308억 구자욱 SSG 입단식, 삼성 대신 SSG 택한 진짜 이유'
 description: 'KBO 역대 최대 8년 308억원에 SSG로 간 구자욱이 10일 입단식을 열었습니다. 이적 이유, 계약 구조, 삼성 팬들에게 남긴 말까지 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['구자욱', 'SSG 랜더스', 'FA', '삼성 라이온즈', 'KBO']
 image: '/images/blog/2026-12-10-koo-jawook-ssg-intro-news.jpg'
 imageAlt: 'SSG 랜더스 유니폼을 입고 입단식에서 마이크를 든 구자욱'

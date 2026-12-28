@@ -2,6 +2,7 @@
 title: '정지소 “아버지가 두 분”…현승민에서 성까지 바꾼 진짜 이유'
 description: '배우 정지소가 현승민에서 이름을 바꾼 사연을 직접 밝혔습니다. 동생을 위한 선택과 ‘지소’의 뜻, 2023년 인터뷰와 달라진 점을 정리했습니다.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['정지소', '현승민', '개명', '더 글로리', '기생충']
 image: '/images/blog/2026-12-26-jung-jiso-name-change-news.jpg'
 imageAlt: '유튜브 채널 ‘술 빚는 윤주모’에 출연한 배우 정지소'

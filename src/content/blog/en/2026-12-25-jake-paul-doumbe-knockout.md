@@ -2,6 +2,7 @@
 title: 'Jake Paul Got Knocked Out Again. Will He Really Retire?'
 description: 'Cedric Doumbe, with one pro boxing match behind him, stopped Jake Paul in round six in Dubai. The fight, the retirement vow and the KSI chaos explained.'
 pubDate: 2026-12-25
+category: sports
 tags: ['Jake Paul', 'Cedric Doumbe', 'boxing', 'KSI', 'Dubai']
 image: '/images/blog/2026-12-25-jake-paul-doumbe-knockout-news.jpg'
 imageAlt: 'Jake Paul, left, and Cedric Doumbe trading punches in Dubai'

@@ -2,6 +2,7 @@
 title: 'Fu Bao''s Twin Sisters Are in China. Will They Meet Her?'
 description: 'Korean-born twin pandas Rui Bao and Hui Bao have spent a week in quarantine in Sichuan. How they are settling in, and where their famous sister is.'
 pubDate: 2026-12-23
+category: society
 tags: ['Fu Bao', 'Rui Bao', 'Hui Bao', 'giant pandas', 'Everland']
 image: '/images/blog/2026-12-23-rui-hui-bao-china-first-week-news.jpg'
 imageAlt: 'Fans at Everland wave at a transport truck decorated with a photo of the twin pandas'

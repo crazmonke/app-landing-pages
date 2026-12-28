@@ -2,6 +2,7 @@
 title: 'Seoul''s Most Famous Old Apartments Just Lost a Quarter of Their Price'
 description: 'A flat in Eunma, Seoul''s best-known redevelopment complex, sold 990 million won below its peak. Loan caps, a gains levy and tax changes explain why.'
 pubDate: 2026-12-26
+category: economy
 tags: ['Seoul real estate', 'Eunma', 'Korea housing', 'reconstruction']
 image: '/images/blog/2026-12-26-eunma-jamsil-reconstruction-slump-news.jpg'
 imageAlt: 'The Eunma apartment complex in Daechi-dong, Gangnam, Seoul'

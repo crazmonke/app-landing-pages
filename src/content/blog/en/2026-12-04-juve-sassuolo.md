@@ -2,6 +2,7 @@
 title: 'Juventus 2-1 Sassuolo: Kolo Muani Penalty Rescues a Rough Week'
 description: 'Juventus beat Sassuolo 2-1 in the Coppa Italia last 16, days after a 3-0 loss at Como and a Kolo Muani red card. What happened and what it means.'
 pubDate: 2026-12-04
+category: sports
 tags: ['Juventus', 'Sassuolo', 'Coppa Italia', 'Kolo Muani', 'Spalletti']
 image: '/images/blog/2026-12-04-juve-sassuolo.jpg'
 imageAlt: 'Allianz Stadium in Turin, Italy'

@@ -2,6 +2,7 @@
 title: '가족계획2 오늘 공개, 류승범은 왜 빠졌나…회차·관전 포인트 총정리'
 description: '쿠팡플레이 ''가족계획2''가 18일 오후 8시 공개됩니다. 8부작 공개 일정과 류승범 불참 이유, 시즌1 핵심 설정을 정리했습니다.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['가족계획2', '배두나', '쿠팡플레이', '류승범', '드라마']
 image: '/images/blog/2026-12-18-family-matters-season-2-news.jpg'
 imageAlt: '''가족계획2''에서 한영수를 연기한 배두나의 스틸컷'

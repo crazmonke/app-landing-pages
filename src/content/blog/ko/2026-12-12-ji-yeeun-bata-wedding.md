@@ -2,6 +2,7 @@
 title: '지예은♥바타 오늘 결혼, 사회 유재석·축가 김종국 라인업 총정리'
 description: '런닝맨 지예은과 스맨파 출신 댄서 바타가 12일 결혼합니다. 교회에서 시작된 인연부터 결혼식 라인업, 결혼 후 일정까지 정리했습니다.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['지예은', '바타', '결혼', '런닝맨', '유재석']
 image: '/images/blog/2026-12-12-ji-yeeun-bata-wedding-news.jpg'
 imageAlt: '검은 정장의 바타와 웨딩 드레스를 입은 지예은이 나란히 앉아 웃는 웨딩 화보'

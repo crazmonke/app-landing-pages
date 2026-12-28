@@ -2,6 +2,7 @@
 title: '4배 줘도 못 산다? 삼성전기가 주목받는 AI 기판 품귀 이유'
 description: 'AI 칩용 기판 1위 이비덴이 2035년 물량까지 거의 다 찼다고 밝혔습니다. 삼성전기와 엔비디아의 루빈 기판 협력을 쉽게 풀었습니다.'
 pubDate: 2026-12-26
+category: economy
 tags: ['삼성전기', '엔비디아', 'FC-BGA', '이비덴', '반도체']
 image: '/images/blog/2026-12-26-samsung-electro-mechanics-ai-substrate-news.jpg'
 imageAlt: '12월 18일 삼성전기 세종사업장에서 열린 엔비디아 루빈용 기판 샘플 투입식'

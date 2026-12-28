@@ -2,6 +2,7 @@
 title: '조진웅 은퇴작 ‘두번째 시그널’ 오늘 종영, 왜 편집 안 했나'
 description: '은퇴를 선언한 조진웅이 형사 이재한으로 나오는 마지막 방송이 28일 밤 10시입니다. AI 교체까지 검토한 tvN의 선택과 최종회 쟁점을 정리했습니다.'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['조진웅', '두번째 시그널', '시그널2', 'tvN', '김혜수']
 image: '/images/blog/2026-12-28-signal-2-finale-cho-jinwoong-news.jpg'
 imageAlt: 'tvN ‘두번째 시그널’에서 형사 이재한을 연기하는 조진웅'

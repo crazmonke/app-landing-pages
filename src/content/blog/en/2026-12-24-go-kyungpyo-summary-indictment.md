@@ -2,6 +2,7 @@
 title: 'Actor Go Kyung-pyo''s DUI Case: Why There May Be No Trial'
 description: 'Korean prosecutors sought a summary order against actor Go Kyung-pyo over drunk driving. What that means, why an injury charge was dropped, and what is next.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['Go Kyung-pyo', 'DUI', 'Korean law', 'K-drama', 'summary indictment']
 image: '/images/blog/2026-12-24-go-kyungpyo-summary-indictment-news.jpg'
 imageAlt: 'Actor Go Kyung-pyo taking reporters'' questions as he arrives at Mapo Police Station on November 23'

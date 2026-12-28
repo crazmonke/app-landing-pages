@@ -2,6 +2,7 @@
 title: 'Lee Hits Back at Critics of Trump Summit: Why Now, and What He Skipped'
 description: 'South Korea''s President Lee Jae-myung says attacking the government over unfair US demands does not serve the country. The context, both sides, and what he left out.'
 pubDate: 2026-12-22
+category: politics
 tags: ['Lee Jae-myung', 'South Korea', 'Donald Trump', 'US-Korea alliance', 'Diplomacy']
 image: '/images/blog/2026-12-22-lee-cabinet-diplomacy-rebuttal-news.jpg'
 imageAlt: 'President Lee Jae-myung gestures while speaking at a cabinet meeting at the Blue House on December 22'

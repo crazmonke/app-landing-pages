@@ -2,6 +2,7 @@
 title: '코스피 5% 급락 사이드카, 오픈AI 악재 진짜 이유'
 description: '코스피가 5.01% 급락한 5,241.55에 마감하며 사이드카가 발동했습니다. WSJ의 오픈AI 보도와 트럼프 발언이 시장을 흔든 과정을 정리했습니다.'
 pubDate: 2026-12-04
+category: economy
 tags: ['코스피', '사이드카', '오픈AI', '증시', '삼성전자']
 image: '/images/blog/2026-12-04-kospi-sidecar-news.jpg'
 imageAlt: '코스피 5% 급락 사이드카, 오픈AI 악재 진짜 이유 관련 기사 사진'

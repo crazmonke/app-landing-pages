@@ -2,6 +2,7 @@
 title: '국민연금 적립금 석 달 새 202조 감소, 왜?'
 description: '국민연금 적립금이 6월 말 1,866조 원에서 9월 말 1,664조 원으로 줄었습니다. 감소 원인과 수익률의 의미, 장기 수익률로 봐야 하는 이유를 정리했습니다.'
 pubDate: 2026-11-29
+category: economy
 tags: ['국민연금', '기금운용', '수익률', '노후']
 image: '/images/blog/2026-11-29-national-pension-fund-q3-news.jpg'
 imageAlt: '국민연금 적립금 석 달 새 202조 감소, 왜? 관련 기사 사진'

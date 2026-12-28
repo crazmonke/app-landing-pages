@@ -2,6 +2,7 @@
 title: 'A Dead Whale Sold for 110 Million Won. Why Is That Legal in Korea?'
 description: 'Hunting whales is a crime in South Korea, yet a minke whale caught in a net just sold for 110 million won. Here is how the ''lottery of the sea'' works.'
 pubDate: 2026-12-16
+category: society
 tags: ['minke whale', 'South Korea', 'bycatch', 'Pohang', 'whale meat']
 image: '/images/blog/2026-12-16-minke-whale-110-million-news.jpg'
 imageAlt: 'A 7.5-meter minke whale hanging from a crane at Guryongpo port in Pohang'

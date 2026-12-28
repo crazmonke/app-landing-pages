@@ -2,6 +2,7 @@
 title: 'China Extends Visa-Free Entry to 2028: Is Korea In?'
 description: 'China will extend its unilateral visa waiver for 49 countries to the end of 2028. Here is what is confirmed, and whether South Korean travelers are covered.'
 pubDate: 2026-12-01
+category: world
 tags: ['China visa-free', 'China travel', 'South Korea', 'visa waiver']
 image: '/images/blog/2026-12-01-china-visa-free-2028-news.jpg'
 imageAlt: 'Photo from news coverage: China Extends Visa-Free Entry to 2028: Is Korea In?'

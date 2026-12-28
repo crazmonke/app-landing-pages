@@ -2,6 +2,7 @@
 title: 'Running Man Welcomes Wonhee, Nayeon and Chaeryeong: What to Expect'
 description: 'Twice''s Nayeon, ITZY''s Chaeryeong and ILLIT''s Wonhee guest on SBS Running Man on December 6. Here is what to watch for in the dance mission and detective race.'
 pubDate: 2026-12-06
+category: entertainment
 tags: ['Running Man', 'Wonhee', 'Nayeon', 'Chaeryeong', 'ILLIT']
 image: '/images/blog/2026-12-06-runningman-nayeon-chaeryeong-wonhee-news.jpg'
 imageAlt: 'Photo from news coverage: Running Man Welcomes Wonhee, Nayeon and Chaeryeong: What to Expect'

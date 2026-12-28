@@ -2,6 +2,7 @@
 title: 'Samsung and LG Humanoid Robots Headed to CES 2027'
 description: 'Samsung will reportedly unveil its first humanoid and LG a bipedal CLOiD at CES 2027. What has been reported, and what remains unconfirmed.'
 pubDate: 2026-12-02
+category: tech
 tags: ['humanoid robots', 'CES 2027', 'Samsung', 'LG']
 image: '/images/blog/2026-12-02-humanoid-robot-ces-2027-news.jpg'
 imageAlt: 'Photo from news coverage: Samsung and LG Humanoid Robots Headed to CES 2027'

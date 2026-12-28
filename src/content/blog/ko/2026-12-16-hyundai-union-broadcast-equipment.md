@@ -2,6 +2,7 @@
 title: '기아만 40만원 선물? 현대차 노조가 방송장비 뜯은 이유'
 description: '기아의 40만원 선물에서 시작된 갈등이 현대차 사내 방송장비 훼손으로 번졌습니다. 노조의 주장, 확인되지 않은 부분, 양사 판매 실적까지 정리했습니다.'
 pubDate: 2026-12-16
+category: economy
 tags: ['노동조합', '현대차', '기아', '노사 갈등', '성과 보상']
 image: '/images/blog/2026-12-16-hyundai-union-broadcast-equipment-news.jpg'
 imageAlt: '나란히 선 현대차와 기아의 본사 건물'

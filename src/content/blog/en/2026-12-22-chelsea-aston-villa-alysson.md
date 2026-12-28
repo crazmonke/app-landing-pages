@@ -2,6 +2,7 @@
 title: 'Chelsea 0-2 Aston Villa: Was Alysson''s Red Card Wrongly Overturned?'
 description: 'Ten-man Aston Villa won at Stamford Bridge as two-goal Alysson had a straight red downgraded by VAR. The incident, both sides of the debate, and what comes next.'
 pubDate: 2026-12-22
+category: sports
 tags: ['Chelsea', 'Aston Villa', 'Premier League', 'VAR', 'Alysson']
 image: '/images/blog/2026-12-22-chelsea-aston-villa-alysson-news.jpg'
 imageAlt: 'Aston Villa winger Alysson celebrating a goal at Stamford Bridge'

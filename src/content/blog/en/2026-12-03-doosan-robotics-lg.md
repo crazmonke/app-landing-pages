@@ -2,6 +2,7 @@
 title: 'Doosan Robotics in Talks to Supply LG With Hundreds of Cobots'
 description: 'A report says Doosan Robotics is negotiating a large cobot order with LG Electronics. Nothing is signed yet.'
 pubDate: 2026-12-03
+category: tech
 tags: ['Doosan Robotics', 'LG Electronics', 'cobots']
 image: '/images/blog/2026-12-03-doosan-robotics-lg-news.jpg'
 imageAlt: 'Photo from news coverage: Doosan Robotics in Talks to Supply LG With Hundreds of Cobots'

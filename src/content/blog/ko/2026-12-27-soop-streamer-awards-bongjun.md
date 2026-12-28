@@ -2,6 +2,7 @@
 title: '미오탱·김민교 베스트 케미상…SOOP 대상은 봉준, 결과 총정리'
 description: '2026 SOOP 스트리머 대상에서 봉준이 통합 대상을, 미오탱과 김민교가 베스트 케미상을 받았습니다. 수상자와 선정 기준을 한눈에 정리했습니다.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['미오탱', 'SOOP', '스트리머 대상', '봉준', '김민교']
 image: '/images/blog/2026-12-27-soop-streamer-awards-bongjun-news.jpg'
 imageAlt: '2026 SOOP 스트리머 대상 무대에서 인사하는 수상 스트리머들'

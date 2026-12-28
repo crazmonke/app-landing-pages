@@ -2,6 +2,7 @@
 title: '황희찬 프리미어리그 복귀? ''승격 확률 58%''의 진짜 의미'
 description: '울버햄튼의 자동 승격 확률은 58%로 집계됐습니다. 그런데 황희찬이 프리미어리그로 돌아가려면 조건이 더 있습니다. 샬케의 선택까지 총정리했습니다.'
 pubDate: 2026-12-17
+category: sports
 tags: ['황희찬', '울버햄튼', '샬케 04', '프리미어리그', '해외축구']
 image: '/images/blog/2026-12-17-hwang-heechan-wolves-promotion-news.jpg'
 imageAlt: '울버햄튼 원더러스 유니폼을 입은 황희찬'

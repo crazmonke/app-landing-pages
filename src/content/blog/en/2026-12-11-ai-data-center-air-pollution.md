@@ -2,6 +2,7 @@
 title: 'AI Data Center Pollution Seen From Space: NOx Est. 19x Permit Level'
 description: 'An MIT study used NASA satellite data to estimate nitrogen oxide emissions from gas turbines powering xAI''s Colossus 2. Here is what it found and why Korea is paying attention.'
 pubDate: 2026-12-11
+category: tech
 tags: ['air pollution', 'AI data centers', 'xAI', 'nitrogen oxides', 'environment']
 image: '/images/blog/2026-12-11-ai-data-center-air-pollution-news.jpg'
 imageAlt: 'Illustration of data center server racks surrounded by nitrogen molecules'

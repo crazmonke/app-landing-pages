@@ -2,6 +2,7 @@
 title: '김민재, 평점 3점에서 8.2점으로…바이에른 2-0 승리 이유'
 description: '5실점 참사로 혹평받은 김민재가 열흘 만에 무실점 승리를 이끌었습니다. 바이에른 대 베르더 브레멘전 결과와 순위, 달라진 점을 정리했습니다.'
 pubDate: 2026-12-19
+category: sports
 tags: ['바이에른 뮌헨', '베르더 브레멘', '김민재', '분데스리가', '콤파니']
 image: '/images/blog/2026-12-19-bayern-bremen-kim-minjae-news.jpg'
 imageAlt: '바이에른 뮌헨 유니폼을 입은 김민재가 경기 중 팔을 벌리고 있는 모습'

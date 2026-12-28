@@ -2,6 +2,7 @@
 title: '우승 포수 박동원, 왜 아직 FA 미계약일까? 쟁점 총정리'
 description: 'LG 두 차례 우승의 주역 박동원이 FA 시장에서 한 달 넘게 도장을 찍지 못했습니다. 나이·B등급 보상·LG 예산 등 쟁점과 남은 시나리오를 정리했습니다.'
 pubDate: 2026-12-21
+category: sports
 tags: ['박동원', 'LG 트윈스', 'FA', '프로야구', '스토브리그']
 image: '/images/blog/2026-12-21-park-dongwon-fa-unsigned-news.jpg'
 imageAlt: 'LG 트윈스 유니폼을 입은 박동원이 한국시리즈 경기 중 더그아웃 앞에서 환호하는 모습'

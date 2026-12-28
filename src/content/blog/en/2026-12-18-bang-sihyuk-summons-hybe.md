@@ -2,6 +2,7 @@
 title: 'HYBE''s Bang Si-hyuk to Be Summoned: The 263.1B Won IPO Case Explained'
 description: 'Prosecutors plan to question HYBE chairman Bang Si-hyuk by month-end over alleged fraud in the 2020 IPO. The accusations, timeline and what comes next.'
 pubDate: 2026-12-18
+category: economy
 tags: ['Bang Si-hyuk', 'HYBE', 'BTS', 'IPO', 'K-pop industry']
 image: '/images/blog/2026-12-18-bang-sihyuk-summons-hybe-news.jpg'
 imageAlt: 'HYBE chairman Bang Si-hyuk in a suit walking past a car'

@@ -2,6 +2,7 @@
 title: '2030년 FIFA 월드컵 48개국 유지, 한국엔 유리할까? 총정리'
 description: 'FIFA가 2030년 월드컵 본선 티켓 배분을 확정했습니다. 64개국 확대는 빠졌고 개최 6개국은 자동 출전합니다. 아시아와 한국에 생기는 변화를 정리했습니다.'
 pubDate: 2026-12-17
+category: sports
 tags: ['2030 월드컵', 'FIFA', '아시아 예선', '한국 축구', '대륙 간 플레이오프']
 image: '/images/blog/2026-12-17-2030-world-cup-48-teams-slots-news.jpg'
 imageAlt: '카타르 도하에서 열린 FIFA 평의회에서 발언하는 인판티노 회장'

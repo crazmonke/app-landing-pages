@@ -2,6 +2,7 @@
 title: 'SK Knights Blew a 17-Point Lead. Then a Rookie Saved Them'
 description: 'Seoul SK lost all of a 17-point lead against Goyang Sono but still won 72-69 in the KBL. Rookie Ko Chan-yu hit the shots that mattered most.'
 pubDate: 2026-12-20
+category: sports
 tags: ['KBL', 'Seoul SK Knights', 'Goyang Sono', 'Ko Chan-yu', 'Korean basketball']
 image: '/images/blog/2026-12-20-sk-knights-sono-comeback-news.jpg'
 imageAlt: 'A smiling Seoul SK Knights player with teammate Jameel Warney during the game against Sono'

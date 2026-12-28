@@ -2,6 +2,7 @@
 title: 'KOSPI Santa Rally? History Says It''s Barely a Coin Flip'
 description: 'Korean investors are hoping for a year-end Santa rally, but KOSPI rose in only 14 of 26 years. Here is what stands in the way this December.'
 pubDate: 2026-12-09
+category: economy
 tags: ['Santa rally', 'KOSPI', 'Korean stocks', 'FOMC', 'year-end market']
 image: '/images/blog/2026-12-09-kospi-santa-rally-news.jpg'
 imageAlt: 'Hana Bank dealing room screen showing KOSPI at 5,328.41 and KOSDAQ at 729.53'

@@ -2,6 +2,7 @@
 title: '군대 18개월 전부 국민연금으로? 전역일 하루 차이가 큰 이유'
 description: '2027년 1월 1일 전역자부터 군 복무기간 전체가 국민연금 가입기간으로 인정됩니다. 늘어나는 금액과 제외 대상, 둘째 크레딧까지 정리했습니다.'
 pubDate: 2026-12-19
+category: society
 tags: ['국민연금공단', '국민연금', '군 복무 크레딧', '출산 크레딧', '전역']
 image: '/images/blog/2026-12-19-national-pension-military-credit-news.jpg'
 imageAlt: '육군 훈련장에서 베레모를 쓰고 걷는 장병들(2014년 자료사진)'

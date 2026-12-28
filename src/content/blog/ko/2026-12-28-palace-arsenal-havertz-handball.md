@@ -2,6 +2,7 @@
 title: '아스널 팰리스전 핸드볼 논란…VAR은 왜 골을 인정했나'
 description: '선두 아스널이 하위권 팰리스와 1대1로 비겼습니다. 하베르츠 골의 핸드볼 논란과 4점 차로 줄어든 선두 경쟁을 정리했습니다.'
 pubDate: 2026-12-28
+category: sports
 tags: ['아스널', '크리스털 팰리스', '하베르츠', 'VAR', '프리미어리그']
 image: '/images/blog/2026-12-28-palace-arsenal-havertz-handball-news.jpg'
 imageAlt: '골대 앞에 쓰러진 아스널 골키퍼 라야와 그 옆의 크리스털 팰리스 디사시'

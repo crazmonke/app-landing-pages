@@ -2,6 +2,7 @@
 title: 'Korean Judges Plan Statement as Chief Justice Impeachment Looms'
 description: 'South Korea''s national judges'' council voted to issue a statement on judicial independence as the ruling bloc moves to impeach the chief justice. Key facts and positions.'
 pubDate: 2026-11-30
+category: politics
 tags: ['South Korea', 'Supreme Court', 'impeachment', 'judicial independence']
 image: '/images/blog/2026-11-30-judges-council-chief-justice-impeachment-news.jpg'
 imageAlt: 'Photo from news coverage: Korean Judges Plan Statement as Chief Justice Impeachment Looms'

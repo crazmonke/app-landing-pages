@@ -2,6 +2,7 @@
 title: '"한국 배구 수준 떨어졌다" 이다현이 일본으로 간 진짜 이유'
 description: '일본 NEC에서 뛰는 이다현이 한국 여자배구의 하락세를 공개적으로 짚었습니다. 발언의 맥락과 일본에서의 성적, 복귀 계획을 정리했습니다.'
 pubDate: 2026-12-18
+category: sports
 tags: ['이다현', '여자배구', 'NEC', '흥국생명', '김연경']
 image: '/images/blog/2026-12-18-lee-dahyeon-nec-japan-news.jpg'
 imageAlt: '클럽 세계선수권에서 NEC 동료들과 득점을 기뻐하는 이다현(22번)'

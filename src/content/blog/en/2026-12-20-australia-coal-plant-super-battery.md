@@ -2,6 +2,7 @@
 title: 'Australia Put a Giant Battery Where a Coal Plant Once Stood'
 description: 'An 850 MW battery on an old coal site north of Sydney now guards the grid against blackouts. How it works, and where the energy shift is stuck.'
 pubDate: 2026-12-20
+category: world
 tags: ['Australia', 'renewable energy', 'battery storage', 'Waratah Super Battery', 'coal']
 image: '/images/blog/2026-12-20-australia-coal-plant-super-battery-news.jpg'
 imageAlt: 'Rows of white battery containers at the Waratah Super Battery site under a blue sky'

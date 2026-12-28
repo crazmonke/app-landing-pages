@@ -2,6 +2,7 @@
 title: '배우 박상원, 우간다에 5억 학교…32년 월드비전 친선대사의 1년 설득'
 description: '배우 박상원이 기업인 3명과 함께 우간다 카라모자 초등학교 교육사업에 5억원을 후원했습니다. 후원 계기와 사용처, 카라모자 지역 상황을 정리했습니다.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['박상원', '월드비전', '우간다', '기부', '나눔']
 image: '/images/blog/2026-12-11-park-sangwon-uganda-school-news.jpg'
 imageAlt: '월드비전 본부에서 5억원 후원금 전달판을 들고 기념촬영하는 박상원과 참석자들'

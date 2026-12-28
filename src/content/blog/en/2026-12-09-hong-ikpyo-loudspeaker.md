@@ -2,6 +2,7 @@
 title: 'After a North Korean Landmine, Should Seoul Restart the Loudspeakers?'
 description: 'South Korea''s unification minister nominee reportedly opposes restarting propaganda loudspeakers despite a landmine that injured soldiers. Here is the debate.'
 pubDate: 2026-12-09
+category: politics
 tags: ['landmine', 'loudspeakers', 'North Korea', 'Hong Ik-pyo', 'Unification Ministry', 'DMZ']
 image: '/images/blog/2026-12-09-hong-ikpyo-loudspeaker-news.jpg'
 imageAlt: 'Unification minister nominee Hong Ik-pyo speaking to reporters'

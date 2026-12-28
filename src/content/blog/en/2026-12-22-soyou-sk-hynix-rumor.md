@@ -2,6 +2,7 @@
 title: 'Did K-pop''s Soyou Turn ₩100M Into ₩6.7B? Her Own Answer'
 description: 'Singer Soyou denies that a decade-old SK hynix bet bought her a home. Where the viral 6.7 billion won figure came from, and what is still unknown.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['Soyou', 'SK hynix', 'K-pop', 'SISTAR', 'Celebrity News']
 image: '/images/blog/2026-12-22-soyou-sk-hynix-rumor-news.jpg'
 imageAlt: 'Singer Soyou addressing the investment rumor on her YouTube channel'

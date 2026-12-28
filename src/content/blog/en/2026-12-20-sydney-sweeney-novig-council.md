@@ -2,6 +2,7 @@
 title: 'Why Sydney Sweeney''s Novig Ad Came Up at NYC Council'
 description: 'A New York councilwoman asked if Novig''s Sydney Sweeney ad was meant to draw young men into trading. What was said, and why this is not a lawsuit.'
 pubDate: 2026-12-20
+category: entertainment
 tags: ['Sydney Sweeney', 'Novig', 'prediction markets', 'New York City Council', 'advertising']
 image: '/images/blog/2026-12-20-sydney-sweeney-novig-council-news.jpg'
 imageAlt: 'Witnesses for Novig, Kalshi and Polymarket at a New York City Council hearing'

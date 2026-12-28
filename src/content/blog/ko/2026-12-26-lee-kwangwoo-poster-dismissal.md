@@ -2,6 +2,7 @@
 title: '‘범죄와의 전쟁’ 포스터에 야당 얼굴…법원이 해임 정당하다 본 이유'
 description: '이광우 전 대통령경호처 경호본부장이 해임 취소 소송 1심에서 졌습니다. 합성 포스터 전파 지시와 저도 행사 동원, 양측 주장과 남은 절차를 정리했습니다.'
 pubDate: 2026-12-26
+category: politics
 tags: ['이광우', '대통령경호처', '범죄와의 전쟁', '정치적 중립', '행정소송']
 image: '/images/blog/2026-12-26-lee-kwangwoo-poster-dismissal-news.jpg'
 imageAlt: '취재진의 질문을 받는 이광우 전 대통령경호처 경호본부장'

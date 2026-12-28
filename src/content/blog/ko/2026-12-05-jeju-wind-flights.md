@@ -2,6 +2,7 @@
 title: '제주공항 강풍 결항, 내일 비행기 뜰까? 한눈에 정리'
 description: '5일 제주 전역에 강풍주의보가 내려지며 제주공항에서 항공편이 무더기로 결항·지연됐습니다. 현재까지 상황과 내일 전망을 정리했습니다.'
 pubDate: 2026-12-05
+category: society
 tags: ['제주공항', '강풍주의보', '결항', '제주도', '기상청']
 image: '/images/blog/2026-12-05-jeju-wind-flights-news.jpg'
 imageAlt: '제주공항 강풍 결항, 내일 비행기 뜰까? 한눈에 정리 관련 기사 사진'

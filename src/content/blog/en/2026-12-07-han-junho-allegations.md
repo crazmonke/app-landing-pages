@@ -2,6 +2,7 @@
 title: 'Han Jun-ho Apologizes, but the "Pilot Exam" Row Keeps Growing'
 description: 'South Korea''s interior minister nominee Han Jun-ho apologized, yet questions over his pilot exam claim and other points continue. Here is who says what.'
 pubDate: 2026-12-07
+category: politics
 tags: ['Han Jun-ho', 'confirmation hearing', 'South Korea politics', 'minister nominee']
 image: '/images/blog/2026-12-07-han-junho-allegations-news.jpg'
 imageAlt: 'Photo from news coverage: Han Jun-ho Apologizes, but the "Pilot Exam" Row Keeps Growing'

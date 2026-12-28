@@ -2,6 +2,7 @@
 title: 'Samsung''s Lee Hits $29 Billion as K-Pop Mogul Bang Loses Half'
 description: 'Samsung''s Lee Jae-yong tops Korea''s 2026 stock-rich list with 39 trillion won, up 60%. HYBE''s Bang Si-hyuk saw his holdings halve. The numbers explained.'
 pubDate: 2026-12-23
+category: economy
 tags: ['Lee Jae-yong', 'Samsung', 'Bang Si-hyuk', 'HYBE', 'South Korea billionaires']
 image: '/images/blog/2026-12-23-lee-jaeyong-stock-rich-list-news.jpg'
 imageAlt: 'Samsung Electronics Chairman Lee Jae-yong, left, and HYBE Chairman Bang Si-hyuk, right'

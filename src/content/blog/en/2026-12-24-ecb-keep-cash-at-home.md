@@ -2,6 +2,7 @@
 title: 'Why an ECB Official Wants You to Keep Cash at Home'
 description: 'Reported cyber incidents at banks have doubled this year. An ECB supervisor says keep emergency cash, but not because your savings will vanish.'
 pubDate: 2026-12-24
+category: world
 tags: ['cash', 'ECB', 'cyberattacks', 'banks', 'Europe']
 image: '/images/blog/2026-12-24-ecb-keep-cash-at-home-news.jpg'
 imageAlt: 'News graphic combining the Grand-Place in Brussels with computer screens'

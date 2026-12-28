@@ -2,6 +2,7 @@
 title: '"판사 바꿔달라" 기각됐는데 왜 재판이 무효? 대법 판단 총정리'
 description: '법관 기피신청이 최종 기각됐어도 결론 전에 진행한 재판은 효력이 없다고 대법원이 판단했습니다. 날짜순으로 쉽게 풀었습니다.'
 pubDate: 2026-12-28
+category: society
 tags: ['재판', '대법원', '법관 기피신청', '형사소송법', '파기환송']
 image: '/images/blog/2026-12-28-supreme-court-judge-recusal-ruling-news.jpg'
 imageAlt: '법원 깃발이 걸린 대법원 청사 정면'

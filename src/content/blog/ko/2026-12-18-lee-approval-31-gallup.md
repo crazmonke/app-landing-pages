@@ -2,6 +2,7 @@
 title: '이 대통령 지지율 31% 최저, 3주 만에 10%p 빠진 이유'
 description: '한국갤럽 12월 셋째 주 조사에서 이재명 대통령 직무 긍정률이 31%로 취임 후 최저를 기록했습니다. 부정 평가 이유, 정당 지지도 역전, 숫자 읽는 법을 정리했습니다.'
 pubDate: 2026-12-18
+category: politics
 tags: ['여론', '지지율', '한국갤럽', '이재명', '여론조사']
 image: '/images/blog/2026-12-18-lee-approval-31-gallup-news.jpg'
 imageAlt: '의자에 앉아 정면을 바라보는 이재명 대통령'

@@ -2,6 +2,7 @@
 title: 'NFL Christmas: Bears Beat Packers 21-19 on One Failed Pass'
 description: 'A two-point try with 1:16 left would have tied it. Instead Chicago clinched a playoff spot, in a game that shows why Netflix wants Christmas.'
 pubDate: 2026-12-26
+category: sports
 tags: ['NFL', 'Chicago Bears', 'Green Bay Packers', 'Netflix', 'Christmas Day']
 image: '/images/blog/2026-12-26-nfl-christmas-bears-packers-news.jpg'
 imageAlt: 'Bears running back D''Andre Swift runs past a Packers defender on Christmas Day'

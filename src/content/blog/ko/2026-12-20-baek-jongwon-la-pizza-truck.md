@@ -2,6 +2,7 @@
 title: '백종원이 LA에서 피자 트럭을 모는 진짜 이유, 한인 밀집지도 피했다'
 description: '백종원 더본코리아 대표가 미국 LA에서 빽보이피자 푸드트럭을 운영 중입니다. 왜 피자인지, 왜 한인 밀집 지역이 아닌지, 국내 가맹점과 무슨 관계인지 정리했습니다.'
 pubDate: 2026-12-20
+category: entertainment
 tags: ['백종원', '더본코리아', '빽보이피자', 'LA 푸드트럭', '흑백요리사3']
 image: '/images/blog/2026-12-20-baek-jongwon-la-pizza-truck-news.jpg'
 imageAlt: '검은 정장을 입고 손짓하며 말하는 백종원 더본코리아 대표'

@@ -2,6 +2,7 @@
 title: 'Korea''s Christmas Cold Snap: Why Seoul Could Hit -13°C Overnight'
 description: 'A sharp freeze and heavy west-coast snow are forecast for Korea''s Christmas weekend. Here is where, when and why.'
 pubDate: 2026-12-25
+category: society
 tags: ['weather', 'cold wave', 'snow', 'Seoul', 'South Korea']
 image: '/images/blog/2026-12-25-christmas-cold-wave-heavy-snow-news.jpg'
 imageAlt: 'Hikers on a snow-covered upper trail of Taebaeksan on December 19'

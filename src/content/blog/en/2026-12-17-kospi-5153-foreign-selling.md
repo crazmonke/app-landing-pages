@@ -2,6 +2,7 @@
 title: 'Foreigners Sold for 10 Days. Why Did Korean Stocks Jump 2.3%?'
 description: 'The KOSPI closed at 5,153.66 on December 17. Chip stocks, a possible insurance rule change and heavy institutional buying explain the move.'
 pubDate: 2026-12-17
+category: economy
 tags: ['KOSPI', 'Korean stocks', 'Samsung Electronics', 'SK hynix', 'Insurance']
 image: '/images/blog/2026-12-17-kospi-5153-foreign-selling-news.jpg'
 imageAlt: 'Hana Bank dealing room in Seoul showing the KOSPI close of 5,153.66'

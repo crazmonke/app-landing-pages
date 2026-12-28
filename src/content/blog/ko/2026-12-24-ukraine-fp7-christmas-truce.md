@@ -2,6 +2,7 @@
 title: '러시아·우크라 48시간 성탄 휴전, 직전에 쏜 FP-7의 정체'
 description: '러시아와 우크라이나가 48시간 성탄 휴전에 들어갔습니다. 휴전 직전 공개된 우크라이나 탄도미사일 FP-7과 세 차례 휴전 일정을 정리했습니다.'
 pubDate: 2026-12-24
+category: world
 tags: ['러시아', '우크라이나', '성탄 휴전', 'FP-7', '탄도미사일']
 image: '/images/blog/2026-12-24-ukraine-fp7-christmas-truce-news.jpg'
 imageAlt: 'FP-7 타격 장면이라고 공개된 영상 화면(왼쪽)과 분홍색 FP-7 미사일(오른쪽)'

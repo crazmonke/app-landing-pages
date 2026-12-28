@@ -2,6 +2,7 @@
 title: '안병훈 "LIV서 260억 못 받아"…파산 골프리그 청구액 총정리'
 description: '파산한 LIV 골프의 무담보 채권자 명단에 안병훈(약 1948만 달러)과 더스틴 존슨 등 선수들이 올랐습니다. 얼마를 돌려받을 수 있는지, 무엇이 남았는지 정리했습니다.'
 pubDate: 2026-12-15
+category: sports
 tags: ['안병훈', 'LIV 골프', '파산', '더스틴 존슨', '골프']
 image: '/images/blog/2026-12-15-liv-golf-ahn-byeonghun-claim-news.jpg'
 imageAlt: '흰 모자와 선글라스를 쓴 안병훈이 아이언 샷을 한 뒤 공을 바라보는 모습'

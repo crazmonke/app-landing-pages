@@ -2,6 +2,7 @@
 title: 'Thunder Beat Pelicans as Aday Mara Scores Career-High 25'
 description: 'Shai Gilgeous-Alexander started cold, so a big man off the bench took over. How shorthanded Oklahoma City beat New Orleans 108-98.'
 pubDate: 2026-12-24
+category: sports
 tags: ['Oklahoma City Thunder', 'New Orleans Pelicans', 'Aday Mara', 'Shai Gilgeous-Alexander', 'NBA']
 image: '/images/blog/2026-12-24-thunder-pelicans-aday-mara-news.jpg'
 imageAlt: 'Oklahoma City''s Shai Gilgeous-Alexander driving against Detroit on December 22'

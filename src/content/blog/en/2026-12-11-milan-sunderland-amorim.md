@@ -2,6 +2,7 @@
 title: 'Milan 3-0 Sunderland: Is Amorim''s Revival for Real?'
 description: 'AC Milan beat Sunderland 3-0 in the Europa League with all three goals before half-time. The goals, the table, and why Korean fans are watching Ruben Amorim.'
 pubDate: 2026-12-11
+category: sports
 tags: ['AC Milan', 'Sunderland', 'Ruben Amorim', 'Europa League', 'Football']
 image: '/images/blog/2026-12-11-milan-sunderland-amorim-news.jpg'
 imageAlt: 'AC Milan striker Goncalo Ramos (No. 9) running by the corner flag during the match against Sunderland at San Siro'

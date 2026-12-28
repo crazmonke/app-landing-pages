@@ -2,6 +2,7 @@
 title: '250,000 Watched a Robot Dance for Tips at Korea''s Streamer Awards'
 description: 'SOOP''s 2026 Streamer Awards crowned Bongjun as its first single grand prize winner. Who won, how winners are chosen, and why a robot was on stage.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['SOOP', 'Bongjun', 'Miotaeng', 'Streaming', 'Korea']
 image: '/images/blog/2026-12-27-soop-streamer-awards-bongjun-news.jpg'
 imageAlt: 'Winning streamers waving from the stage at the 2026 SOOP Streamer Awards'

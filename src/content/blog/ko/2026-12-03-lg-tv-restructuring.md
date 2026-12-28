@@ -2,6 +2,7 @@
 title: 'LG전자 TV 사업 중국에 넘기나? 매각설 vs "사실무근" 총정리'
 description: 'LG전자가 BOE 등 중국 업체와 LCD TV 외주화·합작을 논의 중이라는 보도와 LG의 "사실무근" 반응이 엇갈립니다. 배경과 쟁점을 정리했습니다.'
 pubDate: 2026-12-03
+category: economy
 tags: ['LG전자', 'TV', 'BOE', '중국', '사업재편']
 image: '/images/blog/2026-12-03-lg-tv-restructuring-news.jpg'
 imageAlt: 'LG전자 TV 사업 중국에 넘기나? 매각설 vs "사실무근" 총정리 관련 기사 사진'

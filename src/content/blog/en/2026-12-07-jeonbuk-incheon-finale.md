@@ -2,6 +2,7 @@
 title: 'Jeonbuk Stun Incheon 2-1 in K League 1 Finale: Final Table'
 description: 'Jeonbuk beat Incheon 2-1 on the final day of the K League 1 season with a goal in the 95th minute. Incheon missed out on Asia; fifth place was decided by one goal.'
 pubDate: 2026-12-07
+category: sports
 tags: ['Jeonbuk Hyundai', 'Incheon United', 'K League 1', 'Yoon Jong-hwan']
 image: '/images/blog/2026-12-07-jeonbuk-incheon-finale-news.jpg'
 imageAlt: 'Photo from news coverage: Jeonbuk Stun Incheon 2-1 in K League 1 Finale: Final Table'

@@ -2,6 +2,7 @@
 title: 'Hyeri Apologizes Over Her Seat Posture at AAA 2026: What Happened'
 description: 'Actress Hyeri of Girl''s Day apologized live after clips of her slouching in the audience at the Asia Artist Awards 2026 went viral in Korea. The clip, her explanation and the split reaction.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['Hyeri', 'AAA 2026', 'Girl''s Day', 'K-entertainment', 'controversy']
 image: '/images/blog/2026-12-11-hyeri-aaa-attitude-apology-news.jpg'
 imageAlt: 'Hyeri leaning back on an audience sofa at the awards show, next to a photo of her in a white dress'

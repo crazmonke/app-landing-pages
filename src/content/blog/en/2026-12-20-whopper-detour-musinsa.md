@@ -2,6 +2,7 @@
 title: 'The 1-Cent Whopper Trick Is Back, This Time in Korean Beauty'
 description: 'In 2018 Burger King sold 1-cent Whoppers near McDonald''s. Now Musinsa is using the same idea against Olive Young. Does it work?'
 pubDate: 2026-12-20
+category: economy
 tags: ['Whopper', 'Burger King', 'Musinsa', 'Olive Young', 'K-beauty']
 image: '/images/blog/2026-12-20-whopper-detour-musinsa-news.jpg'
 imageAlt: 'People queuing outside a Musinsa Beauty store during the Olive Young switch campaign'

@@ -2,6 +2,7 @@
 title: 'Nepal vs UAE: Why This Kathmandu Clash Is a Must-Win Match'
 description: 'Nepal host the UAE in the Cricket World Cup Qualifier Play-off with a place in the next round and ODI status on the line, plus a Nepal legend in the UAE dugout.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Nepal vs UAE', 'cricket', 'Cricket World Cup Qualifier', 'Nepal', 'UAE']
 image: '/images/blog/2026-12-10-nepal-uae-cwc-playoff-news.jpg'
 imageAlt: 'A cricket training session ahead of the Nepal vs UAE match'

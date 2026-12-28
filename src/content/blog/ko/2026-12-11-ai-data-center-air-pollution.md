@@ -2,6 +2,7 @@
 title: 'AI 데이터센터 대기오염, 우주에서 보였다…허가치 19배 추정'
 description: '머스크 xAI의 데이터센터 전력용 가스터빈에서 허가치의 약 19배에 이르는 질소산화물이 나왔다는 MIT 연구가 나왔습니다. 무엇이 확인됐고 한국과는 어떤 관련이 있는지 정리했습니다.'
 pubDate: 2026-12-11
+category: tech
 tags: ['대기오염', 'AI 데이터센터', 'xAI', '질소산화물', '환경']
 image: '/images/blog/2026-12-11-ai-data-center-air-pollution-news.jpg'
 imageAlt: '서버 랙들 위로 질소 분자가 떠다니는 데이터센터 대기오염 일러스트'

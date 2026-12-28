@@ -2,6 +2,7 @@
 title: '고등법원 판사 잇단 사표, "항의 아니다"라는데 왜 떠날까?'
 description: '대법원장 탄핵소추 뒤 서울고법·부산고법 판사가 같은 날 사직서를 냈습니다. 본인들이 밝힌 이유와 올해 퇴직 규모, 재판에 미칠 영향을 정리했습니다.'
 pubDate: 2026-12-24
+category: politics
 tags: ['고등법원 판사', '판사 사직', '조희대 탄핵', '서울고법', '사법부']
 image: '/images/blog/2026-12-24-high-court-judges-resign-news.jpg'
 imageAlt: '법원 표지가 걸린 건물 앞을 지나가는 사람'

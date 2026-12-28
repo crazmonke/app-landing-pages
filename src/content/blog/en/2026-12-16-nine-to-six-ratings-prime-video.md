@@ -2,6 +2,7 @@
 title: 'Only 4% at Home, No. 5 on Prime Video: Why Nine to Six Is Rising'
 description: 'SBS office romance Nine to Six hit a series-high 4.0% in Korea and ranked fifth among Prime Video TV shows on FlixPatrol. What both numbers really mean.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['Nine to Six', 'K-drama', 'Park Min-young', 'Yook Sung-jae', 'Prime Video']
 image: '/images/blog/2026-12-16-nine-to-six-ratings-prime-video-news.jpg'
 imageAlt: 'Yook Sung-jae and Park Min-young in a kiss scene from the drama Nine to Six'

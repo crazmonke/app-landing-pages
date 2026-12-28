@@ -2,6 +2,7 @@
 title: 'Argentina Poverty at 43% or 32%? Why the Numbers Split Under Milei'
 description: 'A Catholic University study puts Argentina''s poverty rate at 43.4%, while official data says 32.3%. What three years of Milei have changed, and why the figures diverge.'
 pubDate: 2026-12-13
+category: world
 tags: ['Argentina', 'Javier Milei', 'Poverty', 'Latin America', 'Economy']
 image: '/images/blog/2026-12-13-argentina-poverty-milei-news.jpg'
 imageAlt: 'A clothing shop in Buenos Aires'' Avellaneda wholesale district with a closing-down sale sign in the window'

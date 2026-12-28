@@ -2,6 +2,7 @@
 title: 'Why Are South Korean Judges Quitting After the Impeachment Vote?'
 description: 'Two appellate judges resigned on the same day after the chief justice was impeached. They say it is not a protest. Here are the reasons and the numbers.'
 pubDate: 2026-12-24
+category: politics
 tags: ['South Korea', 'judiciary', 'Cho Hee-dae', 'impeachment', 'Seoul High Court']
 image: '/images/blog/2026-12-24-high-court-judges-resign-news.jpg'
 imageAlt: 'A person walking past a building bearing the Korean court emblem'

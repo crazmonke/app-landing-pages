@@ -2,6 +2,7 @@
 title: 'Korea''s Chief Justice Impeachment Push: Why Judges Say No'
 description: 'Chief judges nationwide issued a joint statement opposing the ruling camp''s push to impeach Chief Justice Cho Hee-de. Here is the context and what to watch next.'
 pubDate: 2026-12-04
+category: politics
 tags: ['Cho Hee-de', 'Supreme Court of Korea', 'Impeachment', 'Judicial independence']
 image: '/images/blog/2026-12-04-cho-impeachment-news.jpg'
 imageAlt: 'Photo from news coverage: Korea''s Chief Justice Impeachment Push: Why Judges Say No'

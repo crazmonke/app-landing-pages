@@ -2,6 +2,7 @@
 title: '도경완 400만원 한정판 시계 공개, 가난 코스프레 논란 왜 다시?'
 description: '통장 잔액 25만원 고백으로 가난 코스프레 논란에 휩싸였던 도경완이 유튜브에서 400만원대 한정판 시계를 공개했습니다. 논란의 흐름과 쟁점을 정리했습니다.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['도경완', '가난 코스프레', '편스토랑', '도장TV', '장윤정']
 image: '/images/blog/2026-12-12-do-kyungwan-watch-news.jpg'
 imageAlt: '유튜브 도장TV에서 한정판 시계를 들어 보이는 도경완'

@@ -2,6 +2,7 @@
 title: 'Park Seo-jin Loses His Janggu Before Representing Korea Abroad'
 description: 'Trot singer Park Seo-jin, the first trot artist picked to represent Korea at the ABU Song Festival, faces a missing-drum crisis in Sri Lanka on KBS variety show Mr. House Husband.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['Park Seo-jin', 'Trot', 'KBS', 'ABU Song Festival', 'K-Variety']
 image: '/images/blog/2026-12-12-park-seojin-abu-janggu-news.jpg'
 imageAlt: 'Scenes from the KBS show: Park Hyo-jeong wiping tears and Park Seo-jin looking alarmed'

@@ -2,6 +2,7 @@
 title: '이 대통령 "가장 싸게 사는 게 아닐까" 한국 주식 발언, 왜 논란?'
 description: '이재명 대통령이 미국 CNBC 인터뷰에서 한국 주식을 지금 사는 게 가장 싸게 사는 것일 수 있다고 말했습니다. 발언 전문 취지와 코리아 디스카운트, 비판까지 정리했습니다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['이재명', '한국 증시', '코리아 디스카운트', 'CNBC', 'G20']
 image: '/images/blog/2026-12-15-lee-korea-stocks-cheapest-news.jpg'
 imageAlt: '미국 마이애미 동포간담회 연단에서 손짓하며 발언하는 이재명 대통령'

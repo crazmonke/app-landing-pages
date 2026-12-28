@@ -2,6 +2,7 @@
 title: 'Deportivo 0-3 Real Madrid: Why the Score Flatters Mourinho''s Side'
 description: 'Mbappé marked his 28th birthday with two goals and an assist at Riazor. Here is how Real Madrid won, and why the gap to Barcelona is still 8 points.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Real Madrid', 'Deportivo La Coruna', 'Kylian Mbappe', 'La Liga', 'Jose Mourinho']
 image: '/images/blog/2026-12-21-real-madrid-deportivo-3-0-news.jpg'
 imageAlt: 'Kylian Mbappé points after scoring as Jude Bellingham joins him against Deportivo'

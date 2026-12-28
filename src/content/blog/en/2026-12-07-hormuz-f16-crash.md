@@ -2,6 +2,7 @@
 title: 'Hormuz F-16 Crash: Was It Really Friendly Fire?'
 description: 'CENTCOM says a US F-16 that went down over the Strait of Hormuz was hit by "incorrect targeting" from another US aircraft. Iran''s claims and the Pentagon''s new wording explained.'
 pubDate: 2026-12-07
+category: world
 tags: ['F-16', 'Strait of Hormuz', 'US military', 'Iran', 'CENTCOM']
 image: '/images/blog/2026-12-07-hormuz-f16.jpg'
 imageAlt: 'An F-16 Fighting Falcon in flight'

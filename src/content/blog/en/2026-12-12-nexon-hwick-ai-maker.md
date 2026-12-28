@@ -2,6 +2,7 @@
 title: 'Nexon''s HWICK: Make a Game by Chatting With Four AI "Team Leads"'
 description: 'Nexon has launched HWICK, a generative-AI tool in MapleStory Worlds that lets users build games and webtoons without coding. Here is how it works and when it opens to all.'
 pubDate: 2026-12-12
+category: tech
 tags: ['Nexon', 'HWICK', 'MapleStory Worlds', 'Generative AI', 'Gaming']
 image: '/images/blog/2026-12-12-nexon-hwick-ai-maker-news.jpg'
 imageAlt: 'Official HWICK key art for MapleStory Worlds with user-made game screens'

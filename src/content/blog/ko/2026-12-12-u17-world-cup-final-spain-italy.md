@@ -2,6 +2,7 @@
 title: 'FIFA U-17 월드컵 결승 스페인 vs 이탈리아, 누가 이겨도 사상 첫 우승'
 description: 'FIFA U-17 월드컵 결승 대진이 스페인 대 이탈리아로 확정됐습니다. 준결승 결과, 두 팀의 악연, 결승 일정과 관전 포인트를 한눈에 정리했습니다.'
 pubDate: 2026-12-12
+category: sports
 tags: ['U-17 월드컵', 'FIFA', '스페인', '이탈리아', '유소년 축구']
 image: '/images/blog/2026-12-12-u17-world-cup-final-spain-italy-news.jpg'
 imageAlt: '프랑스를 꺾고 결승 진출을 확정한 뒤 단체 사진을 찍으며 기뻐하는 이탈리아 U-17 대표팀'

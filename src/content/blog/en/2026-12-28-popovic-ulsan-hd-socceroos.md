@@ -2,6 +2,7 @@
 title: 'Popovic Quits the Socceroos. Is Korea’s Ulsan HD His Next Stop?'
 description: 'Tony Popovic has left the Australia job for club football. Reports point to the K League, where just one top-flight team has no coach.'
 pubDate: 2026-12-28
+category: sports
 tags: ['Tony Popovic', 'Ulsan HD', 'K League', 'Socceroos']
 image: '/images/blog/2026-12-28-popovic-ulsan-hd-socceroos-news.jpg'
 imageAlt: 'Tony Popovic standing with folded arms on the touchline'

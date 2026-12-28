@@ -2,6 +2,7 @@
 title: 'Lee Jun-young Won the Top Prize From the Army. His Dad Picked It Up'
 description: 'Actor Lee Jun-young won the FUNdex Awards grand prize while serving in the military. Why it happened, and what this data-driven award measures.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['Lee Jun-young', 'FUNdex Awards', 'Four Hands', 'K-drama']
 image: '/images/blog/2026-12-18-lee-junyoung-fundex-grand-prize-news.jpg'
 imageAlt: 'Actor Lee Jun-young saluting in military uniform'

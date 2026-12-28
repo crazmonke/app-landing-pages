@@ -2,6 +2,7 @@
 title: '제임스 네일, 연봉 깎고 KIA 잔류…동료 위한 ''20만 달러 양보'' 진짜 이유'
 description: 'KIA 에이스 제임스 네일이 스스로 연봉을 20만 달러 낮추며 올러·카스트로와 함께 전원 잔류했습니다. 외국인 샐러리캡 460만 달러 속 계약 내용을 정리했습니다.'
 pubDate: 2026-12-11
+category: sports
 tags: ['제임스 네일', 'KIA 타이거즈', 'KBO', '외국인 선수', '재계약']
 image: '/images/blog/2026-12-11-james-nail-pay-cut-kia-news.jpg'
 imageAlt: 'KIA 타이거즈 모자를 쓴 외국인 선수들이 더그아웃에서 경기를 지켜보는 모습'

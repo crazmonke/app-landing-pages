@@ -2,6 +2,7 @@
 title: '조계종 새 종정 대원스님, 총무원장과 뭐가 다를까? 한눈에'
 description: '해인사 방장 대원스님이 조계종 제16대 종정으로 추대됐습니다. 종정의 권한과 자격, 총무원장과의 차이, 임기 시작일을 정리했습니다.'
 pubDate: 2026-12-17
+category: society
 tags: ['종정', '조계종', '대원스님', '해인사', '불교']
 image: '/images/blog/2026-12-17-jogye-order-patriarch-daewon-news.jpg'
 imageAlt: '조계종 제16대 종정으로 추대된 해인사 방장 대원스님'

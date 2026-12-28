@@ -2,6 +2,7 @@
 title: 'Why Samsung Chairman''s Son Lee Ji-ho Volunteered for the UAE'
 description: 'Lee Ji-ho, son of Samsung chairman Lee Jae-yong, gave up U.S. citizenship to serve in Korea''s navy and has now been picked for the Akh Unit in the UAE.'
 pubDate: 2026-12-12
+category: society
 tags: ['Lee Ji-ho', 'Samsung', 'Akh Unit', 'South Korea Navy', 'UAE']
 image: '/images/blog/2026-12-12-lee-jiho-uae-akh-unit-news.jpg'
 imageAlt: 'Lee Ji-ho in South Korean navy dress uniform and cap'

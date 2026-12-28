@@ -2,6 +2,7 @@
 title: 'Pohang Steelers vs Shanghai Port: ACLE Preview'
 description: 'Pohang Steelers host Shanghai Port in the AFC Champions League Elite on Dec. 1. A preview of form, head-to-head record and what is known so far.'
 pubDate: 2026-12-01
+category: sports
 tags: ['Pohang Steelers', 'Shanghai Port', 'AFC Champions League Elite', 'K League']
 image: '/images/blog/2026-12-01-pohang-shanghai-port-acle.jpg'
 imageAlt: 'Pohang supporters entering a stadium'

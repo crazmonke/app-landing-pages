@@ -2,6 +2,7 @@
 title: '티맵 주인 골드만삭스로…6000억에 팔고 2000억도 못 남기는 이유'
 description: '골드만삭스가 티맵모빌리티 지분 81.5%를 약 6,000억 원에 인수합니다. 두 단계 거래 구조, 숨은 비용, 이용자 데이터 문제를 정리했습니다.'
 pubDate: 2026-12-25
+category: economy
 tags: ['티맵', '골드만삭스', 'SK스퀘어', '티맵모빌리티', '내비게이션']
 image: '/images/blog/2026-12-25-goldman-sachs-tmap-acquisition-news.jpg'
 imageAlt: '차량 중앙 화면에서 실행 중인 티맵 내비게이션'

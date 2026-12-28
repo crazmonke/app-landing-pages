@@ -2,6 +2,7 @@
 title: 'Yoon, Kim Get 23 Years on Appeal in Pyongyang Drone Case'
 description: 'An appeals court cut Yoon Suk Yeol''s and Kim Yong-hyun''s sentences in the Pyongyang drone case from 30 to 23 years. Here is what changed and what is still unclear.'
 pubDate: 2026-12-04
+category: politics
 tags: ['Yoon Suk Yeol', 'Kim Yong-hyun', 'Pyongyang drone', 'Martial law', 'Appeal']
 image: '/images/blog/2026-12-04-yoon-drone-appeal-news.jpg'
 imageAlt: 'Photo from news coverage: Yoon, Kim Get 23 Years on Appeal in Pyongyang Drone Case'

@@ -2,6 +2,7 @@
 title: '1심 무죄였는데 또 징역 5년? 이종섭 호주대사 사건 쟁점 총정리'
 description: '특검이 이종섭 전 장관 호주대사 임명 사건 항소심에서 윤석열 전 대통령에게 징역 5년을 구형했습니다. 1심 무죄 이유와 특검의 반박을 정리했습니다.'
 pubDate: 2026-12-21
+category: politics
 tags: ['이종섭', '윤석열', '순직해병 특검', '호주대사', '항소심']
 image: '/images/blog/2026-12-21-yoon-lee-jongsup-appeal-5-years-news.jpg'
 imageAlt: '조태용 전 국가안보실장, 윤석열 전 대통령, 이종섭 전 국방부 장관의 얼굴 사진을 나란히 붙인 모습'

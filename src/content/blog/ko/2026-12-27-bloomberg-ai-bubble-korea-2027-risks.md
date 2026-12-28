@@ -2,6 +2,7 @@
 title: 'AI 거품 터지면 한국경제 직격탄? 블룸버그 8대 리스크 총정리'
 description: '블룸버그가 2027년 세계 경제 8대 위험을 꼽았습니다. AI 거품이 꺼지면 한국과 대만의 충격이 가장 크다는 분석, 숫자의 의미를 풀어 봤습니다.'
 pubDate: 2026-12-27
+category: economy
 tags: ['한국경제', 'AI 거품', '블룸버그', '반도체', '2027 전망']
 image: '/images/blog/2026-12-27-bloomberg-ai-bubble-korea-2027-risks-news.jpg'
 imageAlt: '반도체대전에서 서버용 D램 전시를 둘러보는 관람객들'

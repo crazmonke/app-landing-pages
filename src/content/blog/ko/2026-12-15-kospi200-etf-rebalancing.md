@@ -2,6 +2,7 @@
 title: 'ETF 물갈이가 뭐길래? 코스피200 편입주 급등·급락 이유'
 description: '코스피200 정기변경이 11일 반영되며 상장지수펀드(ETF) 구성 종목이 대거 바뀌었습니다. 편입 발표 뒤 급등, 반영일 급락이 반복되는 구조를 정리했습니다.'
 pubDate: 2026-12-15
+category: economy
 tags: ['상장지수 펀드', 'ETF', '코스피200', '정기변경', '리밸런싱']
 image: '/images/blog/2026-12-15-kospi200-etf-rebalancing-news.jpg'
 imageAlt: '하나은행 딜링룸 전광판에 코스피 5,351.09, 코스닥 733.78이 표시된 모습'

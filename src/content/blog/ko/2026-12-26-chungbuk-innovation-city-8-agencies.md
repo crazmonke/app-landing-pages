@@ -2,6 +2,7 @@
 title: '충북혁신도시에 8곳 더 온다…대한체육회 가면 뭐가 달라질까'
 description: '국민체육진흥공단·대한체육회 등 8개 기관이 진천·음성 충북혁신도시로 옮깁니다. 기관 명단과 이전 시기, 가족동반 이주율 49.3%라는 숙제를 정리했습니다.'
 pubDate: 2026-12-26
+category: society
 tags: ['충북혁신도시', '공공기관 이전', '진천', '음성', '대한체육회']
 image: '/images/blog/2026-12-26-chungbuk-innovation-city-8-agencies-news.jpg'
 imageAlt: '충북 이전이 결정된 대한체육회·국민체육진흥공단과 한국공항공사 표지판'

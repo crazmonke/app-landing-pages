@@ -2,6 +2,7 @@
 title: '인구 5만8천 거창군에 KAI·대한항공이? 드론 실증수도의 진짜 의미'
 description: '거창군이 AI·드론·로봇 자문단을 꾸렸습니다. KAI와 대한항공 관계자가 참여한 이유, 투자 확정이 아닌 점, 승강기 산업과의 관계를 정리했습니다.'
 pubDate: 2026-12-23
+category: society
 tags: ['거창군', '드론', '로봇', '피지컬 AI', '지방소멸']
 image: '/images/blog/2026-12-23-geochang-drone-robot-testbed-news.jpg'
 imageAlt: '거창군 AI·드론·로봇 자문단 첫 회의에서 악수하는 이홍기 거창군수와 자문위원들'

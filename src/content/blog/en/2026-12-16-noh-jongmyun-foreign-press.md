@@ -2,6 +2,7 @@
 title: 'Why One Reporter''s Question Set Off a Media Fight in South Korea'
 description: 'South Korea''s ruling party invited foreign media to explain the chief justice''s impeachment. One question about ''political revenge'' became the story instead.'
 pubDate: 2026-12-16
+category: politics
 tags: ['Noh Jong-myun', 'South Korea politics', 'impeachment', 'foreign media', 'Cho Hee-dae']
 image: '/images/blog/2026-12-16-noh-jongmyun-foreign-press-news.jpg'
 imageAlt: 'Democratic Party lawmaker Noh Jong-myun seated at a microphone in a meeting room'

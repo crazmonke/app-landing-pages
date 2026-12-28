@@ -2,6 +2,7 @@
 title: 'Korea''s New 8,200-Ton Aegis Destroyer Arrives, Minus Key Missiles'
 description: 'South Korea''s navy has received the Dasan Jeong Yak-yong, an Aegis destroyer built to intercept ballistic missiles. What is new, and what is still missing.'
 pubDate: 2026-12-23
+category: politics
 tags: ['South Korea Navy', 'Aegis destroyer', 'HD Hyundai Heavy Industries', 'Missile defense', 'Dasan Jeong Yak-yong']
 image: '/images/blog/2026-12-23-dasan-jeong-yakyong-destroyer-news.jpg'
 imageAlt: 'The Aegis destroyer Dasan Jeong Yak-yong sailing in open blue water'

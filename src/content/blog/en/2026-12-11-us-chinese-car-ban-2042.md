@@ -2,6 +2,7 @@
 title: 'US House Votes to Ban Chinese Cars Until 2042: What It Really Covers'
 description: 'The US House unanimously passed a bill barring Chinese cars from being sold, imported or built in America until at least 2042. Here is what it covers and what comes next.'
 pubDate: 2026-12-11
+category: world
 tags: ['Chinese cars', 'Connected Vehicle Security Act', 'US Congress', 'Autos', 'BYD']
 image: '/images/blog/2026-12-11-us-chinese-car-ban-2042-news.jpg'
 imageAlt: 'A worker assembling a car body at the BYD plant in Camacari, Bahia, Brazil'

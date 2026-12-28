@@ -2,6 +2,7 @@
 title: '홍창기 보상선수, LG는 또 투수? 오늘 결정 앞두고 총정리'
 description: 'KIA로 떠난 홍창기의 보상 방식을 LG가 18일 발표합니다. 선택지와 보상금, LG의 보상선수 지명 역사, 투수냐 야수냐 쟁점을 정리했습니다.'
 pubDate: 2026-12-18
+category: sports
 tags: ['홍창기', '보상선수', 'LG 트윈스', 'KIA 타이거즈', 'FA']
 image: '/images/blog/2026-12-18-lg-hong-changgi-compensation-pick-news.jpg'
 imageAlt: 'KIA 타이거즈 점퍼를 입고 광주 챔피언스필드에서 기념 촬영하는 홍창기'

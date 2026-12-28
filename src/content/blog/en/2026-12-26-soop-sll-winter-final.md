@@ -2,6 +2,7 @@
 title: 'SLL Winter Final: Khan vs Nuguri, and Why ShowMaker Won''t Play'
 description: 'Two former Worlds finalists meet in SOOP''s League of Legends league on December 27. Teams, format, prize money and the sixth-man rule.'
 pubDate: 2026-12-26
+category: tech
 tags: ['SLL', 'SOOP', 'League of Legends', 'Khan', 'Nuguri']
 image: '/images/blog/2026-12-26-soop-sll-winter-final-news.jpg'
 imageAlt: 'Promotional image of the ten players in the SLL Winter final'

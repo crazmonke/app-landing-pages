@@ -2,6 +2,7 @@
 title: '뉴욕증시 흔든 엔스케일 공사 중단, AI 데이터센터 거품 신호?'
 description: '영국 엔스케일이 앤트로픽용 미국 AI 데이터센터 공사를 멈추자 뉴욕증시 기술주가 급락했습니다. 무슨 일인지, 왜 시장이 놀랐는지, 다음 변수는 무엇인지 정리했습니다.'
 pubDate: 2026-12-13
+category: economy
 tags: ['AI 데이터센터', '엔스케일', '앤트로픽', '엔비디아', '뉴욕증시']
 image: '/images/blog/2026-12-13-nscale-ai-data-center-pause-news.jpg'
 imageAlt: '주택가 뒤로 중장비가 땅을 고르고 있는 대규모 공사 현장과 발전소 굴뚝'

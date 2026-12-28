@@ -2,6 +2,7 @@
 title: 'Seoul Under Heavy Snow Advisory: Why Monday''s Commute Looks Icy'
 description: 'All 25 Seoul districts are under a heavy snow advisory. When the snow peaks, how much is expected and why this light, dry snow turns to ice so quickly.'
 pubDate: 2026-12-27
+category: society
 tags: ['Seoul', 'Snow', 'Weather', 'Commute', 'Korea travel']
 image: '/images/blog/2026-12-27-seoul-heavy-snow-monday-commute-news.jpg'
 imageAlt: 'A snow removal truck spreading de-icer on a road near City Hall in Seoul'

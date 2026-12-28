@@ -2,6 +2,7 @@
 title: 'Seo Jang-hoon Bought It for 2.8B Won, Now Asks 45B: The Full Story'
 description: 'Basketball legend turned TV host Seo Jang-hoon has reportedly put two Seoul buildings on the market for a combined 65 billion won. The numbers, and why the "profit" headlines mislead.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['Seo Jang-hoon', 'Seoul real estate', 'Korean celebrities', 'Hongdae', 'Yangjae']
 image: '/images/blog/2026-12-22-seo-janghoon-buildings-sale-news.jpg'
 imageAlt: 'TV host Seo Jang-hoon smiling and giving a thumbs-up at an event'

@@ -2,6 +2,7 @@
 title: 'SK하이닉스 일본 첫 공장? 미야기현 후공정 보도, 진짜 이유는'
 description: '닛케이가 SK하이닉스의 일본 미야기현 후공정 공장 신설 방침을 보도했습니다. 회사는 확정된 것이 없다고 밝혔습니다. 왜 일본인지, 무엇이 변수인지 정리했습니다.'
 pubDate: 2026-12-15
+category: economy
 tags: ['SK하이닉스', '하이닉스', '반도체', '일본', '후공정', '최태원']
 image: '/images/blog/2026-12-15-sk-hynix-japan-miyagi-plant-news.jpg'
 imageAlt: '최태원 SK그룹 회장이 마이크 앞에서 손짓하며 연설하는 모습'

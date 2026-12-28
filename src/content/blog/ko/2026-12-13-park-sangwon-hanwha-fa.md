@@ -2,6 +2,7 @@
 title: '한화 박상원 27억 FA 잔류, 옵션만 10억인 진짜 이유'
 description: '한화가 불펜 투수 박상원과 최대 4년 27억원에 FA 계약을 맺었습니다. 계약 구조와 통산 기록, 올 시즌 흐름, 한화 불펜에 주는 의미를 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['박상원', '한화 이글스', 'FA', 'KBO', '프로야구']
 image: '/images/blog/2026-12-13-park-sangwon-hanwha-fa-news.jpg'
 imageAlt: '한화 이글스 점퍼를 입은 박상원이 구단 로고 앞에서 주먹을 쥐고 포즈를 취한 모습'

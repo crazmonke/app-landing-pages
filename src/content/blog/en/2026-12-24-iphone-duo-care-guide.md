@@ -2,6 +2,7 @@
 title: 'Why Apple Says No Screen Protector Inside the iPhone Duo'
 description: 'Apple''s new care guide for its $1,999 foldable warns against inner screen protectors, sand and toothpicks. Here is what owners need to know.'
 pubDate: 2026-12-24
+category: tech
 tags: ['iPhone Duo', 'Apple', 'foldable phone', 'screen protector', 'repair cost']
 image: '/images/blog/2026-12-24-iphone-duo-care-guide-news.jpg'
 imageAlt: 'Two hands holding an open iPhone Duo showing its inner display'

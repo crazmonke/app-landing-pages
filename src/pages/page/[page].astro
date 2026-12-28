@@ -1,0 +1,11 @@
+---
+import PostList from '../../components/PostList.astro';
+import { getPosts, pageCount } from '../../i18n';
+
+export async function getStaticPaths() {
+  const last = pageCount((await getPosts('ko')).length);
+  return Array.from({ length: last - 1 }, (_, i) => ({ params: { page: String(i + 2) }, props: { page: i + 2 } }));
+}
+const { page } = Astro.props;
+---
+<PostList lang="ko" page={page} />

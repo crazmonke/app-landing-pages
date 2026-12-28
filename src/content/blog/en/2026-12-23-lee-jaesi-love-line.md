@@ -2,6 +2,7 @@
 title: 'Why Did a Korean Soccer Legend''s Daughter Swap Dates Mid-Date?'
 description: 'Lee Jae-si, daughter of ex-striker Lee Dong-gook, left one date for another on My Child''s Romance 3. A guide to the cast, the drama and the schedule.'
 pubDate: 2026-12-23
+category: entertainment
 tags: ['Lee Jae-si', 'Lee Dong-gook', 'Korean variety show', 'dating show', 'K-entertainment']
 image: '/images/blog/2026-12-23-lee-jaesi-love-line-news.jpg'
 imageAlt: 'Lee Jae-si in a preview clip from the dating show My Child''s Romance 3'

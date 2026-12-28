@@ -2,6 +2,7 @@
 title: 'Inter 1-2 Lazio: Isaksen Double Wins the Supercoppa at San Siro'
 description: 'Unbeaten Serie A leaders Lazio beat Inter 2-1 to win their first Supercoppa Italiana since 2019. How it happened, and why the January 6 rematch matters more.'
 pubDate: 2026-12-23
+category: sports
 tags: ['Lazio', 'Inter Milan', 'Supercoppa Italiana', 'Gustav Isaksen', 'Gattuso']
 image: '/images/blog/2026-12-23-lazio-inter-supercoppa-news.jpg'
 imageAlt: 'Lazio''s Gustav Isaksen raises his arms as teammates celebrate a goal at San Siro'

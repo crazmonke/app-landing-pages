@@ -2,6 +2,7 @@
 title: 'Who Is Daewon, the Monk Chosen to Lead Korean Buddhism?'
 description: 'Korea''s largest Buddhist order has named 84-year-old Daewon its 16th supreme patriarch. Here is what the job does, and what it does not.'
 pubDate: 2026-12-17
+category: society
 tags: ['Jogye Order', 'Korean Buddhism', 'Daewon', 'Haeinsa', 'Korea']
 image: '/images/blog/2026-12-17-jogye-order-patriarch-daewon-news.jpg'
 imageAlt: 'Venerable Daewon, chosen as the 16th supreme patriarch of the Jogye Order'

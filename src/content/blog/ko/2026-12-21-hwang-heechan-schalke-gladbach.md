@@ -2,6 +2,7 @@
 title: '샬케 대 묀헨글라트바흐 2-1, 황희찬이 569분 침묵 깬 이유'
 description: '황희찬이 2경기 연속골로 샬케의 시즌 첫 홈 득점·첫 홈 승리를 이끌었습니다. 카스트로프와의 코리안 더비, 강등권 판도까지 한눈에 정리했습니다.'
 pubDate: 2026-12-21
+category: sports
 tags: ['황희찬', '샬케', '묀헨글라트바흐', '카스트로프', '분데스리가']
 image: '/images/blog/2026-12-21-hwang-heechan-schalke-gladbach-news.jpg'
 imageAlt: '묀헨글라트바흐전에서 왼발 슈팅을 하는 샬케의 황희찬'

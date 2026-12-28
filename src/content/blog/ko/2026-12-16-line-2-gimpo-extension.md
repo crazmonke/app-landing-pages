@@ -2,6 +2,7 @@
 title: '지하철 2호선 김포 간다? ''확정''이라기엔 이른 이유 총정리'
 description: '2호선 신정지선 김포 연장이 정부 계획안 두 곳에 올랐습니다. 2조6000억원 사업의 노선과 예상 역, 차량기지 이전, 남은 절차를 정리했습니다.'
 pubDate: 2026-12-16
+category: society
 tags: ['서울 지하철 2호선', '신정지선', '김포', '양천구', '철도']
 image: '/images/blog/2026-12-16-line-2-gimpo-extension-news.jpg'
 imageAlt: '선로 위를 달리는 서울 지하철 2호선 전동차'

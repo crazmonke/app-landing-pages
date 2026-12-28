@@ -2,6 +2,7 @@
 title: '랜드마크 아파트값 3년 10개월 만에 최대 하락'
 description: 'KB선도아파트50 지수가 11월 1.06% 내려 2023년 1월 이후 가장 크게 떨어졌습니다. 서울 전체는 오르는데 강남권만 내리는 이유와 전셋값 변수를 정리했습니다.'
 pubDate: 2026-11-29
+category: economy
 tags: ['아파트값', 'KB부동산', '서울 집값', '전세']
 image: '/images/blog/2026-11-29-landmark-apartment-prices-fall-news.jpg'
 imageAlt: '랜드마크 아파트값 3년 10개월 만에 최대 하락 관련 기사 사진'

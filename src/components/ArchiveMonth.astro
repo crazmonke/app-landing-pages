@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import ListNav from './ListNav.astro';
+import PostCards from './PostCards.astro';
+import { UI, LANGS, prefix, getMonths, formatMonth, type Lang } from '../i18n';
+
+interface Props { lang: Lang; month: string }
+const { lang, month } = Astro.props;
+const t = UI[lang];
+const months = await getMonths(lang);
+const posts = months.get(month) ?? [];
+const keys = [...months.keys()];
+const at = keys.indexOf(month);
+const url = (key: string) => `${prefix(lang)}/archive/${key}/`;
+const alternates = [];
+for (const l of LANGS) if ((await getMonths(l)).has(month)) alternates.push({ lang: l, href: `${prefix(l)}/archive/${month}/` });
+const label = formatMonth(month, lang);
+---
+<Base lang={lang} title={label} description={`${label} · ${t.siteDescription}`} alternates={alternates}>
+  <h1 class="page-title">{label}</h1>
+  <p class="page-sub">{t.siteDescription}</p>
+  <ListNav lang={lang} current="archive" />
+  <PostCards posts={posts} lang={lang} compact />
+  <nav class="pager" aria-label={t.pagerLabel}>
+    {at > 0 && <a href={url(keys[at - 1])}>← {formatMonth(keys[at - 1], lang)}</a>}
+    {at < keys.length - 1 && <a href={url(keys[at + 1])}>{formatMonth(keys[at + 1], lang)} →</a>}
+  </nav>
+</Base>

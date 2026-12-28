@@ -2,6 +2,7 @@
 title: 'Lee Heads to G20 and Peru: Will Nuclear Subs Come Up?'
 description: 'South Korean President Lee Jae-myung visits the G20 summit in Miami and Peru from December 13 to 19. A possible Trump meeting, submarine talks and Peru defense ties are in focus.'
 pubDate: 2026-12-10
+category: politics
 tags: ['Lee Jae-myung', 'G20', 'Peru', 'nuclear submarine', 'Korea-US relations']
 image: '/images/blog/2026-12-10-lee-g20-peru-trip-news.jpg'
 imageAlt: 'President Lee Jae-myung and first lady Kim Hea-kyung at the door of the presidential plane during a July trip'

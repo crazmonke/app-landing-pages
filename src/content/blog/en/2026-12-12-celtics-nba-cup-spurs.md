@@ -2,6 +2,7 @@
 title: 'Celtics vs Spurs NBA Cup Final: How Boston Won Shooting 34.7%'
 description: 'The Boston Celtics beat the San Antonio Spurs 94-84 to win their first NBA Cup despite Victor Wembanyama''s 30 points. Key numbers, the MVP, prize money and what''s next.'
 pubDate: 2026-12-12
+category: sports
 tags: ['NBA', 'Boston Celtics', 'San Antonio Spurs', 'Victor Wembanyama', 'NBA Cup']
 image: '/images/blog/2026-12-12-celtics-nba-cup-spurs-news.jpg'
 imageAlt: 'Celtics stars Jayson Tatum and Paul George high-five during a game'

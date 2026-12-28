@@ -2,6 +2,7 @@
 title: 'Why Is a Korean County of 58,000 Courting Drone and Defense Firms?'
 description: 'Rural Geochang wants to be Korea''s test ground for AI, drones and robots. Who joined its advisory panel, and what has not been promised.'
 pubDate: 2026-12-23
+category: society
 tags: ['Geochang', 'drones', 'robots', 'physical AI', 'rural Korea']
 image: '/images/blog/2026-12-23-geochang-drone-robot-testbed-news.jpg'
 imageAlt: 'Geochang''s county head and advisers shaking hands at the first meeting of the drone and robot panel'

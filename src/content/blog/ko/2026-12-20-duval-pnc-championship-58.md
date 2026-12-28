@@ -2,6 +2,7 @@
 title: 'PGA 투어 전설이 아들과 58타? PNC 챔피언십이 특별한 이유'
 description: '듀발 부자가 PNC 챔피언십 첫날 58타로 선두에 올랐습니다. 58타가 나오는 스크램블 방식과 순위, 우즈 부자의 불참 이유를 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['PGA 투어', 'PNC 챔피언십', '데이비드 듀발', '넬리 코다', '골프']
 image: '/images/blog/2026-12-20-duval-pnc-championship-58-news.jpg'
 imageAlt: '코스에서 웃고 있는 데이비드 듀발'

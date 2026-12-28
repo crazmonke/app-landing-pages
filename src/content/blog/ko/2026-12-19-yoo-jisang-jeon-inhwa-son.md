@@ -2,6 +2,7 @@
 title: '유동근·전인화 아들 유지상, 부모 이름 숨기고 상하차 한 이유'
 description: '유동근·전인화 부부의 아들 유지상이 편스토랑에서 상하차 알바와 슈퍼밴드 출연 뒷이야기를 밝혔습니다. 방송 내용을 한눈에 정리했습니다.'
 pubDate: 2026-12-19
+category: entertainment
 tags: ['유지상', '전인화', '유동근', '편스토랑', '슈퍼밴드']
 image: '/images/blog/2026-12-19-yoo-jisang-jeon-inhwa-son-news.jpg'
 imageAlt: '편스토랑 방송에서 인터뷰 중인 유지상'

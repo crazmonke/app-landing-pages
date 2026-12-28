@@ -2,6 +2,7 @@
 title: 'Zhuhai Airshow 2026: 100,000 Drones a Year and a Robot Soldier'
 description: 'At the Zhuhai Airshow, China showed mass-produced attack drones, a rifle-carrying humanoid robot, a drone carrier and a new jet engine. What was shown and how much is hype.'
 pubDate: 2026-12-13
+category: world
 tags: ['Zhuhai Airshow', 'China', 'drones', 'humanoid robot', 'defense']
 image: '/images/blog/2026-12-13-zhuhai-airshow-china-drones-news.jpg'
 imageAlt: 'A Chinese WL-X drone displayed with missiles at the Zhuhai Airshow outdoor exhibition area'

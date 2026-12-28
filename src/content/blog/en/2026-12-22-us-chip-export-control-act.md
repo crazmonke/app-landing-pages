@@ -2,6 +2,7 @@
 title: '331–0: Why Trump May Hesitate to Sign the AI Chip Export Bill'
 description: 'The US House voted 331–0 to tighten chip exports to China. What is in the bill, why Trump may balk, and what it could mean for Samsung and SK hynix.'
 pubDate: 2026-12-22
+category: tech
 tags: ['Export controls', 'AI chips', 'Nvidia', 'US-China', 'South Korea']
 image: '/images/blog/2026-12-22-us-chip-export-control-act-news.jpg'
 imageAlt: 'Nvidia CEO Jensen Huang and President Donald Trump seated together at a White House event in September'

@@ -2,6 +2,7 @@
 title: 'One Newspaper, Two Owners: Inside the JoongAng Ilbo Takeover'
 description: 'Korea''s antitrust regulator cleared a 520 billion won deal for one of the country''s biggest dailies. Two business groups will hold identical 47.27% stakes.'
 pubDate: 2026-12-23
+category: economy
 tags: ['JoongAng Ilbo', 'CJ Group', 'DaouKiwoom', 'Korean media', 'M&A']
 image: '/images/blog/2026-12-23-joongang-ilbo-new-owners-news.jpg'
 imageAlt: 'Exterior of the JoongAng Ilbo headquarters building in Seoul'

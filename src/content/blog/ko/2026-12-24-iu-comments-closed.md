@@ -2,6 +2,7 @@
 title: '아이유 댓글창 왜 닫혔나…''국밥 선결제'' 요구 논란 총정리'
 description: '아이유 인스타그램 댓글창이 23일 저녁부터 닫혔습니다. 2년 전 국밥 선결제가 다시 소환된 이유와 엇갈린 반응을 정리했습니다.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['아이유', '선결제', '인스타그램', '조희대 탄핵', '유리']
 image: '/images/blog/2026-12-24-iu-comments-closed-news.jpg'
 imageAlt: '행사장에서 정면을 바라보는 가수 겸 배우 아이유'

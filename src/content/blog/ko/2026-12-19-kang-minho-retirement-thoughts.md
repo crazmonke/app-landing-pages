@@ -2,6 +2,7 @@
 title: '강민호, 우승하자마자 왜 은퇴 고민을 꺼냈나'
 description: '강민호가 이대호 유튜브에서 은퇴 고민을 처음 털어놨습니다. 정확한 발언과 계약 상황, 올 시즌 성적, 최형우의 다른 답까지 정리했습니다.'
 pubDate: 2026-12-19
+category: sports
 tags: ['강민호', '삼성 라이온즈', '최형우', '은퇴', 'KBO']
 image: '/images/blog/2026-12-19-kang-minho-retirement-thoughts-news.jpg'
 imageAlt: '한국시리즈 우승 트로피 옆에서 우승 메달을 목에 거는 삼성 강민호'

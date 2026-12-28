@@ -2,6 +2,7 @@
 title: '유엔 북한인권결의, 미국은 왜 기권했나? 95 대 13 표결 총정리'
 description: '유엔총회가 북한인권결의안을 찬성 95, 반대 13, 기권 63으로 채택했습니다. 22년 연속 채택이지만 미국은 표결을 요구하고 기권했습니다. 이유와 의미를 정리했습니다.'
 pubDate: 2026-12-17
+category: politics
 tags: ['유엔 결의', '북한인권결의안', '미국 기권', '국제형사재판소', '북한']
 image: '/images/blog/2026-12-17-un-north-korea-rights-us-abstains-news.jpg'
 imageAlt: '유엔총회장 북한 대표석에서 발언하는 김성 주유엔 북한대사'

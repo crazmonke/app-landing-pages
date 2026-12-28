@@ -2,6 +2,7 @@
 title: 'Ahn Byeong-hun Is Owed $19.5M: Inside LIV Golf''s Bankruptcy Fallout'
 description: 'LIV Golf''s unsecured creditor list shows Korea''s Ahn Byeong-hun claiming about $19.5 million, behind Dustin Johnson. Here is why players may recover only cents on the dollar.'
 pubDate: 2026-12-15
+category: sports
 tags: ['Ahn Byeong-hun', 'LIV Golf', 'Bankruptcy', 'Dustin Johnson', 'Golf']
 image: '/images/blog/2026-12-15-liv-golf-ahn-byeonghun-claim-news.jpg'
 imageAlt: 'Ahn Byeong-hun in a white cap and sunglasses following an iron shot'

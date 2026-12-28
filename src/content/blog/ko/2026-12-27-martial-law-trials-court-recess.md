@@ -2,6 +2,7 @@
 title: '법원은 2주 쉬는데 계엄 재판은 왜 계속? 일정 총정리'
 description: '28일부터 전국 법원이 2주간 휴정하지만 12·3 계엄 관련 재판은 이어집니다. 이유와 날짜별 일정, 1월 26일 선고까지 한눈에 정리했습니다.'
 pubDate: 2026-12-27
+category: politics
 tags: ['계엄', '휴정기', '윤석열', '내란 재판', '서울중앙지법']
 image: '/images/blog/2026-12-27-martial-law-trials-court-recess-news.jpg'
 imageAlt: '정지 표지판 너머로 보이는 서울중앙지방법원 청사'

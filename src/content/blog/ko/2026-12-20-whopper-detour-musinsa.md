@@ -2,6 +2,7 @@
 title: '와퍼가 13원이었던 이유, 무신사 ''갈아타영''은 성공할까?'
 description: '맥도날드 근처에서만 와퍼를 1센트에 팔던 버거킹의 전략이 무신사 갈아타영으로 다시 주목받습니다. 두 행사의 공통점과 논란을 정리했습니다.'
 pubDate: 2026-12-20
+category: economy
 tags: ['와퍼', '버거킹', '무신사', '올리브영', '갈아타영']
 image: '/images/blog/2026-12-20-whopper-detour-musinsa-news.jpg'
 imageAlt: '갈아타영 행사 안내가 붙은 무신사 뷰티 매장 앞에 줄을 선 사람들'

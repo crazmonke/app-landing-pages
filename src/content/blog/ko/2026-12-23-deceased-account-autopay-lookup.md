@@ -2,6 +2,7 @@
 title: '부모님 통장 자동이체, 이제 은행 한 곳서 한눈에…빠진 3가지'
 description: '12월 21일부터 상속인이 금융회사 한 곳만 가면 고인 통장의 자동납부 내역을 한 번에 조회할 수 있습니다. 준비 서류와 조회되지 않는 항목을 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['통장', '자동이체', '상속인 조회', '금융감독원', '생활정보']
 image: '/images/blog/2026-12-23-deceased-account-autopay-lookup-news.jpg'
 imageAlt: '자동이체 통합관리 신청서와 요금 고지서 위에서 펜을 든 손'

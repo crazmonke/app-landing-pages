@@ -2,6 +2,7 @@
 title: 'ChatGPT 질문 1번에 물 참깨 한 알? 평균은 500배인 이유'
 description: 'OpenAI가 ChatGPT 질문당 물·전력 사용량을 처음 자세히 공개했습니다. 중간값은 아주 작지만 평균은 훨씬 큰 이유와 한계를 정리했습니다.'
 pubDate: 2026-12-10
+category: tech
 tags: ['ChatGPT', 'OpenAI', 'AI 물 사용량', '데이터센터', '전력']
 image: '/images/blog/2026-12-10-chatgpt-water-energy-report-news.jpg'
 imageAlt: '물방울 모양 안에서 물을 마시는 샘 올트먼 OpenAI CEO와 데이터센터를 합성한 이미지'

@@ -2,6 +2,7 @@
 title: 'Eom Ji-sung''s Solo Curler Saves Swansea: 5th Goal, Top Rating'
 description: 'Korean winger Eom Ji-sung curled in an equaliser at Charlton for his fifth goal of the season and topped the ratings. Numbers and context.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Eom Ji-sung', 'Swansea City', 'EFL Championship', 'Korean football', 'Football']
 image: '/images/blog/2026-12-13-eom-jisung-swansea-5th-goal-news.jpg'
 imageAlt: 'Eom Ji-sung in Swansea City''s black away kit, arms spread after scoring'

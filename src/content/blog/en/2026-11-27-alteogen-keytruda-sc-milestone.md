@@ -2,6 +2,7 @@
 title: 'Alteogen Gets $40M Milestone From Keytruda SC Sales'
 description: 'Korean biotech Alteogen will receive a $40 million sales milestone from Merck (MSD) for subcutaneous Keytruda. Here is what that means and how the deal works.'
 pubDate: 2026-11-27
+category: economy
 tags: ['Alteogen', 'Keytruda SC', 'milestone payment', 'biotech']
 image: '/images/blog/2026-11-27-alteogen-keytruda-sc-milestone-news.jpg'
 imageAlt: 'Photo from news coverage: Alteogen Gets $40M Milestone From Keytruda SC Sales'

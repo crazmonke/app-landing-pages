@@ -2,6 +2,7 @@
 title: 'She Waited 448 Days. Korea''s Top Court Declined to Rule. Why?'
 description: 'Korea''s Constitutional Court dismissed Lee Jin-sook''s petition over the law that ended her job, without deciding whether the law is constitutional.'
 pubDate: 2026-12-23
+category: politics
 tags: ['Lee Jin-sook', 'Constitutional Court', 'Korean politics', 'media regulation']
 image: '/images/blog/2026-12-23-lee-jinsook-petition-dismissed-news.jpg'
 imageAlt: 'Lawmaker Lee Jin-sook answering reporters outside the Constitutional Court in Seoul'

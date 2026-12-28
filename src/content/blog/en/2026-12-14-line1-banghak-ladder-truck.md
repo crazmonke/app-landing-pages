@@ -2,6 +2,7 @@
 title: 'Why Seoul Subway Line 1 Stopped: A Ladder Truck Fell on the Wires'
 description: 'A moving company''s ladder truck toppled onto overhead power lines near Banghak Station, halting Line 1 trains between Uijeongbu and Changdong.'
 pubDate: 2026-12-14
+category: society
 tags: ['Seoul subway', 'Line 1', 'Korail', 'transport disruption', 'Seoul']
 image: '/images/blog/2026-12-14-line1-banghak-ladder-truck-news.jpg'
 imageAlt: 'A ladder truck boom collapsed onto overhead railway wires near Banghak Station in Seoul'

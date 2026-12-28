@@ -2,6 +2,7 @@
 title: '이재시, 데이트 중 상대를 바꾼 이유? 내 새끼의 연애3 한눈에'
 description: '이동국 딸 이재시가 데이트 도중 이승훈에게 향하면서 내 새끼의 연애3 러브라인이 흔들렸습니다. 7회를 보기 전 알아둘 관계와 일정을 정리했습니다.'
 pubDate: 2026-12-23
+category: entertainment
 tags: ['이재시', '내 새끼의 연애3', '이동국', '이승훈', '연애 예능']
 image: '/images/blog/2026-12-23-lee-jaesi-love-line-news.jpg'
 imageAlt: 'tvN STORY·E채널 내 새끼의 연애3 예고 영상에 나온 이재시'

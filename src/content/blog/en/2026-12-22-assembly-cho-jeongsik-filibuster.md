@@ -2,6 +2,7 @@
 title: 'Why Korea''s Parliament Is Filibustering a Bill Both Sides Accept'
 description: 'Koreas first plenary session since the chief justices impeachment opened with shouting and ended in a filibuster. What each side says and what is stuck.'
 pubDate: 2026-12-22
+category: politics
 tags: ['South Korea', 'National Assembly', 'Filibuster', 'Cho Jeong-sik', 'Politics']
 image: '/images/blog/2026-12-22-assembly-cho-jeongsik-filibuster-news.jpg'
 imageAlt: 'Speaker Cho Jeong-sik at the rostrum as People Power Party lawmakers protest on December 22'

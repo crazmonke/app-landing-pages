@@ -2,6 +2,7 @@
 title: '삼성 휴머노이드 1월 공개…현대차 협력사 쟁탈전, 왜 벌어지나'
 description: '삼성전자가 CES 2027에서 자체 휴머노이드를 공개할 계획인 가운데, 로봇 부품 협력사를 둘러싼 삼성·LG·현대차의 경쟁이 붙었다는 보도가 나왔습니다.'
 pubDate: 2026-12-09
+category: tech
 tags: ['휴머노이드', '삼성전자', '현대차', 'CES 2027', '로봇']
 image: '/images/blog/2026-12-09-samsung-humanoid-suppliers-news.jpg'
 imageAlt: '삼성전자 수원 본사 건물의 삼성 로고 앞을 지나는 사람들'
