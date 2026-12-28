@@ -2,6 +2,7 @@
 title: 'Why a Ruling-Party Mayor Says Impeaching the Chief Justice Needs a "Retire If You Fail" Pledge'
 description: 'Ulsan Mayor Kim Sang-wook, a Democratic Party member, criticized Chief Justice Cho Hee-dae but urged caution on impeachment. Here is what he said and what comes next.'
 pubDate: 2026-12-03
+category: politics
 tags: ['Kim Sang-wook', 'Cho Hee-dae', 'impeachment', 'Democratic Party', 'Supreme Court']
 image: '/images/blog/2026-12-03-kim-sangwook-impeachment-news.jpg'
 imageAlt: 'Photo from news coverage: Why a Ruling-Party Mayor Says Impeaching the Chief Justice Needs a "Retire If You Fail" Pledge'

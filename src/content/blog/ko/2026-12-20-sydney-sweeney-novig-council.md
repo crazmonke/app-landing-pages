@@ -2,6 +2,7 @@
 title: '시드니 스위니 광고 논란, 왜 뉴욕 시의회까지 갔나'
 description: '시드니 스위니의 노빅 광고가 뉴욕 시의회 청문회에서 거론됐습니다. 소송이 아닌 청문회라는 점과 핵심 쟁점, 찬반 의견을 정리했습니다.'
 pubDate: 2026-12-20
+category: entertainment
 tags: ['시드니 스위니', '노빅', '예측시장', '뉴욕 시의회', '광고 논란']
 image: '/images/blog/2026-12-20-sydney-sweeney-novig-council-news.jpg'
 imageAlt: '뉴욕 시의회 청문회에 나란히 앉은 노빅·칼시·폴리마켓 측 증인들'

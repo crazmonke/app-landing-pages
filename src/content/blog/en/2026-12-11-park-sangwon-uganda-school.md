@@ -2,6 +2,7 @@
 title: 'Korean Actor Park Sang-won Raises ₩500M for a School in Uganda'
 description: 'Actor Park Sang-won and three business leaders gave 500 million won (about $340,000) to improve a primary school in Uganda''s Karamoja region via World Vision.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['Park Sang-won', 'World Vision', 'Uganda', 'Charity']
 image: '/images/blog/2026-12-11-park-sangwon-uganda-school-news.jpg'
 imageAlt: 'Park Sang-won and others holding a 500 million won donation board at World Vision Korea'

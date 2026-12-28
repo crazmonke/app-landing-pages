@@ -2,6 +2,7 @@
 title: 'Starfield Village Cheongju Opens to Hour-Long Parking Lines'
 description: 'The first Starfield-branded mall in Korea''s central Chungcheong region opened on December 18. Hour-long parking waits, sold-out restaurants and a traffic problem followed.'
 pubDate: 2026-12-21
+category: economy
 tags: ['Starfield Village Cheongju', 'Starfield', 'Cheongju', 'Shinsegae', 'Retail']
 image: '/images/blog/2026-12-21-starfield-village-cheongju-news.jpg'
 imageAlt: 'The Enford Hotel and Starfield Village Cheongju building in Cheongju, with a full parking lot'

@@ -2,6 +2,7 @@
 title: 'KGM Rexton PHEV: Why the 141 km Version Costs More'
 description: 'Korea''s KGM opened orders for the Rexton plug-in hybrid at 43.9 million won. What the headline price leaves out, and why it needs a hit.'
 pubDate: 2026-12-23
+category: economy
 tags: ['KGM', 'Rexton', 'PHEV', 'Korean cars', 'Chery']
 image: '/images/blog/2026-12-23-kgm-rexton-phev-price-news.jpg'
 imageAlt: 'Front view of the KGM Rexton PHEV on stage at its launch showcase'

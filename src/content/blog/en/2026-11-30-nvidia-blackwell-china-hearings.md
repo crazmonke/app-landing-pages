@@ -2,6 +2,7 @@
 title: 'Nvidia Blackwell Chips in China: What Is Known'
 description: 'A Bloomberg report says GB300 servers sit in a Shanghai data center. Here is what is confirmed, what the White House said, and the Dec. 1 and 3 hearings.'
 pubDate: 2026-11-30
+category: tech
 tags: ['Nvidia', 'Export Controls', 'AI Chips', 'Jensen Huang']
 image: '/images/blog/2026-11-30-nvidia-blackwell-china-hearings-news.jpg'
 imageAlt: 'Photo from news coverage: Nvidia Blackwell Chips in China: What Is Known'

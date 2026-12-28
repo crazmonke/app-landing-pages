@@ -2,6 +2,7 @@
 title: 'Man Utd lose 2-1 to bottom club Palace: why 19th is now real danger'
 description: 'Manchester United lost 2-1 at last-placed Crystal Palace. Mateta scored twice, both sides sit on 11 points, and old ghosts from 1972 are back. Here is the full picture.'
 pubDate: 2026-12-14
+category: sports
 tags: ['Manchester United', 'Crystal Palace', 'Premier League table', 'Pochettino', 'Football']
 image: '/images/blog/2026-12-14-palace-man-utd-2-1-news.jpg'
 imageAlt: 'A Manchester United player and a Crystal Palace player battling for the ball'

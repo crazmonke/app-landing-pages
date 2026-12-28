@@ -2,6 +2,7 @@
 title: '삼성 성과급 최대 400%, 왜 6곳만? 5년 만의 특별격려금 총정리'
 description: '삼성이 24일 삼성전기·삼성중공업 등 6곳에 월 기본급 최대 300%의 한계돌파 격려금을 줍니다. 대상, TAI와의 차이, 주식보상 확대까지 정리했습니다.'
 pubDate: 2026-12-16
+category: economy
 tags: ['성과급', '삼성', '삼성전기', '삼성중공업', 'PSU']
 image: '/images/blog/2026-12-16-samsung-special-bonus-six-affiliates-news.jpg'
 imageAlt: '건물 앞에서 바람에 휘날리는 삼성 깃발'

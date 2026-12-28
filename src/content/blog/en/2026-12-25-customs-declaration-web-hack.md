@@ -2,6 +2,7 @@
 title: 'Korea''s Customs Site Was Hacked. Are 860,000 Travelers Exposed?'
 description: 'South Korea''s customs agency says data on about 860,000 travelers may have leaked from its online declaration site. What was exposed and what was masked.'
 pubDate: 2026-12-25
+category: society
 tags: ['South Korea', 'data breach', 'customs', 'travel', 'cybersecurity']
 image: '/images/blog/2026-12-25-customs-declaration-web-hack-news.jpg'
 imageAlt: 'A customs officer demonstrating the traveler declaration app QR code at Incheon Airport'

@@ -2,6 +2,7 @@
 title: 'Korea''s Police Minister Pick Forgot Two Police Ranks. Why It Matters'
 description: 'At his confirmation hearing, interior minister nominee Han Jun-ho skipped two police ranks and misdescribed a local grant. Here is what happened and why it stings.'
 pubDate: 2026-12-10
+category: politics
 tags: ['Han Jun-ho', 'South Korea', 'confirmation hearing', 'Ministry of the Interior', 'Korean politics']
 image: '/images/blog/2026-12-10-han-junho-hearing-police-ranks-news.jpg'
 imageAlt: 'Interior minister nominee Han Jun-ho answers questions at a National Assembly hearing'

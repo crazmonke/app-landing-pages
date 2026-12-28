@@ -2,6 +2,7 @@
 title: 'U-17 World Cup Final: Spain vs Italy, and Either Way It''s a First'
 description: 'Spain and Italy meet in the FIFA U-17 World Cup final in Qatar. Neither has ever won it. Semi-final recap, their Euro rematch storyline, and what to watch.'
 pubDate: 2026-12-12
+category: sports
 tags: ['U-17 World Cup', 'FIFA', 'Spain', 'Italy', 'Youth Football']
 image: '/images/blog/2026-12-12-u17-world-cup-final-spain-italy-news.jpg'
 imageAlt: 'Italy''s U-17 squad celebrating together after beating France in the semi-final'

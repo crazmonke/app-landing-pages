@@ -2,6 +2,7 @@
 title: '윤상도 법원장은 왜 사의를 밝혔나…대법원장 탄핵 후 첫 사례'
 description: '윤상도 서울북부지법원장이 대법원장 탄핵소추 이후 현직 법원장 중 처음 사의를 밝혔습니다. 배경과 엇갈리는 법원 내부 목소리를 정리했습니다.'
 pubDate: 2026-12-16
+category: politics
 tags: ['윤상도', '서울북부지법', '조희대', '탄핵', '사법개혁']
 image: '/images/blog/2026-12-16-yoon-sangdo-court-chief-resigns-news.jpg'
 imageAlt: '회의석에서 마이크 앞에 앉아 발언하는 윤상도 서울북부지방법원장'

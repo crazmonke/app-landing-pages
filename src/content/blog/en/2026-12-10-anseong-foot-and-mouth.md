@@ -2,6 +2,7 @@
 title: 'Foot-and-Mouth Hits Anseong Again: Korea''s 23rd Case This Year'
 description: 'Two more pig farms in Anseong, south of Seoul, tested positive for foot-and-mouth disease. What Korea is doing to contain it, and why culling rules are changing.'
 pubDate: 2026-12-10
+category: society
 tags: ['foot-and-mouth disease', 'Anseong', 'South Korea', 'livestock', 'pig farming']
 image: '/images/blog/2026-12-10-anseong-foot-and-mouth-news.jpg'
 imageAlt: 'A quarantine worker guards the cordoned-off entrance to the Anseong pig farm where FMD was found on December 1'

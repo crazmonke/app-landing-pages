@@ -2,6 +2,7 @@
 title: 'Why Did the US Abstain on the UN’s North Korea Rights Resolution?'
 description: 'The UN condemned North Korea’s rights record for a 22nd straight year, 95 to 13. But Washington forced a vote, then abstained. Here is why.'
 pubDate: 2026-12-17
+category: politics
 tags: ['United Nations', 'North Korea', 'Human rights', 'ICC', 'United States']
 image: '/images/blog/2026-12-17-un-north-korea-rights-us-abstains-news.jpg'
 imageAlt: 'North Korean Ambassador to the UN Kim Song speaking from his country’s seat at the General Assembly'

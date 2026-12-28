@@ -1,34 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
+import PostCards from './PostCards.astro';
+import ListNav from './ListNav.astro';
 import { SITE_TITLE, SITE_URL } from '../consts';
-import { UI, getPosts, postUrl, formatDate, prefix, type Lang } from '../i18n';
+import { UI, LANGS, PAGE_SIZE, getPosts, listUrl, pageCount, type Lang } from '../i18n';
+import { CATEGORY_LABELS, type Category } from '../categories';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; page?: number; category?: Category }
+const { lang, page = 1, category } = Astro.props;
 const t = UI[lang];
-const posts = await getPosts(lang);
-const alternates = (['ko', 'en'] as Lang[]).map((l) => ({ lang: l, href: `${prefix(l)}/` }));
+const inList = async (l: Lang) => (await getPosts(l)).filter((p) => !category || p.data.category === category);
+const all = await inList(lang);
+const last = pageCount(all.length);
+const posts = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+
+// 다른 언어에 같은 페이지가 없으면(글 수가 다를 때) 그 언어의 1페이지로 연결합니다.
+const alternates = await Promise.all(LANGS.map(async (l) => ({
+  lang: l,
+  href: listUrl(l, page <= pageCount((await inList(l)).length) ? page : 1, category),
+})));
+
+const heading = category ? CATEGORY_LABELS[lang][category] : t.blog;
+const pageLabel = page > 1 ? (lang === 'ko' ? ` ${page}페이지` : ` - page ${page}`) : '';
+const title = category || page > 1 ? `${heading}${pageLabel}` : undefined;
+const description = title ? `${title} · ${t.siteDescription}` : undefined;
+// 1, 마지막, 현재 주변 번호만 보여줍니다.
+const numbers = Array.from({ length: last }, (_, i) => i + 1).filter((n) => n === 1 || n === last || Math.abs(n - page) <= 1);
 ---
 <Base
   lang={lang}
+  title={title}
+  description={description}
   alternates={alternates}
-  jsonLd={{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_TITLE, url: SITE_URL, description: t.siteDescription, inLanguage: lang }}
+  jsonLd={!title ? { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_TITLE, url: SITE_URL, description: t.siteDescription, inLanguage: lang } : undefined}
 >
-  <h1 class="page-title">{t.blog}</h1>
+  <h1 class="page-title">{heading}{pageLabel}</h1>
   <p class="page-sub">{t.siteDescription}</p>
-  {posts.length === 0 && <p class="page-sub">{t.empty}</p>}
-  <ul class="post-list">
-    {posts.map((post) => (
-      <li>
-        <a class="post-card" href={postUrl(post)}>
-          <div class="meta">
-            <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate, lang)}</time>
-          </div>
-          {post.data.image && <img class="thumb" src={post.data.image} alt="" loading="lazy" />}
-          <h2>{post.data.title}</h2>
-          <p>{post.data.description}</p>
-        </a>
-      </li>
-    ))}
-  </ul>
+  <ListNav lang={lang} category={category} />
+  <PostCards posts={posts} lang={lang} />
+  {last > 1 && (
+    <nav class="pager" aria-label={t.pagerLabel}>
+      {page > 1 && <a href={listUrl(lang, page - 1, category)} rel="prev">{t.newer}</a>}
+      {numbers.map((n, i) => (
+        <>
+          {i > 0 && n - numbers[i - 1] > 1 && <span class="gap">…</span>}
+          {n === page
+            ? <span class="current" aria-current="page">{n}</span>
+            : <a href={listUrl(lang, n, category)}>{n}</a>}
+        </>
+      ))}
+      {page < last && <a href={listUrl(lang, page + 1, category)} rel="next">{t.older}</a>}
+    </nav>
+  )}
 </Base>

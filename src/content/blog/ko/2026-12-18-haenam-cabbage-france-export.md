@@ -2,6 +2,7 @@
 title: '배추값 반토막인데 프랑스로? 해남 배추 3.5t 첫 수출의 의미'
 description: '해남 배추가 처음으로 프랑스 수출길에 올랐습니다. 3.5t이 어느 정도인지, 올해 배추값 하락과 어떤 배경이 있는지 숫자로 풀었습니다.'
 pubDate: 2026-12-18
+category: economy
 tags: ['배추', '해남 배추', '수출', '김장', '농산물']
 image: '/images/blog/2026-12-18-haenam-cabbage-france-export-news.jpg'
 imageAlt: '프랑스 수출을 위해 쌓아 둔 ''한국 배추'' 상자'

@@ -2,6 +2,7 @@
 title: 'Jo Myung-woo Wins Back-to-Back 3-Cushion Titles, a First for Asia'
 description: 'South Korea''s Jo Myung-woo topped the UMB 3-Cushion World Cup season ranking for a second straight year, the first Asian player to do so.'
 pubDate: 2026-12-14
+category: sports
 tags: ['Jo Myung-woo', 'three-cushion billiards', 'UMB World Cup', 'Korea sports']
 image: '/images/blog/2026-12-14-jo-myungwoo-umb-season-champion-news.jpg'
 imageAlt: 'Jo Myung-woo and other medalists holding trophies on the podium at the Hurghada 3-Cushion World Cup'

@@ -2,6 +2,7 @@
 title: 'Vancouver Ends Another Korean MLS Dream: Whitecaps 2, St. Louis 0'
 description: 'Vancouver beat St. Louis CITY 2-0 in the MLS Western Conference Final, ending Jeong Sang-bin''s title run a year after knocking out Son Heung-min''s LAFC.'
 pubDate: 2026-12-13
+category: sports
 tags: ['MLS', 'Jeong Sang-bin', 'Vancouver Whitecaps', 'St. Louis CITY', 'Thomas Muller']
 image: '/images/blog/2026-12-13-vancouver-st-louis-west-final-news.jpg'
 imageAlt: 'Jeong Sang-bin in a St. Louis CITY SC kit during a match'

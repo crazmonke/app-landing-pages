@@ -2,6 +2,7 @@
 title: 'Cleaners Found 15 Boxes of Pokémon Cards. Two Sold for About $112,000'
 description: 'A Japanese cleaning company found sealed Pokémon card boxes from around 2000 in a closet. Why two of them fetched about $56,000 each, and who owned them.'
 pubDate: 2026-12-22
+category: society
 tags: ['Pokémon cards', 'Japan', 'Goldin Auctions', 'Collectibles', 'Estate cleanup']
 image: '/images/blog/2026-12-22-pokemon-cards-estate-cleanup-news.jpg'
 imageAlt: 'Boxes of Pokémon Card neo expansion packs shown by the Japanese cleaning company that found them'

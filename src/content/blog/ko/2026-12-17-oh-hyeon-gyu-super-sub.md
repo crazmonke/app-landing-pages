@@ -2,6 +2,7 @@
 title: '오현규 9분 만에 2골, 그런데 왜 선발이 아닐까'
 description: '오현규가 베식타시에서 교체 투입 9분 만에 두 골을 넣었습니다. 리그 5골이 모두 교체 출전. 90분당 1.32골인데도 벤치에 앉는 이유를 정리했습니다.'
 pubDate: 2026-12-17
+category: sports
 tags: ['오현규', '베식타시', '블라호비치', '쉬페르리그', '해외축구']
 image: '/images/blog/2026-12-17-oh-hyeon-gyu-super-sub-news.jpg'
 imageAlt: '베식타시 유니폼을 입고 골 세리머니를 하는 오현규'

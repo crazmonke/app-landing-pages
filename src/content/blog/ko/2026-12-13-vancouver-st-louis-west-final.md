@@ -2,6 +2,7 @@
 title: '정상빈도 막혔다, 밴쿠버가 2년 연속 한국인 앞길 막은 이유'
 description: '밴쿠버 화이트캡스가 MLS 서부 결승에서 세인트루이스 시티를 2-0으로 꺾었습니다. 정상빈의 우승 도전이 끝난 경기 흐름과 뮐러 발언 논란, MLS컵 전망을 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['MLS', '정상빈', '밴쿠버 화이트캡스', '세인트루이스 시티', '토마스 뮐러']
 image: '/images/blog/2026-12-13-vancouver-st-louis-west-final-news.jpg'
 imageAlt: '세인트루이스 시티 유니폼을 입은 정상빈이 경기 중 그라운드에 서 있는 모습'

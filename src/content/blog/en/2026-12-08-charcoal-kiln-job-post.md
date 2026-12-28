@@ -2,6 +2,7 @@
 title: 'Korean Job Ad Offers $1,500 a Month for 72-Hour Weeks'
 description: 'A charcoal kiln job posting in Korea offering 2 million won for six 12-hour days sparked outrage. Here is how the pay compares with the minimum wage.'
 pubDate: 2026-12-08
+category: society
 tags: ['Korea', 'labor', 'minimum wage', 'job posting', 'viral']
 image: '/images/blog/2026-12-08-charcoal.jpg'
 imageAlt: 'A stack of firewood'

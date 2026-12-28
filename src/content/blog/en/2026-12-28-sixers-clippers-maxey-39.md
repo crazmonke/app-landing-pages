@@ -2,6 +2,7 @@
 title: 'Without LeBron, Sixers Needed 39 From Maxey to Survive the Clippers'
 description: 'Philadelphia beat a 6-24 Clippers team by two points. How Tyrese Maxey saved the night, and why it was that close.'
 pubDate: 2026-12-28
+category: sports
 tags: ['Philadelphia 76ers', 'LA Clippers', 'NBA', 'Tyrese Maxey', 'LeBron James']
 image: '/images/blog/2026-12-28-sixers-clippers-maxey-39-news.jpg'
 imageAlt: 'Philadelphia guard Tyrese Maxey roaring during the December 25 game against the Lakers'

@@ -2,6 +2,7 @@
 title: 'Shin Min-a wins in LA for Remarried Empress: what the award means'
 description: 'Korean actress Shin Min-a received the Distinguished Actress Award at the 2nd KALH Honors in Los Angeles for Disney+ series The Remarried Empress. Here is the context.'
 pubDate: 2026-12-15
+category: entertainment
 tags: ['Shin Min-a', 'The Remarried Empress', 'KALH', 'Lee Chang-dong', 'K-drama']
 image: '/images/blog/2026-12-15-shin-mina-kalh-award-news.jpg'
 imageAlt: 'Shin Min-a in a black strapless gown holding her trophy on stage and at the KALH Honors photo wall'

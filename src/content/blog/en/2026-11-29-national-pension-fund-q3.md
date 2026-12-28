@@ -2,6 +2,7 @@
 title: 'Why Korea''s Pension Fund Fell 202 Trillion Won in Q3'
 description: 'South Korea''s National Pension Service fund shrank from 1,866 trillion to 1,664 trillion won in three months. Here is what drove it and how to read the number.'
 pubDate: 2026-11-29
+category: economy
 tags: ['National Pension Service', 'Korea', 'Pension Fund', 'Markets']
 image: '/images/blog/2026-11-29-national-pension-fund-q3-news.jpg'
 imageAlt: 'Photo from news coverage: Why Korea''s Pension Fund Fell 202 Trillion Won in Q3'

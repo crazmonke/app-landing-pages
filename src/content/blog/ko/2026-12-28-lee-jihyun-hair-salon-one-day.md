@@ -2,6 +2,7 @@
 title: '이지현 미용실 ‘주 1일 근무’ 논란, 진짜 근무표는 달랐다'
 description: '쥬얼리 출신 이지현이 화요일만 일한다는 소문을 직접 반박했습니다. 예약 페이지에 왜 주 6일 휴무로 적혔는지 정리했습니다.'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['이지현', '쥬얼리', '미용사', '네이버 예약']
 image: '/images/blog/2026-12-28-lee-jihyun-hair-salon-one-day-news.jpg'
 imageAlt: '미용실에서 작업 중인 쥬얼리 출신 헤어디자이너 이지현'

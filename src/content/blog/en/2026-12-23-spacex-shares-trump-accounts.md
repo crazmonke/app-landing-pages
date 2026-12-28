@@ -2,6 +2,7 @@
 title: 'Why 9 Million US Kids Just Got Two SpaceX Shares Each'
 description: 'Elon Musk and SpaceX put two shares into each claimed Trump Account. What it is worth today, what the $21 billion headline means, and the strings attached.'
 pubDate: 2026-12-23
+category: economy
 tags: ['SpaceX', 'Elon Musk', 'Trump Accounts', 'philanthropy', 'US policy']
 image: '/images/blog/2026-12-23-spacex-shares-trump-accounts-news.jpg'
 imageAlt: 'Elon Musk on a Nasdaq screen during the SpaceX stock market listing event'

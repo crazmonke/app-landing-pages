@@ -2,6 +2,7 @@
 title: 'Korea Will Fine Firms Up to 10 Million Won for Skipping Safety Checks'
 description: 'From January 1, 2027, Korean workplaces with 50 or more staff face fines over risk assessments, a duty that had no specific penalty for 13 years.'
 pubDate: 2026-12-27
+category: society
 tags: ['South Korea', 'Workplace safety', 'Risk assessment', 'Labor law', '2027']
 image: '/images/blog/2026-12-27-risk-assessment-fine-2027-news.jpg'
 imageAlt: 'Labor Minister Kim Young-hoon in a hard hat inspecting a construction site'

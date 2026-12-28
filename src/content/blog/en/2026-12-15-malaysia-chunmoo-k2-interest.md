@@ -2,6 +2,7 @@
 title: 'After FA-50 Jets, Is Malaysia Eyeing Korea''s Chunmoo Rocket Launcher?'
 description: 'Malaysia''s army chief inspected Korea''s K239 Chunmoo rocket launcher and K2 tank at K-DEX 2026. Here is what is confirmed, what is not, and why Malaysia is looking.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Chunmoo', 'Malaysia', 'K2 tank', 'Korean defense exports', 'Hanwha Aerospace']
 image: '/images/blog/2026-12-15-malaysia-chunmoo-k2-interest-news.jpg'
 imageAlt: 'Malaysian army leaders standing beside a model of the K239 Chunmoo rocket launcher at the K-DEX 2026 exhibition'

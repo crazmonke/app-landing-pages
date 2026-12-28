@@ -2,6 +2,7 @@
 title: '80억 포수 유강남, 연봉 7억이 1억 된다? 롯데 재계약 총정리'
 description: 'FA 4년 계약이 끝난 롯데 포수 유강남. 연봉이 7억 원에서 1억 원 안팎까지 내려갈 수 있다는 전망이 나온 이유와 내년 역할을 정리했습니다.'
 pubDate: 2026-12-23
+category: sports
 tags: ['유강남', '롯데 자이언츠', '손성빈', 'KBO', '연봉 협상']
 image: '/images/blog/2026-12-23-yoo-kangnam-lotte-salary-news.jpg'
 imageAlt: '포수 장비를 착용하고 동료와 기뻐하는 롯데 자이언츠 유강남'

@@ -2,6 +2,7 @@
 title: 'Tantara Part 2: Song Hye-kyo and Gong Yoo Finally Take Over'
 description: 'Netflixs Korean showbiz epic Tantara returns with episodes 9-15. Why Part 1 split viewers, what the numbers say, and when the finale lands.'
 pubDate: 2026-12-19
+category: entertainment
 tags: ['Tantara', 'Song Hye-kyo', 'Gong Yoo', 'Netflix K-drama', 'Noh Hee-kyung']
 image: '/images/blog/2026-12-19-tantara-part-2-song-hyekyo-news.jpg'
 imageAlt: 'Song Hye-kyo in a waiters uniform looking back in a scene from Tantara'

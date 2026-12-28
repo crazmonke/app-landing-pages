@@ -2,6 +2,7 @@
 title: 'Gyeonggi Picks Gwangmyeong and Suwon for a Dome Stadium'
 description: 'Gyeonggi Province has chosen Gwangmyeong and Suwon as its candidates for a government-backed dome stadium. Here is why, and what happens next.'
 pubDate: 2026-11-27
+category: society
 tags: ['dome stadium', 'Gwangmyeong', 'Suwon', 'Gyeonggi']
 image: '/images/blog/2026-11-27-gyeonggi-dome-stadium.jpg'
 imageAlt: 'Interior of a baseball dome stadium'

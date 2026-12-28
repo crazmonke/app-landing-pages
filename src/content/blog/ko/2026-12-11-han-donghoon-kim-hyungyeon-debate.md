@@ -2,6 +2,7 @@
 title: '김형연 vs 한동훈, 대법원장 탄핵 맞장토론…"사법 쿠데타" vs "판결 보복"'
 description: '판사 출신 김형연 의원과 검사 출신 한동훈 의원이 KBS에서 조희대 대법원장 탄핵을 두고 맞붙었습니다. 쟁점별로 누가 무슨 말을 했는지 정리했습니다.'
 pubDate: 2026-12-11
+category: politics
 tags: ['김형연', '한동훈', '조희대', '대법원장 탄핵', '토론']
 image: '/images/blog/2026-12-11-han-donghoon-kim-hyungyeon-debate-news.jpg'
 imageAlt: 'KBS 사사건건 스튜디오에서 토론하는 김형연 의원과 한동훈 의원'

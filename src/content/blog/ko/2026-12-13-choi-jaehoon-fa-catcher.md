@@ -2,6 +2,7 @@
 title: '최재훈 FA 거취, 타율 0.170에도 한화가 못 놓는 이유'
 description: '양의지·김태군이 잔류하고 FA 포수는 박동원과 최재훈만 남았습니다. 37세 최재훈의 올해 성적, B등급 보상 규정, 한화가 그를 필요로 하는 이유를 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['최재훈', '한화 이글스', 'FA', '포수', 'KBO']
 image: '/images/blog/2026-12-13-choi-jaehoon-fa-catcher-news.jpg'
 imageAlt: '한화 이글스 13번 포수 최재훈이 포수 장비를 착용하고 그라운드에 서 있는 모습'

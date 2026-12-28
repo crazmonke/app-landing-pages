@@ -2,6 +2,7 @@
 title: '에버튼 대 선덜랜드, 순위 1점 차…600번째 경기에 경질 노래'
 description: '에버튼이 선덜랜드에 0-2로 져 리그 7경기째 승리가 없습니다. 바뀐 순위와 강등권 격차, 모예스 감독을 향한 야유를 정리했습니다.'
 pubDate: 2026-12-27
+category: sports
 tags: ['에버튼', '선덜랜드', '모예스', '프리미어리그 순위', '강등권']
 image: '/images/blog/2026-12-27-everton-sunderland-moyes-600th-news.jpg'
 imageAlt: '고개를 숙이고 있는 에버턴 감독 데이비드 모예스'

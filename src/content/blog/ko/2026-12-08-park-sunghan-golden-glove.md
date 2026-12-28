@@ -2,6 +2,7 @@
 title: '2위만 두 번, 박성한 첫 골든글러브…85.2% 압승 이유는?'
 description: 'SSG 박성한이 데뷔 첫 유격수 골든글러브를 받았습니다. 337표 중 287표를 얻은 비결과 시즌 기록, FA 일정까지 정리했습니다.'
 pubDate: 2026-12-08
+category: sports
 tags: ['박성한', '골든글러브', 'SSG 랜더스', 'KBO', '유격수']
 image: '/images/blog/2026-12-08-park-sunghan-golden-glove-news.jpg'
 imageAlt: '골든글러브 트로피와 꽃다발을 들고 수상 소감을 말하는 박성한'

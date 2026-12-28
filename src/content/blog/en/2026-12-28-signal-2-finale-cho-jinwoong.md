@@ -2,6 +2,7 @@
 title: 'Why tvN Kept a Retired Star in ‘Signal 2’ as the Finale Airs Tonight'
 description: 'Cho Jin-woong quit acting a year ago, yet he is the lead in tonight’s tvN finale. Inside the scandal, the AI replacement test and the ratings.'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['Signal 2', 'Cho Jin-woong', 'K-drama', 'tvN', 'Kim Hye-soo']
 image: '/images/blog/2026-12-28-signal-2-finale-cho-jinwoong-news.jpg'
 imageAlt: 'Cho Jin-woong as detective Lee Jae-han in the tvN drama Signal 2'

@@ -2,6 +2,7 @@
 title: 'Wembanyama Rolled His Ankle, Then Dropped 41 to Beat the Knicks'
 description: 'San Antonio shot 33.7% and still won 93-91 at Madison Square Garden on Christmas. The free-throw line and one four-point play explain how.'
 pubDate: 2026-12-26
+category: sports
 tags: ['NBA', 'Victor Wembanyama', 'San Antonio Spurs', 'New York Knicks', 'Christmas Day']
 image: '/images/blog/2026-12-26-wembanyama-41-knicks-christmas-news.jpg'
 imageAlt: 'Victor Wembanyama cups his ear after a three-pointer against the New York Knicks'

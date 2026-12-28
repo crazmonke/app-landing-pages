@@ -2,6 +2,7 @@
 title: '''독재'' 왜 검색어 됐나…이 대통령 심야 글 한 줄 논란 총정리'
 description: '이재명 대통령이 ''권한은 의사에 반해 강제할 수 있는 힘''이라고 쓰자 야권이 ''독재 선언''이라고 반발했습니다. 글의 맥락과 양쪽 주장, 헌법 쟁점을 정리했습니다.'
 pubDate: 2026-12-27
+category: politics
 tags: ['독재', '이재명', '장동혁', '한국은행 이전', '대통령 권한']
 image: '/images/blog/2026-12-27-president-authority-dictatorship-row-news.jpg'
 imageAlt: '발언하는 이재명 대통령의 옆모습 (12월 24일 청와대 수석보좌관회의)'

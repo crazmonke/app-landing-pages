@@ -2,6 +2,7 @@
 title: 'Paulo Bento Returns as Jeonbuk Coach: Why Fans Mention Lee Seung-woo'
 description: 'The coach who took South Korea to the 2022 World Cup knockout round is back, this time at K League giant Jeonbuk Hyundai. Contract, staff and the Lee Seung-woo angle explained.'
 pubDate: 2026-12-11
+category: sports
 tags: ['Paulo Bento', 'Jeonbuk Hyundai', 'Lee Seung-woo', 'K League', 'football']
 image: '/images/blog/2026-12-11-bento-jeonbuk-coach-news.jpg'
 imageAlt: 'Paulo Bento with arms crossed in front of a green Jeonbuk Hyundai welcome graphic'

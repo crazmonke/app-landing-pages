@@ -2,6 +2,7 @@
 title: 'Fouled, Then Ordered Off for a Minute: Why Liverpool Are Furious'
 description: 'Liverpool drew 1-1 at Hull after conceding while Joe Gomez was made to wait on the touchline. Here is how the one-minute injury rule works.'
 pubDate: 2026-12-27
+category: sports
 tags: ['Liverpool', 'Hull City', 'Joe Gomez', 'Premier League', 'Boxing Day']
 image: '/images/blog/2026-12-27-hull-liverpool-gomez-one-minute-rule-news.jpg'
 imageAlt: 'Liverpool defender Joe Gomez protesting during the match at Hull City'

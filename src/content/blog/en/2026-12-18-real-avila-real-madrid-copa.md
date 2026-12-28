@@ -2,6 +2,7 @@
 title: 'Real Ávila 1-3 Real Madrid: A Fourth-Tier Side''s Six Shots on Target'
 description: 'Real Madrid beat fourth-tier Real Ávila 3-1 to reach the Copa del Rey last 16, but the underdogs had their moments. Goals, stats and what comes next.'
 pubDate: 2026-12-18
+category: sports
 tags: ['Real Madrid', 'Real Ávila', 'Copa del Rey', 'Vinícius Júnior', 'football']
 image: '/images/blog/2026-12-18-real-avila-real-madrid-copa-news.jpg'
 imageAlt: 'Vinícius Júnior of Real Madrid shooting past the Real Ávila goalkeeper'

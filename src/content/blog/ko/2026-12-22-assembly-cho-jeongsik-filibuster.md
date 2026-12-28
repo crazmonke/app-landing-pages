@@ -2,6 +2,7 @@
 title: '조정식 의장 "유감"에도 아수라장, 합의한 법까지 막힌 이유'
 description: '대법원장 탄핵소추 뒤 처음 열린 22일 본회의가 고성으로 시작해 필리버스터로 이어졌습니다. 양쪽 주장과 밀린 법안 9건을 정리했습니다.'
 pubDate: 2026-12-22
+category: politics
 tags: ['조정식', '한준호', '필리버스터', '국회 본회의', '기촉법']
 image: '/images/blog/2026-12-22-assembly-cho-jeongsik-filibuster-news.jpg'
 imageAlt: '22일 국회 본회의장 의장석에 선 조정식 국회의장과 항의하는 국민의힘 의원들'

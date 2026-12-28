@@ -2,6 +2,7 @@
 title: '이민정, 가짜 이병헌 앞에서 웃음 폭발…"안 똑같다니까" 무슨 일?'
 description: '이민정이 유튜브 채널에서 황제성·김해준과 공포 방탈출에 도전했습니다. 두 사람이 이병헌 분장으로 등장한 장면이 화제가 된 이유를 정리했습니다.'
 pubDate: 2026-12-10
+category: entertainment
 tags: ['이민정', '이병헌', '김해준', '황제성', '이민정 MJ']
 image: '/images/blog/2026-12-10-lee-minjung-escape-room-news.jpg'
 imageAlt: '행사장에 함께 도착해 손을 흔드는 배우 이민정과 이병헌'

@@ -2,6 +2,7 @@
 title: 'Richarlison to Trabzonspor? Why Korea Cares About Son''s Old Teammate'
 description: 'Tottenham reportedly agreed to sell Richarlison to Trabzonspor for about a sixth of his 2022 fee. Here is the deal, what is still pending, and the Oh Hyeon-gyu angle.'
 pubDate: 2026-12-22
+category: sports
 tags: ['Son Heung-min', 'Richarlison', 'Tottenham', 'Trabzonspor', 'Oh Hyeon-gyu']
 image: '/images/blog/2026-12-22-richarlison-trabzonspor-deal-news.jpg'
 imageAlt: 'Son Heung-min and Richarlison smiling together during a goal celebration for Tottenham'

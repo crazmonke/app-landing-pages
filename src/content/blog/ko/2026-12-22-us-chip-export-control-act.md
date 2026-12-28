@@ -2,6 +2,7 @@
 title: '331대 0, 미국 AI칩 수출규제 통과…트럼프가 고민하는 이유'
 description: '미 하원이 대중국 반도체 수출규제 강화법을 331대 0으로 가결했습니다. 법안에 담긴 세 가지 규제와 트럼프의 선택지, 한국에 미칠 영향을 정리했습니다.'
 pubDate: 2026-12-22
+category: tech
 tags: ['수출규제', 'AI 반도체', '엔비디아', '미중 관계', '트럼프']
 image: '/images/blog/2026-12-22-us-chip-export-control-act-news.jpg'
 imageAlt: '9월 백악관 행사에 나란히 앉은 젠슨 황 엔비디아 CEO와 트럼프 대통령'

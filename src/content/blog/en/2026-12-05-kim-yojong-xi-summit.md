@@ -2,6 +2,7 @@
 title: 'Where Was Kim Ju Ae? Kim Yo Jong Sits In on Xi Talks'
 description: 'Kim Jong Un''s daughter Kim Ju Ae was not seen during his China state visit, while his sister Kim Yo Jong sat in on the talks with Xi Jinping.'
 pubDate: 2026-12-05
+category: politics
 tags: ['Kim Ju Ae', 'Kim Yo Jong', 'North Korea', 'China', 'Xi Jinping']
 image: '/images/blog/2026-12-05-kim-yojong-xi-summit-news.jpg'
 imageAlt: 'Photo from news coverage: Where Was Kim Ju Ae? Kim Yo Jong Sits In on Xi Talks'

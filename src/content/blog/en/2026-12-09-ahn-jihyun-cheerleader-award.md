@@ -2,6 +2,7 @@
 title: 'Why Japanese Fans Noticed Korean Cheerleader Ahn Ji-hyun'
 description: 'Cheerleader Ahn Ji-hyun drew Japanese media attention at a Korea-Japan baseball legends game in Seoul, days after winning a new cheerleader award.'
 pubDate: 2026-12-09
+category: sports
 tags: ['Ahn Ji-hyun', 'cheerleader', 'Korean baseball', 'CPBL', 'Korea-Japan']
 image: '/images/blog/2026-12-09-ahn-jihyun-cheerleader-award-news.jpg'
 imageAlt: 'Cheerleader Ahn Ji-hyun at an outdoor stage event'

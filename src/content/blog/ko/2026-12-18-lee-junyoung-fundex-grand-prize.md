@@ -2,6 +2,7 @@
 title: '이준영, 군대에서 대상 2관왕…아버지가 대신 받은 이유'
 description: '군 복무 중인 이준영이 ''포핸즈''로 펀덱스어워드 2026 출연자 대상과 남자 주연상을 받았습니다. 수상 배경과 시상식의 기준을 정리했습니다.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['이준영', '펀덱스어워드', '포핸즈', '신입사원 강회장', '드라마']
 image: '/images/blog/2026-12-18-lee-junyoung-fundex-grand-prize-news.jpg'
 imageAlt: '군복을 입고 거수경례하는 배우 이준영'

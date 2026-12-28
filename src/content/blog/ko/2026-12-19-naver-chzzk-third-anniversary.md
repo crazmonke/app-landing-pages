@@ -2,6 +2,7 @@
 title: '치지직 3주년, 이용자 3배 됐는데 5개월 새 30% 빠진 이유'
 description: '네이버 치지직이 출범 3주년을 맞았습니다. 374만 MAU의 의미와 SOOP과의 격차, 내년 오리지널 콘텐츠 전략을 숫자로 정리했습니다.'
 pubDate: 2026-12-19
+category: tech
 tags: ['치지직', '네이버', 'SOOP', '스트리밍', 'LCK']
 image: '/images/blog/2026-12-19-naver-chzzk-third-anniversary-news.jpg'
 imageAlt: '치지직 특별 스튜디오 무대에서 주먹을 들어 보이는 젠슨 황 엔비디아 CEO와 이해진 네이버 의장'

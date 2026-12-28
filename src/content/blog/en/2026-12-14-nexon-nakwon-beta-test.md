@@ -2,6 +2,7 @@
 title: 'Nexon''s Nakwon: Last Paradise sets a March beta. Zombie Seoul explained'
 description: 'Nexon showed a new Nakwon: Last Paradise trailer at The Game Awards 2026 and set a global Steam beta for March 11-15, 2027. What is new and how to join.'
 pubDate: 2026-12-14
+category: tech
 tags: ['Nakwon: Last Paradise', 'Nexon', 'The Game Awards', 'Extraction shooter', 'Steam']
 image: '/images/blog/2026-12-14-nexon-nakwon-beta-test-news.jpg'
 imageAlt: 'A Nakwon survivor character looking out over a ruined Seoul skyline and Namsan Tower at sunset'

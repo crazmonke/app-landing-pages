@@ -2,6 +2,7 @@
 title: 'Why Hyundai''s Union Cut Up Broadcast Gear Over a Kia Gift'
 description: 'A gift worth up to 400,000 won for Kia staff has led Hyundai Motor''s union to dismantle in-house broadcast equipment. What happened and what is unproven.'
 pubDate: 2026-12-16
+category: economy
 tags: ['Hyundai Motor', 'Kia', 'Labor union', 'Korea business', 'Industrial relations']
 image: '/images/blog/2026-12-16-hyundai-union-broadcast-equipment-news.jpg'
 imageAlt: 'The twin headquarters towers of Hyundai Motor and Kia'

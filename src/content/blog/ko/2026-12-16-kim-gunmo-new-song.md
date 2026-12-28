@@ -2,6 +2,7 @@
 title: '김건모 신곡 ''솔파미레도시라솔'', 제목에 숨은 이유는?'
 description: '김건모가 10년 만의 자작곡을 발표했습니다. 독특한 제목의 의미, 7월 신곡과의 차이, 피아노 대신 기타를 든 사연과 남은 공연 일정을 정리했습니다.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['김건모', '솔파미레도시라솔', '신곡', '콘서트', '가요']
 image: '/images/blog/2026-12-16-kim-gunmo-new-song-news.jpg'
 imageAlt: '악기가 놓인 작업실에서 의자에 앉아 웃고 있는 가수 김건모'

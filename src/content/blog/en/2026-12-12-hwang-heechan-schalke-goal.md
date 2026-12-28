@@ -2,6 +2,7 @@
 title: 'Hwang Hee-chan Ends 281-Day Drought, at His Old Club Hamburg'
 description: 'Hwang Hee-chan scored his first club goal in nine months as Schalke won 3-1 at Hamburg. What happened, why the gap was so long, and why Schalke still needs points.'
 pubDate: 2026-12-12
+category: sports
 tags: ['Hwang Hee-chan', 'Schalke 04', 'Bundesliga', 'Hamburg', 'Korean football']
 image: '/images/blog/2026-12-12-hwang-heechan-schalke-goal-news.jpg'
 imageAlt: 'Hwang Hee-chan smiling after scoring, wearing a green Schalke 04 away kit'

@@ -2,6 +2,7 @@
 title: 'Korea''s "Stealth Tax": Why a 2008 Line Still Hits Pay Rises'
 description: 'South Korea''s 35% income tax bracket still starts where it did in 2008. The government says no reform is decided. Here is the fight, in numbers.'
 pubDate: 2026-12-28
+category: economy
 tags: ['South Korea', 'Income tax', 'Bracket creep', 'Inflation', 'Korean economy']
 image: '/images/blog/2026-12-28-income-tax-bracket-2008-indexation-news.jpg'
 imageAlt: 'A session of the National Assembly finance committee in Seoul'

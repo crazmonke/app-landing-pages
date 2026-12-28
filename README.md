@@ -19,6 +19,7 @@ frontmatter:
 title: '글 제목'
 description: '검색 결과에 보일 한두 문장 요약'
 pubDate: 2026-11-26
+category: economy        # 분류 하나: politics, economy, society, world, entertainment, sports, tech
 tags: ['태그']
 sources:                 # 글 아래 "참고한 자료"로 표시됨
   - title: '출처 이름'
@@ -72,7 +73,11 @@ ANTHROPIC_API_KEY=... npm run draft
 ```
 src/pages/index.astro, en/   블로그 메인 (언어별 글 목록)
 src/pages/blog, en/blog      글 상세 (src/components/PostView.astro)
-src/i18n.ts                  언어 설정, 메뉴 문구
+src/pages/page, category     글 목록 2페이지부터(30개씩), 분류별 목록
+src/pages/archive, search    월별 보관함, 검색 (search-index.json 을 검색할 때만 내려받음)
+src/pages/404.astro          없는 주소 (이 파일이 없으면 홈이 200 으로 뜸)
+src/categories.ts            분류 목록과 이름
+src/i18n.ts                  언어 설정, 메뉴 문구, 한 페이지 글 수(PAGE_SIZE), 관련 글 고르기
 scripts/draft.mjs            트렌드 수집 / API 초안 생성 스크립트
 scripts/daily-draft-task.md  데스크톱 예약 작업 지시문
 src/pages/apps/index.astro   개발한 앱 목록 (public/apps.json을 빌드 때 읽음)

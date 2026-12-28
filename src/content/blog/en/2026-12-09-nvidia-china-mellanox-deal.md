@@ -2,6 +2,7 @@
 title: 'Jensen Huang Scandal: What Was Nvidia''s ''Non-Public'' China Deal?'
 description: 'Nvidia CEO Jensen Huang admitted a non-public agreement with China tied to the 2020 Mellanox deal. Here is what is known, what is not, and why Congress cares.'
 pubDate: 2026-12-09
+category: tech
 tags: ['Jensen Huang', 'Nvidia', 'Mellanox', 'US-China tech', 'export controls']
 image: '/images/blog/2026-12-09-nvidia-china-mellanox-deal-news.jpg'
 imageAlt: 'Nvidia CEO Jensen Huang speaking at a US Senate Banking Committee hearing'

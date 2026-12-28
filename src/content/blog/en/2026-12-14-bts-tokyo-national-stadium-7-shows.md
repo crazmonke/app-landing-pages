@@ -2,6 +2,7 @@
 title: 'BTS book Tokyo''s National Stadium seven times, a first. The numbers'
 description: 'BTS will end the Arirang world tour with seven shows at Tokyo''s MUFG Stadium in April 2027, plus two in Sapporo. Dates, crowd sizes and why it matters.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['BTS', 'Arirang tour', 'K-pop', 'Japan', 'Concerts']
 image: '/images/blog/2026-12-14-bts-tokyo-national-stadium-7-shows-news.jpg'
 imageAlt: 'The seven members of BTS performing on a stage with fireworks, fans holding light sticks in front'

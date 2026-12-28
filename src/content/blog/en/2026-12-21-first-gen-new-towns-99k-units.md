@@ -2,6 +2,7 @@
 title: 'Ilsan Up 6x, Bundang Left Wanting: Seoul''s New-Town Rebuild Quotas'
 description: 'Korea lifted next year''s cap for redevelopment zones in five first-generation new towns near Seoul to 99,017 homes. Ilsan gains most; Bundang residents say it is too little.'
 pubDate: 2026-12-21
+category: economy
 tags: ['Ilsan', 'Bundang', 'Redevelopment', 'Housing', 'South Korea']
 image: '/images/blog/2026-12-21-first-gen-new-towns-99k-units-news.jpg'
 imageAlt: 'Dense apartment blocks of a first-generation new town under a hazy sky'

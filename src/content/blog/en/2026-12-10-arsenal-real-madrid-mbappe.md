@@ -2,6 +2,7 @@
 title: 'Arsenal 2-4 Real Madrid: Six Goals Before Half-Time, Explained'
 description: 'Kylian Mbappé scored twice as José Mourinho''s Real Madrid won 4-2 at the Emirates to go top of the Champions League with six wins from six.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Arsenal', 'Real Madrid', 'Mbappe', 'Champions League', 'Mourinho']
 image: '/images/blog/2026-12-10-arsenal-real-madrid-mbappe-news.jpg'
 imageAlt: 'Real Madrid forward Kylian Mbappé celebrating a goal at the Emirates Stadium'

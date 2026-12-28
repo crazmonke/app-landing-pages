@@ -2,6 +2,7 @@
 title: 'Kia May Swap a R$6 Billion Tax Bill for Its First Brazil Plant'
 description: 'A Korean report says Kia has settled a 30-year Brazilian tax dispute by agreeing to build a factory. The strange history, and what is not confirmed.'
 pubDate: 2026-12-22
+category: economy
 tags: ['Kia', 'Brazil', 'BYD', 'Hyundai Motor Group', 'Auto Industry']
 image: '/images/blog/2026-12-22-kia-brazil-first-plant-news.jpg'
 imageAlt: 'Kias existing plant in Monterrey, Mexico, seen from above'

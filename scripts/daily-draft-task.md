@@ -61,12 +61,22 @@ Frontmatter (the same `sources` list in both files, at least 2 sources, only `ht
 title: '제목'
 description: '검색 결과에 보일 한두 문장 요약 (150자 이내)'
 pubDate: 2026-11-26
+category: <one of the values below>
 tags: ['태그1', '태그2']
 sources:
   - title: '출처 이름 또는 기사 제목'
     url: 'https://...'
 ---
 ```
+
+Pick exactly one `category` (same value in both files; any other value fails the build):
+- `politics`: government, parliament, courts and trials of public officials, North Korea, defense
+- `economy`: companies, markets, real estate, taxes, finance, cars, consumer prices
+- `society`: daily life, education, labor, transport, weather, local news, health policy
+- `world`: international news without a Korean focus
+- `entertainment`: TV, film, music, celebrities
+- `sports`: all sports, including athletes' contracts and transfers
+- `tech`: AI, IT, science, devices, games and esports
 
 Escape a single quote inside a YAML single-quoted string by doubling it (`''`).
 

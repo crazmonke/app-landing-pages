@@ -2,6 +2,7 @@
 title: 'Chris Paddack Left. Is 102-mph Bryan Mata Next for Samsung?'
 description: 'Former Red Sox prospect Bryan Mata is reportedly flying to Korea for a medical before signing with a KBO club. Why Samsung is the favorite, and the risks.'
 pubDate: 2026-12-16
+category: sports
 tags: ['Bryan Mata', 'Chris Paddack', 'Samsung Lions', 'KBO', 'Yomiuri Giants']
 image: '/images/blog/2026-12-16-bryan-mata-kbo-samsung-medical-news.jpg'
 imageAlt: 'Bryan Mata holding up his glove in a Boston Red Sox uniform'

@@ -2,6 +2,7 @@
 title: 'Han Ji-min in Tears? Inside Yoo Jae-suk''s YouTube Awards Night'
 description: 'Actor Yoon Kyung-ho won the grand prize at the 4th Pinggyego Awards with 60.6% of fan votes. Han Ji-min''s group selfie with Park Bo-young and Han Hyo-joo went viral.'
 pubDate: 2026-12-21
+category: entertainment
 tags: ['Han Ji-min', 'Pinggyego', 'Yoon Kyung-ho', 'Yoo Jae-suk', 'K-Entertainment']
 image: '/images/blog/2026-12-21-pinggyego-awards-yoon-kyungho-news.jpg'
 imageAlt: 'Actor Yoon Kyung-ho in a white suit giving his acceptance speech at the Pinggyego Awards'

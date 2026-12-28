@@ -2,6 +2,7 @@
 title: 'When Do Korean Kids Figure Out Santa? 71% of Parents Say Third Grade'
 description: 'A Korean survey of 587 parents says the Santa secret ends in third grade, usually thanks to friends. But the presents keep coming for years.'
 pubDate: 2026-12-17
+category: society
 tags: ['Santa Claus', 'Christmas', 'South Korea', 'Parenting', 'Survey']
 image: '/images/blog/2026-12-17-santa-secret-third-grade-survey-news.jpg'
 imageAlt: 'Giant inflatable Santa Claus figures climbing the outside wall of a building'

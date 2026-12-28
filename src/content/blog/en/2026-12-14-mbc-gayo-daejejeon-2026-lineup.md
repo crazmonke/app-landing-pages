@@ -2,6 +2,7 @@
 title: 'MBC Gayo Daejejeon 2026: All 37 Acts and Karina''s MC Debut'
 description: 'MBC revealed the 37-act lineup and MCs for its New Year''s Eve K-pop show, Gayo Daejejeon: Shout Out. Here is the full list and what to expect.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['MBC Gayo Daejejeon', 'K-pop', 'Karina', 'aespa', 'year-end music shows']
 image: '/images/blog/2026-12-14-mbc-gayo-daejejeon-2026-lineup-news.jpg'
 imageAlt: 'aespa''s Karina, one of the three MCs of the 2026 MBC Gayo Daejejeon'

@@ -2,6 +2,7 @@
 title: 'Korea''s Top Delivery App Firm Is Now Just Baemin. Is Uber Next?'
 description: 'Woowa Brothers, the company behind South Korea''s biggest food delivery app, will become Baemin in January, while Uber closes in on its German parent.'
 pubDate: 2026-12-23
+category: economy
 tags: ['Baemin', 'Uber', 'Delivery Hero', 'Food delivery', 'South Korea business']
 image: '/images/blog/2026-12-23-woowa-brothers-renamed-baemin-news.jpg'
 imageAlt: 'Woowa Brothers CEO Kim Bum-seok on stage beside the new BAEMIN company name'

@@ -2,6 +2,7 @@
 title: 'MLB 37홈런 타자 벨라스케스, KBO 아닌 DeNA행…배경엔 지명타자'
 description: '휴스턴에서 풀려난 외야수 넬슨 벨라스케스가 일본 요코하마 DeNA에 입단한다는 보도가 나왔습니다. 성적, 계약 배경, 센트럴리그 지명타자 도입을 정리했습니다.'
 pubDate: 2026-12-14
+category: sports
 tags: ['넬슨 벨라스케스', '요코하마 DeNA', '일본프로야구', '외국인 타자', '지명타자']
 image: '/images/blog/2026-12-14-velazquez-dena-baystars-news.jpg'
 imageAlt: '휴스턴 애스트로스 유니폼을 입고 더그아웃에서 동료들과 하이파이브하는 넬슨 벨라스케스'

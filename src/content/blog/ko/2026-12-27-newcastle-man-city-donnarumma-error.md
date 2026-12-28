@@ -2,6 +2,7 @@
 title: '맨시티 이겼는데 왜 난리? 상대에게 공 던져준 돈나룸마'
 description: '맨시티가 뉴캐슬을 2-1로 꺾고 2위를 되찾았지만 화제는 돈나룸마의 실수입니다. 리그 최다 4번째 실점 실책과 주전 경쟁을 정리했습니다.'
 pubDate: 2026-12-27
+category: sports
 tags: ['맨시티', '뉴캐슬', '돈나룸마', '도쿠', '프리미어리그']
 image: '/images/blog/2026-12-27-newcastle-man-city-donnarumma-error-news.jpg'
 imageAlt: '뉴캐슬전 실수 뒤 머리를 감싸 쥔 맨체스터 시티 골키퍼 돈나룸마'

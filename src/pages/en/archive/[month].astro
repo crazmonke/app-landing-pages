@@ -1,0 +1,9 @@
+---
+import ArchiveMonth from '../../../components/ArchiveMonth.astro';
+import { getMonths } from '../../../i18n';
+
+export async function getStaticPaths() {
+  return [...(await getMonths('en')).keys()].map((month) => ({ params: { month } }));
+}
+---
+<ArchiveMonth lang="en" month={Astro.params.month} />

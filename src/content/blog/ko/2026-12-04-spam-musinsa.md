@@ -2,6 +2,7 @@
 title: '스팸 티셔츠 나온다? CJ제일제당×무신사 협업 총정리'
 description: 'CJ제일제당이 무신사 스탠다드 무탠꾸와 손잡고 스팸 디자인 티셔츠를 만듭니다. 30종 디자인, 장소, 이벤트, 협업 이유를 정리했습니다.'
 pubDate: 2026-12-04
+category: economy
 tags: ['스팸', 'CJ제일제당', '무신사', '무탠꾸', '콜라보']
 image: '/images/blog/2026-12-04-spam-musinsa-news.jpg'
 imageAlt: '스팸 티셔츠 나온다? CJ제일제당×무신사 협업 총정리 관련 기사 사진'

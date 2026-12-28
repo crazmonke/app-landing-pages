@@ -2,6 +2,7 @@
 title: '국민은행 36억 금융사고, 8월에도 36억? 다른 사건인 이유'
 description: 'KB국민은행이 22일 직원의 업무상 배임 혐의로 35억9842만원 규모 금융사고를 공시했습니다. 8월 사고와의 차이, 손실 규모를 정리했습니다.'
 pubDate: 2026-12-22
+category: economy
 tags: ['국민은행', 'KB국민은행', '금융사고', '업무상 배임', '내부통제']
 image: '/images/blog/2026-12-22-kb-bank-3-6-billion-breach-news.jpg'
 imageAlt: 'KB국민은행 영업점 간판'

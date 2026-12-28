@@ -2,6 +2,7 @@
 title: '인도 vs 스리랑카, 100점 타자 둘 나오고도 진 이유는?'
 description: '인도가 스리랑카와의 크리켓 ODI 시리즈에서 먼저 졌습니다. 340점을 내고도 진 1차전과 로히트 샤르마의 2경기 연속 센추리, 남은 관전 포인트를 정리했습니다.'
 pubDate: 2026-12-16
+category: sports
 tags: ['인도 스리랑카', '크리켓', '로히트 샤르마', '비라트 콜리', 'ODI']
 image: '/images/blog/2026-12-16-india-sri-lanka-second-odi-news.jpg'
 imageAlt: '벵갈루루 경기에서 배트를 휘두르는 인도 크리켓 대표팀 타자 로히트 샤르마'

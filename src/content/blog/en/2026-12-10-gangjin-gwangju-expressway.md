@@ -2,6 +2,7 @@
 title: 'Gangjin-Gwangju Expressway Opens: 65 Minutes Cut to 31?'
 description: 'A new 51 km expressway linking Gwangju with Gangjin in Korea''s southwest opens this month. Route, travel times, opening-date confusion and local worries explained.'
 pubDate: 2026-12-10
+category: society
 tags: ['Gangjin-Gwangju Expressway', 'Gangjin', 'Haenam', 'South Korea', 'Transport']
 image: '/images/blog/2026-12-10-gangjin-gwangju-expressway-news.jpg'
 imageAlt: 'The new Gangjin-Gwangju expressway running straight through rice fields and hills before opening'

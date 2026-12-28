@@ -2,6 +2,7 @@
 title: '포항 vs 상하이 하이강 ACLE 프리뷰'
 description: '포항 스틸러스가 12월 1일 AFC 챔피언스리그 엘리트에서 상하이 하이강을 상대합니다. 최근 흐름과 맞대결 기록 등 알려진 내용을 정리했습니다.'
 pubDate: 2026-12-01
+category: sports
 tags: ['포항 스틸러스', '상하이 하이강', 'ACLE', 'K리그']
 image: '/images/blog/2026-12-01-pohang-shanghai-port-acle.jpg'
 imageAlt: '경기장에 입장하는 포항 서포터즈'

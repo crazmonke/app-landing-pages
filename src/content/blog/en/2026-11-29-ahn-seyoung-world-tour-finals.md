@@ -2,6 +2,7 @@
 title: 'An Se-young Chases a 12th Title at BWF Finals'
 description: 'World No. 1 An Se-young enters the BWF World Tour Finals in Hangzhou as the second seed, with a record 12th title and a 60-match winning streak in reach.'
 pubDate: 2026-11-29
+category: sports
 tags: ['An Se-young', 'Badminton', 'BWF', 'World Tour Finals']
 image: '/images/blog/2026-11-29-ahn-seyoung-world-tour-finals-news.jpg'
 imageAlt: 'Photo from news coverage: An Se-young Chases a 12th Title at BWF Finals'

@@ -2,6 +2,7 @@
 title: 'Why Japan Plans to Cut 10,000 Ground Troops, Explained'
 description: 'Japan''s Defense Ministry reportedly plans to shrink the Ground Self-Defense Force by 10,000 over a decade and lean on AI and drones. Here is the background.'
 pubDate: 2026-12-07
+category: world
 tags: ['Japan', 'Self-Defense Forces', 'drones', 'defense', 'demographics']
 image: '/images/blog/2026-12-07-jgsdf.jpg'
 imageAlt: 'Japan Ground Self-Defense Force members'

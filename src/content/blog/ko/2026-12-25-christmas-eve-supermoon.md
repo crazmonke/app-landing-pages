@@ -2,6 +2,7 @@
 title: '크리스마스 슈퍼문 놓쳤다면? 오늘 밤 달도 볼만한 이유'
 description: '24일 뜬 슈퍼문은 2018년 이후 가장 가까운 보름달이었습니다. 놓쳤어도 오늘 볼 수 있는 이유와 474년의 진짜 의미를 정리했습니다.'
 pubDate: 2026-12-25
+category: society
 tags: ['슈퍼문', '달', '보름달', '크리스마스', '천문']
 image: '/images/blog/2026-12-25-christmas-eve-supermoon-news.jpg'
 imageAlt: '이탈리아 몰페타의 옛 건물 위로 떠오른 주황빛 슈퍼문'

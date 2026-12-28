@@ -2,6 +2,7 @@
 title: '미스터트롯4 17일 첫방, 조영수 5년 만 복귀…뭐가 달라졌나'
 description: 'TV조선 미스터트롯4가 17일 밤 10시 첫 방송합니다. 조영수의 마스터 복귀, 현역 대 비현역 대결 등 달라진 점을 한눈에 정리했습니다.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['미스터트롯4', '조영수', 'TV조선', '트로트', '오디션']
 image: '/images/blog/2026-12-08-mister-trot-4-cho-youngsoo-news.jpg'
 imageAlt: '미스터트롯4 로고 앞에서 포즈를 취한 작곡가 조영수'

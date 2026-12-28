@@ -2,6 +2,7 @@
 title: 'GC Green Cross MS CEO Accused of Verbal Abuse: What the Tape Shows'
 description: 'YTN aired a recording it says captures the CEO of a GC Green Cross affiliate swearing at and threatening staff. The group has launched an investigation.'
 pubDate: 2026-12-14
+category: society
 tags: ['GC Green Cross', 'workplace bullying', 'gapjil', 'Korea business']
 image: '/images/blog/2026-12-14-gc-ms-ceo-verbal-abuse-news.jpg'
 imageAlt: 'Profile photo of Kim Yeon-geun, CEO of GC Green Cross MS'

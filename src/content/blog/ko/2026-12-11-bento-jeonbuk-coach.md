@@ -2,6 +2,7 @@
 title: '벤투가 전북 감독으로…이승우 검색 폭발한 이유는?'
 description: '2022 월드컵 16강을 이끈 파울루 벤투가 전북 현대 감독으로 4년 만에 한국에 돌아옵니다. 계약 조건, 코치진, 이승우와의 인연까지 한눈에 정리했습니다.'
 pubDate: 2026-12-11
+category: sports
 tags: ['벤투', '전북현대', '이승우', 'K리그', '축구']
 image: '/images/blog/2026-12-11-bento-jeonbuk-coach-news.jpg'
 imageAlt: '전북 현대 초록 배경 앞에서 팔짱을 낀 파울루 벤투 감독'

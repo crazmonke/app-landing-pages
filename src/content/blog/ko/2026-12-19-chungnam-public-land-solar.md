@@ -2,6 +2,7 @@
 title: '태양광 발전으로 임대료 10배? 충남 햇빛연금의 진짜 계산'
 description: '충남도가 도유지에 116MW 태양광 단지를 추진합니다. 20년 수익 전망과 주민 몫 300억 원, 아직 정해지지 않은 점을 정리했습니다.'
 pubDate: 2026-12-19
+category: society
 tags: ['태양광 발전', '충남도', '햇빛연금', '아산', '당진']
 image: '/images/blog/2026-12-19-chungnam-public-land-solar-news.jpg'
 imageAlt: '충남도청에서 태양광 집적화단지 업무협약서를 들고 선 충남도와 참여 기관 관계자들'

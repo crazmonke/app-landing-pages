@@ -2,6 +2,7 @@
 title: '"수능 만점도 떨어진다?" 강성태가 서울대 정시 내신 40%에 분노한 이유'
 description: '공부의신 강성태 대표가 서울대 2028학년도 정시 교과역량평가 40% 확대를 비판했습니다. 무엇이 바뀌는지, 서울대의 설명과 양측 논리를 정리했습니다.'
 pubDate: 2026-12-12
+category: society
 tags: ['강성태', '서울대 정시', '교과역량평가', '2028 대입', '입시']
 image: '/images/blog/2026-12-12-kang-sungtae-snu-jeongsi-news.jpg'
 imageAlt: '마이크 앞에서 이야기하는 강성태 공부의신 대표'

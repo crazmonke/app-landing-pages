@@ -2,6 +2,7 @@
 title: 'Bae Jung-dae to Doosan: Why KBO Teams Use a Sign-and-Trade'
 description: 'KT Wiz signed free agent Bae Jung-dae for up to 1.4 billion won, then traded him straight to Doosan. How the deal works and why it was structured this way.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Bae Jung-dae', 'Doosan Bears', 'KT Wiz', 'KBO', 'Free Agency']
 image: '/images/blog/2026-12-21-bae-jungdae-doosan-sign-and-trade-news.jpg'
 imageAlt: 'Bae Jung-dae running the bases in a KT Wiz uniform'

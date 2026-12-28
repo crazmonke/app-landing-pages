@@ -2,6 +2,7 @@
 title: 'Koo Ja-wook''s Record $23M Move to SSG: Why He Left Samsung'
 description: 'Korean baseball star Koo Ja-wook signed the richest contract in KBO history, 30.8 billion won over eight years, and explained why he left the Samsung Lions for SSG.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Koo Ja-wook', 'SSG Landers', 'KBO', 'Samsung Lions', 'free agency']
 image: '/images/blog/2026-12-10-koo-jawook-ssg-intro-news.jpg'
 imageAlt: 'Koo Ja-wook speaking into a microphone in an SSG Landers jersey at his introductory press conference'

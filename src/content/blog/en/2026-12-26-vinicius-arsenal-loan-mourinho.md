@@ -2,6 +2,7 @@
 title: 'Vinícius to Arsenal on Loan? Why Mourinho Reportedly Said No Sales'
 description: 'Sky Sports says Real Madrid would hear January loan offers for Vinícius Júnior. Another report says José Mourinho wants nobody sold. We compare them.'
 pubDate: 2026-12-26
+category: sports
 tags: ['Vinicius Junior', 'Jose Mourinho', 'Arsenal', 'Real Madrid', 'transfer window']
 image: '/images/blog/2026-12-26-vinicius-arsenal-loan-mourinho-news.jpg'
 imageAlt: 'Vinícius Júnior sitting on the bench with his hand on his chin'

@@ -2,6 +2,7 @@
 title: 'US Presses Korea Over Coupang Fines: Explained'
 description: 'A US State Department official says Washington is weighing responses to Korean fines on Coupang. What was fined, what the US said and what to watch next.'
 pubDate: 2026-11-28
+category: economy
 tags: ['Coupang', 'Korea', 'US-Korea trade', 'antitrust']
 image: '/images/blog/2026-11-28-us-pressure-korea-fines-news.jpg'
 imageAlt: 'Photo from news coverage: US Presses Korea Over Coupang Fines: Explained'

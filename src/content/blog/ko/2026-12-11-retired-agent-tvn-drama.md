@@ -2,6 +2,7 @@
 title: '국정원 전설이 세차장 사장? 은퇴요원+관리팀 총정리'
 description: '차승원·김도훈 주연 tvN 새 월화드라마 은퇴요원+관리팀이 2027년 1월 4일 첫 방송됩니다. 줄거리, 캐릭터, 티저 속 하이드 떡밥까지 한눈에 정리했습니다.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['은퇴요원+관리팀', '차승원', '김도훈', 'tvN', '드라마']
 image: '/images/blog/2026-12-11-retired-agent-tvn-drama-news.jpg'
 imageAlt: '정장에 뿔테 안경을 쓴 김도훈과 차승원의 흑백 히든 파트너 포스터'

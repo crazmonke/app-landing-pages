@@ -2,6 +2,7 @@
 title: '이라크 유조선 잇단 피격, "곧 온다"는 천궁-II는 언제 오나'
 description: '이라크 바스라 앞바다에서 유조선이 드론 공격을 잇달아 받았습니다. 배후를 둘러싼 엇갈린 주장과 한국산 천궁-II 도입 상황을 정리했습니다.'
 pubDate: 2026-12-28
+category: world
 tags: ['이라크', '천궁-II', '바스라', '유조선', '드론']
 image: '/images/blog/2026-12-28-iraq-tanker-attacks-cheongung-news.jpg'
 imageAlt: '이라크 바스라 원유 터미널에서 원유를 싣는 유조선들(자료 사진)'

@@ -2,6 +2,7 @@
 title: 'Why the Padres Bet on Ryan Weiss After a 7.62 ERA'
 description: 'He was an ace in Korea and a flop in Houston. The numbers behind San Diego giving Ryan Weiss a major league deal, and the pitch he may need to change.'
 pubDate: 2026-12-20
+category: sports
 tags: ['Ryan Weiss', 'San Diego Padres', 'Hanwha Eagles', 'MLB', 'KBO']
 image: '/images/blog/2026-12-20-ryan-weiss-padres-news.jpg'
 imageAlt: 'Ryan Weiss pitching for the Houston Astros'

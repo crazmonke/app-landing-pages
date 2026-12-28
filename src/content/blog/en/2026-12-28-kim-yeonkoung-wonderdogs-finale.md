@@ -2,6 +2,7 @@
 title: 'Kim Yeon-koung''s Reality TV Team Lost the Finale and Its Pro Dream'
 description: 'Wonderdogs lost 3-2 to a real V-League club, and a sponsor deal fell through just before the finale. Is there any chance of a season three?'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['Kim Yeon-koung', 'Wonderdogs', 'Korean volleyball', 'Korean variety show', 'MBC']
 image: '/images/blog/2026-12-28-kim-yeonkoung-wonderdogs-finale-news.jpg'
 imageAlt: 'Coach Kim Yeon-koung applauding in the finale of her MBC volleyball show'

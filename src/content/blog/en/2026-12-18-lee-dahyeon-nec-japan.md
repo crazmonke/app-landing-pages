@@ -2,6 +2,7 @@
 title: '''Not Even Top Three in Asia'': Why Lee Da-hyeon Left Korea for Japan'
 description: 'Korean volleyball star Lee Da-hyeon says the game at home has slipped since Kim Yeon-koung retired. What she said, and how her season in Japan is going.'
 pubDate: 2026-12-18
+category: sports
 tags: ['Lee Da-hyeon', 'volleyball', 'NEC Red Rockets', 'Kim Yeon-koung', 'SV.League']
 image: '/images/blog/2026-12-18-lee-dahyeon-nec-japan-news.jpg'
 imageAlt: 'Lee Da-hyeon (No. 22) celebrating with NEC teammates at the Club World Championship'

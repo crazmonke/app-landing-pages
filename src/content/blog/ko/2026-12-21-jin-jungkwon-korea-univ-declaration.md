@@ -2,6 +2,7 @@
 title: '"지금은 너희들이 전두환" 진중권, 고대 시국선언 논란 왜?'
 description: '고려대생 2000여명의 대법원장 탄핵소추 규탄 결의를 두고 "출신 계급의 결과"라는 해석이 나오자 진중권 교수가 정면 반박했습니다. 논쟁 구도를 정리했습니다.'
 pubDate: 2026-12-21
+category: politics
 tags: ['진중권', '고려대', '시국선언', '조희대 탄핵', '김동춘']
 image: '/images/blog/2026-12-21-jin-jungkwon-korea-univ-declaration-news.jpg'
 imageAlt: '밤에 고려대 학생들이 깃발을 들고 학생총회가 열리는 광장으로 향하는 모습'

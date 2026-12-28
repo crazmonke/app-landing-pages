@@ -2,6 +2,7 @@
 title: 'LPBA 당구 결승 박정현 vs 김진아, 김가영·스롱 다 떨어진 이유'
 description: '하림 LPBA 챔피언십 결승은 박정현과 김진아의 대결입니다. 스롱의 김가영 설욕, 박정현의 풀세트 역전, 김진아의 데뷔 첫 결승까지 한눈에 정리했습니다.'
 pubDate: 2026-12-12
+category: sports
 tags: ['LPBA', '당구', '박정현', '김진아', '스롱 피아비']
 image: '/images/blog/2026-12-12-lpba-7th-tour-final-news.jpg'
 imageAlt: 'LPBA 7차 투어 경기장에서 큐를 겨누는 선수의 모습'

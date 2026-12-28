@@ -2,6 +2,7 @@
 title: '넷플릭스 크리스마스 신작 총정리, 해리 포터는 왜 없을까?'
 description: '크로스 2, 클리프 부스, 에밀리 마지막 시즌까지 넷플릭스 연휴 신작을 공개일과 취향별로 정리했습니다. 해리 포터 드라마를 볼 곳도 담았습니다.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['넷플릭스', '크로스2', '클리프 부스', '에밀리 파리에 가다', 'OTT']
 image: '/images/blog/2026-12-25-netflix-christmas-new-releases-news.jpg'
 imageAlt: '넷플릭스 영화 크로스 2의 한 장면 속 황정민(왼쪽)과 염정아'

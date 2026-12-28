@@ -2,6 +2,7 @@
 title: '일산 6배, 분당은 왜 찔끔? 1기 신도시 재건축 물량 한눈에'
 description: '국토부가 내년 1기 신도시 특별정비구역 지정 가능 물량을 9만9017가구로 늘렸습니다. 일산은 6배 넘게 늘었지만 분당은 "너무 적다"는 반응이 나옵니다.'
 pubDate: 2026-12-21
+category: economy
 tags: ['일산신도시', '1기 신도시', '재건축', '분당', '특별정비구역']
 image: '/images/blog/2026-12-21-first-gen-new-towns-99k-units-news.jpg'
 imageAlt: '희뿌연 하늘 아래 빼곡히 들어선 1기 신도시 아파트 단지 모습'

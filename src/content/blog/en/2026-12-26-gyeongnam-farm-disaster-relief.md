@@ -2,6 +2,7 @@
 title: 'Korea''s "Disaster Relief" Trend: Who Actually Gets the 3.7B Won?'
 description: 'A South Korean province is paying 3.69 billion won to spinach and apple growers hit by freak weather. The average works out to about 750,000 won a farm.'
 pubDate: 2026-12-26
+category: society
 tags: ['South Korea', 'disaster relief', 'farming', 'climate', 'Gyeongnam']
 image: '/images/blog/2026-12-26-gyeongnam-farm-disaster-relief-news.jpg'
 imageAlt: 'An apple with split skin on a tree at a farm in South Gyeongsang Province'

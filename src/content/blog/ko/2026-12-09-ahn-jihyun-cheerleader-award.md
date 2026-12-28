@@ -2,6 +2,7 @@
 title: '치어리더 안지현, 日 매체까지 주목한 이유…한일 OB전 응원 화제'
 description: '치어리더 안지현이 고척돔 한일 레전드 경기 응원으로 일본 매체의 주목을 받았습니다. 대만 활동과 스포츠서울 치어리더상 수상까지 정리했습니다.'
 pubDate: 2026-12-09
+category: sports
 tags: ['안지현', '치어리더', '한일 드림 플레이어즈 게임', '대만 프로야구', '고척스카이돔']
 image: '/images/blog/2026-12-09-ahn-jihyun-cheerleader-award-news.jpg'
 imageAlt: '야외 무대 행사에 참석한 치어리더 안지현'

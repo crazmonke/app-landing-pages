@@ -2,6 +2,7 @@
 title: 'Málaga 0-6 Barcelona: 68 Goals in 17 Games and an 11-Point Lead'
 description: 'Barcelona thrashed bottom side Málaga 6-0 for a 10th straight win. Goals, key numbers, the updated LaLiga standings and what to watch next.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Barcelona', 'Málaga', 'LaLiga', 'Fermín López', 'Football']
 image: '/images/blog/2026-12-13-barcelona-malaga-6-0-news.jpg'
 imageAlt: 'Barcelona''s Fermín López celebrating a goal with his arms spread wide'

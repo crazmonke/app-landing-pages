@@ -2,6 +2,7 @@
 title: 'North Korea Opens Factories in 5 Regions. Where Are the Hospitals?'
 description: 'North Korea opened new plants in five regions on one day, including Kaesong’s Panmun district. The hospitals it promised this year have yet to appear.'
 pubDate: 2026-12-17
+category: politics
 tags: ['North Korea', 'Kim Jong-un', '20x10 policy', 'Kaesong', 'Economy']
 image: '/images/blog/2026-12-17-north-korea-five-factories-hospitals-news.jpg'
 imageAlt: 'North Koreans gathered outside a new service complex in Taean district, Nampo'

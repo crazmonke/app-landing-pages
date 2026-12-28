@@ -2,6 +2,7 @@
 title: '주하이 에어쇼 총정리, 드론 10만대·로봇 병사에 美 준장까지'
 description: '중국 주하이 에어쇼에서 연 10만 대 공격 드론 생산 계획, 군용 휴머노이드 로봇, 드론 항모, 신형 엔진이 공개됐습니다. 무엇이 나왔고 어디까지가 과시인지 정리했습니다.'
 pubDate: 2026-12-13
+category: world
 tags: ['주하이 에어쇼', '중국', '드론', '휴머노이드 로봇', '방산']
 image: '/images/blog/2026-12-13-zhuhai-airshow-china-drones-news.jpg'
 imageAlt: '주하이 에어쇼 야외 전시장에 미사일과 함께 전시된 중국 WL-X 무인기'

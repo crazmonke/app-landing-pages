@@ -2,6 +2,7 @@
 title: 'Chen Yufei Beats Sindhu as Wang Zhiyi Stumbles at World Tour Finals'
 description: 'Day one in Hangzhou: Chen Yufei edged PV Sindhu, Wang Zhiyi lost to Tomoka Miyazaki, and An Se-young stretched her streak to 56 wins.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Chen Yufei', 'Wang Zhiyi', 'An Se-young', 'BWF World Tour Finals', 'Badminton']
 image: '/images/blog/2026-12-10-chen-yufei-world-tour-finals-news.jpg'
 imageAlt: 'Chinese badminton player Chen Yufei clenching her fist during a match'

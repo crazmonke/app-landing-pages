@@ -2,6 +2,7 @@
 title: 'Ha Jung-woo marries Cha Jung-won: inside the star-studded Seoul wedding'
 description: 'Korean actor-director Ha Jung-woo married actress Cha Jung-won at a private ceremony in Seoul. Who hosted, who sang, who came, and why it trended.'
 pubDate: 2026-12-14
+category: entertainment
 tags: ['Ha Jung-woo', 'Cha Jung-won', 'K-entertainment', 'Korean film', 'Celebrity wedding']
 image: '/images/blog/2026-12-14-ha-jungwoo-cha-jungwon-wedding-news.jpg'
 imageAlt: 'Actor Ha Jung-woo (left) and actress Cha Jung-won (right) at public events'

@@ -2,6 +2,7 @@
 title: '고경표 약식기소, 재판 안 받는 이유? 치상 혐의 빠진 배경'
 description: '음주운전 혐의를 받는 배우 고경표가 24일 약식기소됐습니다. 약식기소의 뜻, 치상 혐의가 빠진 이유, 남은 절차와 방송가 영향을 정리했습니다.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['고경표', '약식기소', '음주운전', '공소청', '보검 매직컬']
 image: '/images/blog/2026-12-24-go-kyungpyo-summary-indictment-news.jpg'
 imageAlt: '11월 23일 마포경찰서에 출석하며 취재진 질문을 받는 배우 고경표'

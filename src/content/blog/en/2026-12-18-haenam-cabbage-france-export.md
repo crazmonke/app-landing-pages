@@ -2,6 +2,7 @@
 title: 'Korea Has Too Much Cabbage. One Container Just Left for Paris'
 description: 'Haenam cabbage is heading to France for the first time, in a year when Korean cabbage prices collapsed. What 3.5 tons means, in numbers.'
 pubDate: 2026-12-18
+category: economy
 tags: ['cabbage', 'Haenam', 'kimchi', 'Korean food', 'exports']
 image: '/images/blog/2026-12-18-haenam-cabbage-france-export-news.jpg'
 imageAlt: 'Boxes labeled Korean cabbage stacked on pallets for export to France'

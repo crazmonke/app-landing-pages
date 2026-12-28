@@ -2,6 +2,7 @@
 title: '"군대 안 간다" 이기혁 또 사과…병역특례 폐지, 진짜 될까?'
 description: '아시안게임 금메달 뒤 "군대 안 간다" 발언으로 논란이 된 이기혁이 다시 사과했습니다. 병무청 연구용역의 아시안게임 특례 제외 권고와 여론을 정리했습니다.'
 pubDate: 2026-12-08
+category: sports
 tags: ['이기혁', '병역특례', '아시안게임', '병무청', '체육요원']
 image: '/images/blog/2026-12-08-lee-gihyuk-military-exemption-news.jpg'
 imageAlt: '아시안게임 시상대의 축구대표팀과 취재진 앞에서 인터뷰하는 이기혁'

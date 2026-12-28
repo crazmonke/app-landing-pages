@@ -2,6 +2,7 @@
 title: 'Why a 43-Year-Old KBO Star Turned Down the Bigger Offer'
 description: 'Choi Hyoung-woo says Kia offered more money, but he chose the Samsung Lions. The guaranteed second year, the real cost and how it turned out.'
 pubDate: 2026-12-16
+category: sports
 tags: ['Choi Hyoung-woo', 'Samsung Lions', 'Kia Tigers', 'KBO', 'Baseball']
 image: '/images/blog/2026-12-16-choi-hyoungwoo-samsung-return-news.jpg'
 imageAlt: 'Choi Hyoung-woo of the Samsung Lions bowing to the crowd with his helmet off'

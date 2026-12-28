@@ -2,6 +2,7 @@
 title: 'Ex-Minister Lee Sang-min Faces Final Martial Law Ruling on Dec 14'
 description: 'South Korea''s Supreme Court will rule on December 14 on former interior minister Lee Sang-min, sentenced to nine years over martial law orders to cut power to media.'
 pubDate: 2026-12-10
+category: politics
 tags: ['Lee Sang-min', 'Supreme Court', 'martial law', 'South Korea', 'Yoon Suk Yeol']
 image: '/images/blog/2026-12-10-lee-sangmin-supreme-court-ruling-news.jpg'
 imageAlt: 'Former interior minister Lee Sang-min seated in a courtroom'

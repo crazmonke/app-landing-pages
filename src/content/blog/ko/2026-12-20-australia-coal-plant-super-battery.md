@@ -2,6 +2,7 @@
 title: '석탄발전소 자리에 축구장 20개 크기 배터리, 호주는 왜?'
 description: '호주가 옛 석탄발전소 터에 850MW급 초대형 배터리를 세워 전면 가동했습니다. 정전을 막는 원리와 대정전을 겪은 남호주의 선택, 남은 갈등을 정리했습니다.'
 pubDate: 2026-12-20
+category: world
 tags: ['에너지', '재생에너지', '호주', '워라타 슈퍼 배터리', 'ESS']
 image: '/images/blog/2026-12-20-australia-coal-plant-super-battery-news.jpg'
 imageAlt: '파란 하늘 아래 흰색 컨테이너형 배터리가 줄지어 선 워라타 슈퍼 배터리 시설'

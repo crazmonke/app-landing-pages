@@ -2,6 +2,7 @@
 title: 'Why Are Korean Students Rallying Over a Judge''s Impeachment?'
 description: 'Students at three more Korean universities voted overwhelmingly to condemn the impeachment of Chief Justice Cho Hee-dae. A march on parliament is set for Dec. 23.'
 pubDate: 2026-12-22
+category: politics
 tags: ['Cho Hee-dae', 'South Korea', 'Impeachment', 'Student protest', 'Yonsei University']
 image: '/images/blog/2026-12-22-campus-assembly-impeachment-rally-news.jpg'
 imageAlt: 'Students hold up voting cards at an overnight assembly at Yonsei University on December 22'

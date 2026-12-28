@@ -2,6 +2,7 @@
 title: '정청래 "합당 빠를수록 좋다" 논란, 혁신당은 왜 불쾌해했나'
 description: '정청래 전 대표의 조국혁신당 합당 주장에 혁신당이 "협의 없었다"고 반발했습니다. 김민석 대표의 답, 당내 해석, 조국 원장의 제안까지 정리했습니다.'
 pubDate: 2026-12-08
+category: politics
 tags: ['정청래', '조국혁신당', '더불어민주당', '합당', '김민석']
 image: '/images/blog/2026-12-08-democratic-party-merger-debate-news.jpg'
 imageAlt: '정청래 "합당 빠를수록 좋다" 논란, 혁신당은 왜 불쾌해했나 관련 기사 사진'

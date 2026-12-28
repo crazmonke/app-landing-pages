@@ -2,6 +2,7 @@
 title: '김지원 논현동 빌딩, 63억에 사서 지금은 70억대? 숫자 총정리'
 description: '배우 김지원이 2021년 법인 명의로 63억 원에 산 논현동 빌딩이 72억~78억 원으로 평가된다는 보도가 나왔습니다. 대출, 용도, 평가 근거를 정리했습니다.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['김지원', '논현동빌딩', '연예인 빌딩', '강남구청역', '부동산']
 image: '/images/blog/2026-12-18-kim-jiwon-nonhyeon-building-news.jpg'
 imageAlt: '검은 드레스를 입은 배우 김지원이 흰 벽 앞에서 미소 짓는 모습'

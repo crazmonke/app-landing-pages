@@ -2,6 +2,7 @@
 title: 'Play Every Match, Still Miss Free Agency? Why Kim Yeon-koung Is Angry'
 description: 'Korea''s volleyball icon is publicly fighting new rules on pay and free agency in the women''s V-League. Here is what changes and who loses out.'
 pubDate: 2026-12-20
+category: sports
 tags: ['Kim Yeon-koung', 'KOVO', 'Volleyball', 'Free agency', 'Salary cap']
 image: '/images/blog/2026-12-20-kim-yeonkoung-kovo-fa-rule-news.jpg'
 imageAlt: 'Kim Yeon-koung with her hands clasped in front of her face'

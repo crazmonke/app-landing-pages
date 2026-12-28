@@ -2,6 +2,7 @@
 title: 'No Chief Justice, Now What? Acting Chief Chun Dae-yeop''s Ground Rules'
 description: 'With Chief Justice Jo Hee-dae suspended after impeachment, acting chief Chun Dae-yeop says full-bench rulings will continue but court-president appointments wait.'
 pubDate: 2026-12-21
+category: politics
 tags: ['Chun Dae-yeop', 'Jo Hee-dae', 'Supreme Court', 'Impeachment', 'South Korea']
 image: '/images/blog/2026-12-21-chun-daeyeop-acting-chief-justice-news.jpg'
 imageAlt: 'Acting Chief Justice Chun Dae-yeop with the Supreme Court courtroom in the background'

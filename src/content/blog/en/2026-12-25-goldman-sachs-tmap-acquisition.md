@@ -2,6 +2,7 @@
 title: 'Goldman Sachs Is Buying TMAP. Why Will the Seller Keep So Little?'
 description: 'Goldman Sachs agreed to buy 81.5% of South Korea''s top navigation app for about 600 billion won. How the deal works and what it means for users.'
 pubDate: 2026-12-25
+category: economy
 tags: ['TMAP', 'Goldman Sachs', 'SK Square', 'South Korea', 'navigation apps']
 image: '/images/blog/2026-12-25-goldman-sachs-tmap-acquisition-news.jpg'
 imageAlt: 'TMAP navigation running on a car dashboard screen'

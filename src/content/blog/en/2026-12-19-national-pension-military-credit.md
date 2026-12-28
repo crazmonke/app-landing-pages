@@ -2,6 +2,7 @@
 title: 'Why a Jan. 1 Discharge Beats Dec. 31 for Korean Conscripts'' Pensions'
 description: 'From 2027 South Korea will count full military service toward the national pension. What it is worth, who misses out and what else changes.'
 pubDate: 2026-12-19
+category: society
 tags: ['National Pension', 'South Korea', 'military service', 'pension credit']
 image: '/images/blog/2026-12-19-national-pension-military-credit-news.jpg'
 imageAlt: 'South Korean soldiers in berets crossing an army parade ground (2014 file photo)'

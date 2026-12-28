@@ -2,6 +2,7 @@
 title: 'OpenAI Countersues Apple: What We Know So Far'
 description: 'OpenAI filed a counterclaim against Apple on Nov. 27 in the trade-secret fight over AI hardware. Here are the claims, the context and what comes next.'
 pubDate: 2026-11-28
+category: tech
 tags: ['OpenAI', 'Apple', 'trade secrets', 'AI hardware']
 image: '/images/blog/2026-11-28-openai-apple-countersuit-news.jpg'
 imageAlt: 'Photo from news coverage: OpenAI Countersues Apple: What We Know So Far'

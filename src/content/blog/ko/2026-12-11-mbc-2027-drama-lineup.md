@@ -2,6 +2,7 @@
 title: '김소현·송강 5년 만에 재회…MBC 2027 드라마 8편 한눈에'
 description: 'MBC가 2027년 드라마 라인업 8편을 공개했습니다. 김소현·송강의 하얀 스캔들부터 박은빈 사극, 김희선·고수 스릴러까지 작품별 줄거리와 출연진을 정리했습니다.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['김소현', '송강', 'MBC', '드라마', '하얀스캔들']
 image: '/images/blog/2026-12-11-mbc-2027-drama-lineup-news.jpg'
 imageAlt: '과거 좋아하면 울리는 제작발표회에서 웃으며 대화하는 김소현과 송강'

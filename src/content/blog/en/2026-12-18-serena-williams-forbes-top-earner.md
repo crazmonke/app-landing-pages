@@ -2,6 +2,7 @@
 title: 'Serena Williams Is Forbes'' Top-Earning Female Athlete Again: Why'
 description: 'Serena Williams earned $40.2 million in 2026 and topped Forbes'' list of the highest-paid female athletes for the first time in seven years. Almost all of it came off the court.'
 pubDate: 2026-12-18
+category: sports
 tags: ['Serena Williams', 'Forbes', 'Coco Gauff', 'tennis', 'women''s sports']
 image: '/images/blog/2026-12-18-serena-williams-forbes-top-earner-news.jpg'
 imageAlt: 'Serena Williams smiling on court at the US Open'

@@ -2,6 +2,7 @@
 title: '밍크고래 한 마리 1억 1천만원, 잡으면 불법인데 왜 팔릴까?'
 description: '인천 바다에서 그물에 걸린 7.5m 밍크고래가 포항에서 1억 1천만원에 팔렸습니다. 포획은 불법인데 판매는 되는 이유와 감시의 빈틈을 정리했습니다.'
 pubDate: 2026-12-16
+category: society
 tags: ['밍크고래', '혼획', '포항', '구룡포수협', '고래고기']
 image: '/images/blog/2026-12-16-minke-whale-110-million-news.jpg'
 imageAlt: '포항 구룡포항 부두에서 크레인에 매달린 7.5m 길이의 밍크고래'

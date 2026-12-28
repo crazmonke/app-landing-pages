@@ -2,6 +2,7 @@
 title: '시청률 4%인데 세계 5위? ''나인 투 식스'' 반전의 이유'
 description: '박민영·육성재 주연 나인 투 식스가 국내 시청률 4.0%로 자체 최고를 찍고 프라임 비디오 TV쇼 5위에 올랐습니다. 회차별 시청률과 순위의 의미를 정리했습니다.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['시청률', '나인 투 식스', '박민영', '육성재', 'SBS 드라마']
 image: '/images/blog/2026-12-16-nine-to-six-ratings-prime-video-news.jpg'
 imageAlt: '드라마 나인 투 식스 속 육성재와 박민영의 입맞춤 장면'

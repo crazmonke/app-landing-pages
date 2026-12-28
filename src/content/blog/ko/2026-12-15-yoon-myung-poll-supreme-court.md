@@ -2,6 +2,7 @@
 title: '김건희는 무죄 확정, 윤석열 무상 여론조사는? 24일 대법 선고 쟁점'
 description: '명태균 씨로부터 여론조사 58회를 무상으로 받은 혐의로 기소돼 2심에서 무죄를 받은 윤석열 전 대통령의 대법원 선고가 12월 24일 나온다. 김건희 여사 무죄 확정과 반대의견이 변수다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['윤석열', '명태균', '여론조사', '대법원', '정치자금법']
 image: '/images/blog/2026-12-15-yoon-myung-poll-supreme-court-news.jpg'
 imageAlt: '윤석열 전 대통령이 출석한 서울고법 2심 선고 공판 법정 모습'

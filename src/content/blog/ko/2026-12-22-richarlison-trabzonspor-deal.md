@@ -2,6 +2,7 @@
 title: '손흥민 절친 히샬리송, 1000억 영입→6분의 1 매각? 트라브존 이적 총정리'
 description: '토트넘이 히샬리송을 튀르키예 트라브존스포르에 보내는 데 합의했다는 보도가 나왔습니다. 이적료, 남은 절차, 오현규 연결설까지 정리했습니다.'
 pubDate: 2026-12-22
+category: sports
 tags: ['손흥민', '히샬리송', '토트넘', '트라브존스포르', '오현규']
 image: '/images/blog/2026-12-22-richarlison-trabzonspor-deal-news.jpg'
 imageAlt: '토트넘 시절 골을 넣은 뒤 함께 웃으며 세리머니하는 손흥민과 히샬리송'

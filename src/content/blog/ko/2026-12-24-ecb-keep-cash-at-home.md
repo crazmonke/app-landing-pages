@@ -2,6 +2,7 @@
 title: '집에 현금 챙겨두라는 유럽, 진짜 이유는? 해킹 2배의 경고'
 description: '유럽중앙은행 고위 인사가 비상용 현금을 집에 두라고 권했습니다. 예금이 사라진다는 뜻일까요? 이유와 권고 금액을 정리했습니다.'
 pubDate: 2026-12-24
+category: world
 tags: ['현금', '유럽중앙은행', '해킹', '사이버 공격', 'ECB']
 image: '/images/blog/2026-12-24-ecb-keep-cash-at-home-news.jpg'
 imageAlt: '벨기에 브뤼셀 그랑플라스 광장과 컴퓨터 화면을 합성한 뉴스 화면'

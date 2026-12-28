@@ -2,6 +2,7 @@
 title: 'Will Trump Really Pull US Troops From South Korea? The Numbers'
 description: 'Trump linked US troops in South Korea to a $90 billion trade deficit with President Lee beside him. A fact check and what the summit settled.'
 pubDate: 2026-12-19
+category: politics
 tags: ['South Korea', 'Trump', 'US troops', 'trade deficit', 'Lee Jae-myung']
 image: '/images/blog/2026-12-19-trump-lee-usfk-trade-deficit-news.jpg'
 imageAlt: 'Presidents Lee Jae-myung and Donald Trump seated at their Mar-a-Lago summit'

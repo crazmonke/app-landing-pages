@@ -2,6 +2,7 @@
 title: '네팔 vs UAE 크리켓, 왜 결승급 빅매치일까? 총정리'
 description: '2027 크리켓 월드컵으로 가는 길목, 카트만두에서 열리는 네팔 vs UAE 경기가 주목받는 이유를 대회 방식, ODI 지위, 네팔 레전드의 적장 합류까지 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['nepal vs uae', '크리켓', '크리켓 월드컵', '네팔', 'UAE']
 image: '/images/blog/2026-12-10-nepal-uae-cwc-playoff-news.jpg'
 imageAlt: '네팔 vs UAE 경기를 앞둔 크리켓 훈련 장면'

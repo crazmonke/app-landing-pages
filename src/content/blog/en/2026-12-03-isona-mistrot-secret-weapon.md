@@ -2,6 +2,7 @@
 title: 'Mistrot Preview: Lee So-na''s "Secret Weapon" Stuns the MC'
 description: 'A preview of Korean trot show Miss Trot Four You has contestant Lee So-na introduce a "secret weapon" who often visits prisons.'
 pubDate: 2026-12-03
+category: entertainment
 tags: ['Miss Trot Four You', 'trot', 'TV Chosun', 'Korean TV']
 image: '/images/blog/2026-12-03-isona-mistrot-secret-weapon-news.jpg'
 imageAlt: 'Photo from news coverage: Mistrot Preview: Lee So-na''s "Secret Weapon" Stuns the MC'

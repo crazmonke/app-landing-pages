@@ -2,6 +2,7 @@
 title: 'Twice Runner-Up, Park Sung-han Finally Wins a KBO Golden Glove'
 description: 'SSG Landers shortstop Park Sung-han won his first KBO Golden Glove with 85.2% of the vote after a .330 season. Here is why voters backed him so clearly.'
 pubDate: 2026-12-08
+category: sports
 tags: ['Park Sung-han', 'KBO Golden Glove', 'SSG Landers', 'Korean baseball', 'shortstop']
 image: '/images/blog/2026-12-08-park-sunghan-golden-glove-news.jpg'
 imageAlt: 'Park Sung-han holding the golden glove trophy and flowers at the awards ceremony'

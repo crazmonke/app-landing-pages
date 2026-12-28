@@ -2,6 +2,7 @@
 title: 'Pulmuone Data Breach: 570,000 Customers, Even Building Door Codes'
 description: 'Korean food company Pulmuone says data on about 570,000 online-store customers leaked, including apartment entrance codes. Here is what happened and what to watch.'
 pubDate: 2026-12-12
+category: tech
 tags: ['Pulmuone', 'Data breach', 'South Korea', 'Cybersecurity', 'Privacy']
 image: '/images/blog/2026-12-12-pulmuone-data-breach-news.jpg'
 imageAlt: 'Pulmuone logo sign on a stone wall'

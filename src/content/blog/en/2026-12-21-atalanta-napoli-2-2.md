@@ -2,6 +2,7 @@
 title: 'Atalanta 2-2 Napoli: Two VAR Calls and the Pressure on Allegri'
 description: 'Napoli led twice in Bergamo and were pegged back twice. How two VAR reviews shaped the draw, and why it may not save Max Allegri.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Atalanta', 'Napoli', 'Serie A', 'Scott McTominay', 'Massimiliano Allegri']
 image: '/images/blog/2026-12-21-atalanta-napoli-2-2-news.jpg'
 imageAlt: 'Atalanta''s Mario Pasalic is challenged by Napoli''s Rafa Marin'

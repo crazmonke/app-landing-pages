@@ -2,6 +2,7 @@
 title: 'South Africa vs England: Why Are the World No. 1s in Trouble Again?'
 description: 'South Africa were 72/4 at lunch on day one of the Boxing Day Test, days after losing by 218 runs. What went wrong, and what comes next.'
 pubDate: 2026-12-26
+category: sports
 tags: ['South Africa vs England', 'cricket', 'Boxing Day Test', 'Proteas', 'Test cricket']
 image: '/images/blog/2026-12-26-south-africa-england-boxing-day-test-news.jpg'
 imageAlt: 'South Africa''s Marques Ackerman batting against England'

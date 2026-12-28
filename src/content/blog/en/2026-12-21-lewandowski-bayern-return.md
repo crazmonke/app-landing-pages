@@ -2,6 +2,7 @@
 title: 'Lewandowski Back at Bayern? What the CEO Actually Said'
 description: 'Bayern''s CEO said you should never say never, and the Lewandowski comeback talk exploded. Here is what is confirmed, what is not, and the obstacles.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Robert Lewandowski', 'Bayern Munich', 'Transfers', 'Harry Kane', 'Chicago Fire']
 image: '/images/blog/2026-12-21-lewandowski-bayern-return-news.jpg'
 imageAlt: 'Robert Lewandowski applauds fans in a Bayern Munich shirt in 2022'

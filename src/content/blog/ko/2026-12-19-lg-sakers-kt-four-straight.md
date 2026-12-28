@@ -2,6 +2,7 @@
 title: 'kt 배스 37점 넣고도 졌다…LG 4연승의 진짜 이유는?'
 description: '창원 LG가 수원 kt를 101-90으로 꺾고 4연승을 달렸습니다. 37점을 내주고도 이긴 수비 선택과 마레이의 트리플더블을 정리했습니다.'
 pubDate: 2026-12-19
+category: sports
 tags: ['프로농구', '창원 LG', '수원 kt', '마레이', '유기상']
 image: '/images/blog/2026-12-19-lg-sakers-kt-four-straight-news.jpg'
 imageAlt: 'kt전에서 주먹을 쥐며 기뻐하는 창원 LG 센터 아셈 마레이'

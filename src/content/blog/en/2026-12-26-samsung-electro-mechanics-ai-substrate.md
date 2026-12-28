@@ -2,6 +2,7 @@
 title: 'Why Offering 4x the Price Won''t Get You an AI Chip Substrate'
 description: 'Ibiden says its chip substrates are nearly booked to 2035. That shortage is putting Samsung Electro-Mechanics and its Nvidia deal in the spotlight.'
 pubDate: 2026-12-26
+category: economy
 tags: ['Samsung Electro-Mechanics', 'Nvidia', 'Ibiden', 'semiconductors', 'AI']
 image: '/images/blog/2026-12-26-samsung-electro-mechanics-ai-substrate-news.jpg'
 imageAlt: 'Ribbon-cutting at Samsung Electro-Mechanics in Sejong for the first Nvidia Rubin substrate samples'

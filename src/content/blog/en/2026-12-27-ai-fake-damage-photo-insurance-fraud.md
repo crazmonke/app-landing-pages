@@ -2,6 +2,7 @@
 title: 'AI Put a Crack in His Van, Then Someone Claimed the Insurance'
 description: 'Fraudsters are adding fake damage to real car photos. What happened in Britain, the cases already seen in Korea, and why the response has stalled.'
 pubDate: 2026-12-27
+category: tech
 tags: ['Insurance fraud', 'Generative AI', 'South Korea', 'Allianz', 'Deepfake']
 image: '/images/blog/2026-12-27-ai-fake-damage-photo-insurance-fraud-news.jpg'
 imageAlt: 'White car with scrapes and cracks on its rear bumper'

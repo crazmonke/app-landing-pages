@@ -2,6 +2,7 @@
 title: 'Why Korean Office Workers Want the Taekwondo Van to Pick Them Up'
 description: 'A joke text asking a taekwondo school to pick an adult up from work went viral in Korea. Now adult classes are filling up. Here is what is behind the boom.'
 pubDate: 2026-12-09
+category: society
 tags: ['taekwondo', 'Korea trends', 'adult fitness', 'viral', 'Korean culture']
 image: '/images/blog/2026-12-09-adult-taekwondo-boom-news.jpg'
 imageAlt: 'Students in white uniforms practicing taekwondo kicks on pads in a gym'

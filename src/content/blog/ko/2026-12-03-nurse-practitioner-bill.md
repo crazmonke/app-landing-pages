@@ -2,6 +2,7 @@
 title: '전담간호사 법제화 논란, 간호계가 갈린 이유'
 description: '간호협회는 전담간호사 자격 신설을 촉구했지만 간호계 안에서도 반대 의견이 있다. 쟁점을 한눈에 정리했다.'
 pubDate: 2026-12-03
+category: society
 tags: ['전담간호사', '간호법', '진료지원간호사']
 image: '/images/blog/2026-12-03-nurse-practitioner-bill-news.jpg'
 imageAlt: '전담간호사 법제화 논란, 간호계가 갈린 이유 관련 기사 사진'

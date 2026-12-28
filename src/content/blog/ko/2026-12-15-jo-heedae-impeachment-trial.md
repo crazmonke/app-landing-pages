@@ -2,6 +2,7 @@
 title: '조희대 탄핵심판 29일 시작…주심 정계선 유력, 쟁점 한눈에'
 description: '헌재가 조희대 대법원장 탄핵심판 첫 변론준비기일을 29일로 잡았습니다. 수명재판관, 대리인단, 재판관 회피 논란, 정년 변수까지 정리했습니다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['조희대', '대법원장 탄핵', '헌법재판소', '정계선', '탄핵심판']
 image: '/images/blog/2026-12-15-jo-heedae-impeachment-trial-news.jpg'
 imageAlt: '헌법재판소 정문의 돌기둥에 새겨진 헌법재판소 현판'

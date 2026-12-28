@@ -2,6 +2,7 @@
 title: 'Did Korea''s New $97 Billion Fund Lift Samsung and SK Hynix?'
 description: 'Korean chip stocks rose as a huge state fund began operating on December 23. How much of the money is for shares, and why nobody can prove it was buying.'
 pubDate: 2026-12-23
+category: economy
 tags: ['KOSPI', 'Samsung Electronics', 'SK Hynix', 'South Korea economy', 'Future Response Fund']
 image: '/images/blog/2026-12-23-future-fund-stock-market-news.jpg'
 imageAlt: 'Staff at work in Hana Bank''s dealing room beneath a board showing the KOSPI index on December 17'

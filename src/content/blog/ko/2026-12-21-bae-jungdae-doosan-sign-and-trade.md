@@ -2,6 +2,7 @@
 title: '배정대 두산행 진짜 이유, ''사인 앤드 트레이드'' 한눈에 정리'
 description: 'FA 배정대가 kt와 3년 최대 14억원에 계약한 뒤 곧바로 두산으로 트레이드됐습니다. 김기연·천현재 맞교환 구조와 A등급 보상 문제를 정리했습니다.'
 pubDate: 2026-12-21
+category: sports
 tags: ['배정대', '두산 베어스', 'kt wiz', 'FA', '사인 앤드 트레이드']
 image: '/images/blog/2026-12-21-bae-jungdae-doosan-sign-and-trade-news.jpg'
 imageAlt: 'kt 위즈 유니폼을 입은 배정대가 베이스를 향해 달리는 모습'

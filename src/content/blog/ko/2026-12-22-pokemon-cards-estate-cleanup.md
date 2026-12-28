@@ -2,6 +2,7 @@
 title: '유품 정리하다 나온 15상자, 2개만 팔았는데 1억4840만원?'
 description: '일본 청소업체가 유품 정리 중 벽장에서 25년 전 포켓몬 카드 15상자를 발견했습니다. 왜 이렇게 비싼지, 소유권은 누구에게 있었는지 정리했습니다.'
 pubDate: 2026-12-22
+category: society
 tags: ['유품 정리', '포켓몬 카드', '골딘 옥션', '일본', '수집품']
 image: '/images/blog/2026-12-22-pokemon-cards-estate-cleanup-news.jpg'
 imageAlt: '일본 청소업체가 공개한 포켓몬 카드 네오 확장팩 상자들'

@@ -2,6 +2,7 @@
 title: '대구날씨 8도인데 내일은 한파? 성탄 연휴 폭설·추위 총정리'
 description: '25일 오후부터 기온이 급락해 26일 서울 아침은 영하 13도로 예보됐습니다. 지역별 예상 적설량과 서해안에 눈이 몰리는 이유를 정리했습니다.'
 pubDate: 2026-12-25
+category: society
 tags: ['날씨', '대구날씨', '한파', '폭설', '성탄절']
 image: '/images/blog/2026-12-25-christmas-cold-wave-heavy-snow-news.jpg'
 imageAlt: '눈 덮인 태백산 고지대를 걷는 탐방객들 (12월 19일)'

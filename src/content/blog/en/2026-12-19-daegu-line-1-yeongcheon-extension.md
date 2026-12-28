@@ -2,6 +2,7 @@
 title: 'Daegu Metro Line 1: Why a 5.7 km Extension Keeps Changing Route'
 description: 'A village did not want to be split in two, and the budget has almost no room left. How planners redrew the Yeongcheon extension.'
 pubDate: 2026-12-19
+category: society
 tags: ['Daegu Metro', 'Yeongcheon', 'Gyeongsan', 'Railways', 'South Korea']
 image: '/images/blog/2026-12-19-daegu-line-1-yeongcheon-extension-news.jpg'
 imageAlt: 'Residents and panellists at the December 18 public hearing on the Line 1 extension in Geumho, Yeongcheon'

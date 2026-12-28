@@ -2,6 +2,7 @@
 title: '김영옥 ''그만해라'' 일침, 혼난 배우를 부러워한 이유는?'
 description: '김나운이 공개한 김영옥의 촬영장 일화가 화제입니다. 무슨 상황이었는지, 왜 미담처럼 회자되는지, 두 배우의 인연과 김영옥의 근황까지 정리했습니다.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['김영옥', '김나운', '돌아온 황금복', '안방마님 김나운', '연예']
 image: '/images/blog/2026-12-16-kim-youngok-set-scolding-news.jpg'
 imageAlt: '밀짚모자와 안경을 쓰고 두 손을 흔들며 웃는 배우 김영옥'

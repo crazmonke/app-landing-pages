@@ -2,6 +2,7 @@
 title: 'Lee says Korean stocks may be cheapest now: why it''s controversial'
 description: 'President Lee Jae Myung told CNBC that Korean shares are clearly undervalued and now may be the cheapest time to invest. What he said, the Korea discount, and the pushback.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Lee Jae Myung', 'Korean stocks', 'Korea discount', 'CNBC', 'G20']
 image: '/images/blog/2026-12-15-lee-korea-stocks-cheapest-news.jpg'
 imageAlt: 'South Korean President Lee Jae Myung gesturing as he speaks at a podium in Miami'

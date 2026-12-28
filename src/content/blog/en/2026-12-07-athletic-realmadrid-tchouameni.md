@@ -2,6 +2,7 @@
 title: 'Real Madrid Draw With 10 Men as Mourinho Erupts Over VAR'
 description: 'Real Madrid drew 1-1 at Athletic Club after Tchouameni''s red card. Mourinho called the dismissal fair yet blasted VAR consistency. Here is the full picture.'
 pubDate: 2026-12-07
+category: sports
 tags: ['Real Madrid', 'Mourinho', 'Tchouameni', 'La Liga', 'VAR']
 image: '/images/blog/2026-12-07-athletic-realmadrid-tchouameni-news.jpg'
 imageAlt: 'Photo from news coverage: Real Madrid Draw With 10 Men as Mourinho Erupts Over VAR'

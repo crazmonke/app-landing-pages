@@ -2,6 +2,7 @@
 title: 'Persib Beat Arema 6-3 After Trailing Until the 80th Minute'
 description: 'Persib Bandung fell behind three times at Arema FC, then scored four late goals to win 6-3. Here is every goal, the key subs and the new league table.'
 pubDate: 2026-12-20
+category: sports
 tags: ['Persib Bandung', 'Arema FC', 'arema fc vs persib bandung', 'Indonesian football', 'Super League']
 image: '/images/blog/2026-12-20-persib-arema-6-3-comeback-news.jpg'
 imageAlt: 'Arema and Persib players running in the rain at Kanjuruhan Stadium'

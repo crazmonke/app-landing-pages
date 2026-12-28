@@ -2,6 +2,7 @@
 title: '호르무즈 유조선 기뢰 피격 주장, 유가 5% 급등'
 description: '이란 혁명수비대가 호르무즈 해협에서 유조선 3척이 기뢰에 피격됐다고 밝힌 뒤 국제유가가 5% 가까이 올랐습니다. 확인된 사실과 주장을 구분해 정리했습니다.'
 pubDate: 2026-12-02
+category: world
 tags: ['호르무즈 해협', '국제유가', '이란', '유조선']
 image: '/images/blog/2026-12-02-hormuz-tanker-mines-oil-news.jpg'
 imageAlt: '호르무즈 유조선 기뢰 피격 주장, 유가 5% 급등 관련 기사 사진'

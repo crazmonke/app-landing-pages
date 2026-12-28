@@ -2,6 +2,7 @@
 title: '서든어택 결승, 91%가 나이트를 고른 이유…블랙의 반전은?'
 description: '2026 서든어택 챔피언십 시즌2 결승 대진을 정리했습니다. 나이트와 블랙의 강점, 최초 기록, 쇼케이스와 시청 보상까지 한눈에 봅니다.'
 pubDate: 2026-12-19
+category: tech
 tags: ['서든어택', '서든어택 챔피언십', '넥슨', 'e스포츠', '나이트 블랙']
 image: '/images/blog/2026-12-19-sudden-attack-championship-final-news.jpg'
 imageAlt: '2026 서든어택 챔피언십 시즌2 공식 대회 이미지'

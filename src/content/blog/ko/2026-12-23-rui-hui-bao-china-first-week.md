@@ -2,6 +2,7 @@
 title: '푸바오 동생 루이·후이바오, 중국서 언니 만날까? 일주일 근황'
 description: '중국으로 떠난 쌍둥이 판다 루이바오·후이바오의 첫 일주일 영상이 공개됐습니다. 식욕과 적응 상태, 푸바오와 같은 곳인지, 언제 볼 수 있는지 정리했습니다.'
 pubDate: 2026-12-23
+category: society
 tags: ['푸바오', '루이바오', '후이바오', '에버랜드', '판다']
 image: '/images/blog/2026-12-23-rui-hui-bao-china-first-week-news.jpg'
 imageAlt: '루이바오와 후이바오 사진이 붙은 수송 차량을 향해 손을 흔드는 에버랜드 환송 인파'

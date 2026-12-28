@@ -2,6 +2,7 @@
 title: '매파 Fed, 내일 새벽 금리 올린다?…진짜 관전 포인트는 ''내년 횟수'''
 description: '미 연준이 12월 FOMC에서 기준금리를 0.25%포인트 올릴 것이라는 전망이 우세합니다. 월가가 갈리는 지점과 트럼프의 압박을 정리했습니다.'
 pubDate: 2026-12-09
+category: economy
 tags: ['매파', 'FOMC', '연준', '기준금리', '점도표']
 image: '/images/blog/2026-12-09-fed-december-rate-hike-news.jpg'
 imageAlt: '미국 연방준비제도 기자회견 연단에서 발언하는 모습'

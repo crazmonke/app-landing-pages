@@ -2,6 +2,7 @@
 title: 'Can a Civil Servant Hang Up on Your AI? Seoul Can''t Agree'
 description: 'AI assistants are phoning government offices for their users. Some Seoul districts end the call, others answer. The arguments on both sides.'
 pubDate: 2026-12-19
+category: society
 tags: ['AI assistants', 'Seoul', 'civil servants', 'Pickle', 'public services']
 image: '/images/blog/2026-12-19-ai-proxy-calls-civil-servants-news.jpg'
 imageAlt: 'Gwangjin District Mayor Kim Kyung-ho at a desk in the district office'

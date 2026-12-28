@@ -2,6 +2,7 @@
 title: 'Why Seven Trot Stars Just Formed a Soccer Team on Korean TV'
 description: 'SBS soccer show Kick a Goal unveiled FC Hit Trot, its first new team in three years, made up of seven trot singers. Who they are and what is next.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['Kick a Goal', 'Goltaenyeo', 'FC Hit Trot', 'SBS', 'Korean variety show', 'trot']
 image: '/images/blog/2026-12-18-goltaenyeo-fc-hit-trot-news.jpg'
 imageAlt: 'Seven trot singers standing with arms crossed in a purple FC Hit Trot locker room'

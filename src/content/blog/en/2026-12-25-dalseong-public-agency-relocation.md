@@ -2,6 +2,7 @@
 title: 'Eight Agencies Are Moving to Daegu. Why Are Its Districts Competing?'
 description: 'Dalseong-gun wants four of the eight public institutions moving to Daegu. Who its rivals are, what residents say, and what is still undecided.'
 pubDate: 2026-12-25
+category: society
 tags: ['Daegu', 'Dalseong', 'South Korea', 'public agency relocation', 'regional policy']
 image: '/images/blog/2026-12-25-dalseong-public-agency-relocation-news.jpg'
 imageAlt: 'Aerial view of the national water industry cluster in Dalseong-gun, Daegu'

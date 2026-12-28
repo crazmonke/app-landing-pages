@@ -2,6 +2,7 @@
 title: '최태원·노소영 9440억 재산분할, 24일 대법원이 끝낼까? 총정리'
 description: '최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 재상고심 선고가 12월 24일로 잡혔다. 665억에서 1조3808억, 9440억까지 금액이 바뀐 과정과 쟁점을 정리했다.'
 pubDate: 2026-12-15
+category: economy
 tags: ['노소영', '최태원', '재산분할', '대법원', 'SK그룹']
 image: '/images/blog/2026-12-15-chey-roh-divorce-supreme-court-news.jpg'
 imageAlt: '국제 학술 행사에서 기조연설을 하는 최태원 SK그룹 회장'

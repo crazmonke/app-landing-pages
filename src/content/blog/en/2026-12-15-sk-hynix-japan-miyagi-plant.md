@@ -2,6 +2,7 @@
 title: 'Why SK hynix Might Build Its First Japan Chip Plant in Miyagi'
 description: 'Nikkei reports SK hynix plans a chip packaging plant in Miyagi, Japan, which would be a first for a Korean chipmaker. The company says nothing is decided.'
 pubDate: 2026-12-15
+category: economy
 tags: ['SK hynix', 'Semiconductors', 'Japan', 'Advanced packaging', 'Korea-Japan']
 image: '/images/blog/2026-12-15-sk-hynix-japan-miyagi-plant-news.jpg'
 imageAlt: 'SK Group chairman Chey Tae-won gesturing while speaking at a microphone'

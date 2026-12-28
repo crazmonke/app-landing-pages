@@ -2,6 +2,7 @@
 title: 'Chzzk Turns 3: Why Has It Lost 30% of Its Users Since June?'
 description: 'Naver''s streaming service has nearly tripled its launch audience, yet sits 30% below its World Cup peak. What the numbers say about its next move.'
 pubDate: 2026-12-19
+category: tech
 tags: ['Chzzk', 'Naver', 'SOOP', 'Live streaming', 'LCK']
 image: '/images/blog/2026-12-19-naver-chzzk-third-anniversary-news.jpg'
 imageAlt: 'Nvidia CEO Jensen Huang and Naver chairman Lee Hae-jin raise their fists on stage at a Chzzk studio'

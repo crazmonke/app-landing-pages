@@ -2,6 +2,7 @@
 title: '골때녀 3년 만의 새 팀, 트로트 스타 7명이 뭉친 이유'
 description: 'SBS 골 때리는 그녀들이 3년 만에 신생팀 FC히트트롯을 공개했습니다. 양지은·전유진·마이진 등 7명과 최진철 감독, 1월 13일 새 리그까지 한눈에 정리했습니다.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['골 때리는 그녀들', '골때녀', 'FC히트트롯', '마이진', '전유진', 'SBS']
 image: '/images/blog/2026-12-18-goltaenyeo-fc-hit-trot-news.jpg'
 imageAlt: '보라색 FC히트트롯 라커룸에서 팔짱을 끼고 선 트로트 가수 7명'

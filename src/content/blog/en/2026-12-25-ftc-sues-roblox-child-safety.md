@@ -2,6 +2,7 @@
 title: 'Why the US Government Is Suing Roblox and Its CEO'
 description: 'The FTC and two states say Roblox misled parents about child safety. Here are the claims, the company''s response and what comes next.'
 pubDate: 2026-12-25
+category: tech
 tags: ['Roblox', 'FTC', 'child safety', 'COPPA', 'gaming']
 image: '/images/blog/2026-12-25-ftc-sues-roblox-child-safety-news.jpg'
 imageAlt: 'A child seen from behind holding a tablet showing the Roblox logo'

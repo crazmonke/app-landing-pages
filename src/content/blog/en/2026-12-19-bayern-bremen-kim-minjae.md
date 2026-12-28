@@ -2,6 +2,7 @@
 title: 'From 3/10 to 8.2: Kim Min-jae Leads Bayern Shutout of Bremen'
 description: 'Ten days after a 5-3 home humiliation, Bayern Munich beat Werder Bremen 2-0 with Kim Min-jae playing all 90 minutes. What changed, and the title picture.'
 pubDate: 2026-12-19
+category: sports
 tags: ['Bayern Munich', 'Werder Bremen', 'Kim Min-jae', 'Bundesliga', 'Vincent Kompany']
 image: '/images/blog/2026-12-19-bayern-bremen-kim-minjae-news.jpg'
 imageAlt: 'Kim Min-jae in a red Bayern Munich shirt gesturing during a match'

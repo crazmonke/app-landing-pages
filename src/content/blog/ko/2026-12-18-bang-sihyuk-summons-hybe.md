@@ -2,6 +2,7 @@
 title: '방시혁 이달 말 소환, 2631억 부당이득 의혹 쟁점 총정리'
 description: '공소청이 하이브 상장 과정의 사기적 부정거래 의혹과 관련해 방시혁 의장을 이달 말 소환할 방침이라는 보도가 나왔습니다. 혐의 내용, 경과, 양측 입장을 정리했습니다.'
 pubDate: 2026-12-18
+category: economy
 tags: ['방시혁', '하이브', '공소청', '사기적 부정거래', 'IPO']
 image: '/images/blog/2026-12-18-bang-sihyuk-summons-hybe-news.jpg'
 imageAlt: '정장 차림의 방시혁 하이브 의장이 차량 옆을 지나 걸어가는 모습'

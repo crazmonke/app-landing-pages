@@ -2,6 +2,7 @@
 title: 'GTA 6 Sweeps The Game Awards With 8 Wins, Including GOTY'
 description: 'Grand Theft Auto VI won Game of the Year and seven more awards at The Game Awards 2026, missing only Art Direction. Korea''s Crimson Desert also took home a trophy.'
 pubDate: 2026-12-11
+category: tech
 tags: ['GOTY', 'GTA 6', 'The Game Awards', 'Crimson Desert', 'gaming']
 image: '/images/blog/2026-12-11-gta6-game-awards-goty-news.jpg'
 imageAlt: 'GTA 6 protagonists Jason and Lucia standing beside The Game Awards trophy'

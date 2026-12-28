@@ -2,6 +2,7 @@
 title: 'PSG Win 6-0 at Milizac: Why It Was Still Only 3-0 After 81 Minutes'
 description: 'A rested PSG beat amateur side Saint-Pierre Milizac 6-0 in the Coupe de France. The goals, the numbers, and the goalkeeper who delayed the rout.'
 pubDate: 2026-12-20
+category: sports
 tags: ['PSG', 'Saint-Pierre Milizac', 'Coupe de France', 'Maghnes Akliouche']
 image: '/images/blog/2026-12-20-psg-milizac-coupe-de-france-news.jpg'
 imageAlt: 'A PSG player celebrates a goal against Saint-Pierre Milizac'

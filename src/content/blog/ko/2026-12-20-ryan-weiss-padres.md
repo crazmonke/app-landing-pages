@@ -2,6 +2,7 @@
 title: '라이언 와이스, ERA 7.62인데 샌디에이고는 왜 잡았을까'
 description: '한화 출신 라이언 와이스가 한국 대신 샌디에이고를 택했습니다. 부진했던 투수에게 메이저리그 계약이 간 이유를 숫자로 풀었습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['라이언 와이스', '샌디에이고 파드리스', '한화 이글스', 'MLB']
 image: '/images/blog/2026-12-20-ryan-weiss-padres-news.jpg'
 imageAlt: '휴스턴 유니폼을 입고 공을 던지는 라이언 와이스'

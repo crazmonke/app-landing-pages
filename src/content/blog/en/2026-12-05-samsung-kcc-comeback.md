@@ -2,6 +2,7 @@
 title: 'Samsung Erase a 25-Point Deficit to Beat KCC 94-93'
 description: 'Seoul Samsung came back from 25 points down to beat Busan KCC 94-93 in the Korean Basketball League, winning on a shot with 2 seconds left.'
 pubDate: 2026-12-05
+category: sports
 tags: ['KBL', 'Seoul Samsung', 'KCC', 'basketball', 'comeback']
 image: '/images/blog/2026-12-05-samsung-kcc-comeback-news.jpg'
 imageAlt: 'Photo from news coverage: Samsung Erase a 25-Point Deficit to Beat KCC 94-93'

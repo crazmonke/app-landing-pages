@@ -2,6 +2,7 @@
 title: 'Samsung Securities Hack Hits 13,895, and Korea''s Depository Too'
 description: 'Police opened a preliminary probe into data breaches at Samsung Securities and NH Investment, as Korea Securities Depository found its own intrusion.'
 pubDate: 2026-12-08
+category: economy
 tags: ['Samsung Securities', 'NH Investment & Securities', 'Korea Securities Depository', 'cybersecurity', 'data breach']
 image: '/images/blog/2026-12-08-samsung-securities-hacking-news.jpg'
 imageAlt: 'Entrance of the Korea Securities Depository building in Seoul'

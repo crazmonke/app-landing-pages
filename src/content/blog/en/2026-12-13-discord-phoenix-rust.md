@@ -2,6 +2,7 @@
 title: 'Discord Phoenix: Is the Rust Rebuild Really 10x Lighter?'
 description: 'Discord is replacing its Electron app with Phoenix, a Rust rebuild now in Nitro early access. What changes, who can try it, and which performance claims hold up.'
 pubDate: 2026-12-13
+category: tech
 tags: ['Discord', 'Discord Phoenix', 'Rust', 'Electron', 'Gaming']
 image: '/images/blog/2026-12-13-discord-phoenix-rust-news.jpg'
 imageAlt: 'Discord Phoenix welcome screen with the Discord logo and flame wings'

@@ -2,6 +2,7 @@
 title: 'South Korea Moves to Raise Retirement Age to 65 by 2037'
 description: 'Talks between unions and employers failed, but the ruling Democratic Party will file a bill on Dec. 3 to raise the legal retirement age from 60 to 65 by 2037.'
 pubDate: 2026-12-02
+category: society
 tags: ['retirement age', 'South Korea', 'labor', 'aging']
 image: '/images/blog/2026-12-02-retirement-age-65-bill-news.jpg'
 imageAlt: 'Photo from news coverage: South Korea Moves to Raise Retirement Age to 65 by 2037'

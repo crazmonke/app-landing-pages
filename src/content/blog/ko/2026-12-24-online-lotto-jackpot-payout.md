@@ -2,6 +2,7 @@
 title: '복권 1등도 은행 안 간다? 1월 9일부터 달라지는 로또 총정리'
 description: '인터넷으로 산 로또는 고액 당첨금도 온라인으로 받습니다. 파워볼 등 전자복권 7종 폐지와 스피또2000 변경까지 날짜별로 정리했습니다.'
 pubDate: 2026-12-24
+category: society
 tags: ['복권', '로또', '스피또2000', '전자복권', '데일리볼']
 image: '/images/blog/2026-12-24-online-lotto-jackpot-payout-news.jpg'
 imageAlt: '스마트폰으로 인터넷 로또 번호 선택 화면을 보고 있는 모습'

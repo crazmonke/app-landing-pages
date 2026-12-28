@@ -2,6 +2,7 @@
 title: '강진광주고속도로 개통 총정리…광주→강진 65분이 31분 된다?'
 description: '광주~강진 고속도로가 이달 개통을 앞두고 있습니다. 구간과 단축 시간, 개통일(23일·24일) 혼선, 강진·해남의 빨대효과 대응까지 정리했습니다.'
 pubDate: 2026-12-10
+category: society
 tags: ['강진광주고속도로', '강진', '해남', '고속도로 개통', '광주']
 image: '/images/blog/2026-12-10-gangjin-gwangju-expressway-news.jpg'
 imageAlt: '논과 산 사이로 곧게 뻗은 개통 전 강진~광주 고속도로 구간'

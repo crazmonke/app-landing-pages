@@ -2,6 +2,7 @@
 title: 'Ha Jung-woo Made ₩6.87B on Property. Why Did He Say "Cut My Losses"?'
 description: 'The Korean star''s home and Starbucks building sales left a simple gain of 6.87 billion won. Here is what is confirmed about his newlywed home, and what is not.'
 pubDate: 2026-12-26
+category: entertainment
 tags: ['Ha Jung-woo', 'Cha Jung-won', 'Korean celebrities', 'Seoul real estate']
 image: '/images/blog/2026-12-26-ha-jungwoo-homes-68-7-billion-news.jpg'
 imageAlt: 'Wedding portrait of Ha Jung-woo and Cha Jung-won beside a view of Upper House Namsan'

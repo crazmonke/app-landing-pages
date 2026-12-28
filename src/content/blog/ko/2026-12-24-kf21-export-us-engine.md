@@ -2,6 +2,7 @@
 title: 'KF-21 보라매 수출, 왜 미국 허락이 필요할까? 진짜 변수 3가지'
 description: 'KAI가 내년 동남아·중동에서 KF-21 수출에 나섭니다. 미국산 엔진 승인 문제와 우즈베키스탄 T-50 무산 사례, 후보국과 가격 경쟁력을 정리했습니다.'
 pubDate: 2026-12-24
+category: politics
 tags: ['KF-21', '보라매', 'KAI', '방산 수출', 'F414 엔진']
 image: '/images/blog/2026-12-24-kf21-export-us-engine-news.jpg'
 imageAlt: '편대비행을 하는 KF-21 전투기와 FA-50 경공격기'

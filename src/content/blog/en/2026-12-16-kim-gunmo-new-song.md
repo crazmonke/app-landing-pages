@@ -2,6 +2,7 @@
 title: 'Why Is This K-Pop Legend''s New Song Named After a Scale?'
 description: 'Kim Gun-mo, whose 1995 album sold 3.3 million copies, has released his first self-written song in 10 years. The meaning of its title and his new start.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['Kim Gun-mo', 'K-Pop', 'Korean Music', 'New Release', 'Concert']
 image: '/images/blog/2026-12-16-kim-gunmo-new-song-news.jpg'
 imageAlt: 'Singer Kim Gun-mo sitting in a studio filled with instruments'

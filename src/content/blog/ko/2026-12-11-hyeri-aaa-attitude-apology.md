@@ -2,6 +2,7 @@
 title: '혜리 시상식 태도 논란, 직접 사과한 이유는? 한눈에 정리'
 description: '혜리가 AAA 2026 객석에서의 관람 자세 논란에 대해 라이브 방송으로 직접 사과했습니다. 어떤 장면이 문제였고 무엇을 해명했는지, 반응은 어떻게 갈렸는지 정리했습니다.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['혜리', 'AAA', '시상식', '논란', '걸스데이']
 image: '/images/blog/2026-12-11-hyeri-aaa-attitude-apology-news.jpg'
 imageAlt: '시상식 객석 소파에 기대 앉은 혜리의 모습과 흰 드레스 차림 사진'

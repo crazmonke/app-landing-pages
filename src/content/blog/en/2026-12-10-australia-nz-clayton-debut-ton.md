@@ -2,6 +2,7 @@
 title: 'Australia vs New Zealand: Clayton''s Debut Ton After First-Ball Scare'
 description: 'Jack Clayton survived a first-ball lbw shout and went on to an unbeaten 109 on Test debut, taking Australia to 294-6 on day one in Perth against New Zealand.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Australia vs New Zealand', 'cricket', 'Test cricket', 'Jack Clayton', 'Perth']
 image: '/images/blog/2026-12-10-australia-nz-clayton-debut-ton-news.jpg'
 imageAlt: 'Australia''s Jack Clayton raises his helmet and bat after reaching a century on Test debut'

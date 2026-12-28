@@ -2,6 +2,7 @@
 title: '"회사로 데리러 와주세요" 성인 태권도 붐, 진짜 이유는?'
 description: '퇴근길 태권도 차량 문의 한 장에서 시작된 성인 태권도 열풍. 사전 신청 2500명, 언급량 67% 증가까지 숫자로 본 현상과 이유를 정리했습니다.'
 pubDate: 2026-12-09
+category: society
 tags: ['태권도', '성인 태권도', '직장인 운동', 'SNS 화제', '운동 트렌드']
 image: '/images/blog/2026-12-09-adult-taekwondo-boom-news.jpg'
 imageAlt: '도복을 입고 미트에 발차기를 하며 태권도 기본동작을 배우는 수련생들'

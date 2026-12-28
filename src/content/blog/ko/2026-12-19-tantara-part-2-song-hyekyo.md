@@ -2,6 +2,7 @@
 title: '천천히 강렬하게 파트2 공개, 송혜교·공유는 이제 시작? 총정리'
 description: '송혜교·공유의 넷플릭스 시리즈 천천히 강렬하게 파트2가 공개됐습니다. 파트1 성적과 논란, 달라지는 점, 파트3 일정을 정리했습니다.'
 pubDate: 2026-12-19
+category: entertainment
 tags: ['천천히 강렬하게', '송혜교', '공유', '김설현', '넷플릭스']
 image: '/images/blog/2026-12-19-tantara-part-2-song-hyekyo-news.jpg'
 imageAlt: '천천히 강렬하게의 한 장면에서 웨이터 차림으로 뒤를 돌아보는 송혜교'

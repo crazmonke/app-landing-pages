@@ -2,6 +2,7 @@
 title: '공공기관 8곳 대구행, 달성군이 400억 땅까지 내놓은 이유'
 description: '달성군이 새마을금고중앙회 등 공공기관 4곳 유치에 나섰습니다. 동구·북구와 겹치는 경쟁 구도, 혁신도시의 현실, 남은 변수를 정리했습니다.'
 pubDate: 2026-12-25
+category: society
 tags: ['달성군', '공공기관 이전', '대구', '새마을금고중앙회', '혁신도시']
 image: '/images/blog/2026-12-25-dalseong-public-agency-relocation-news.jpg'
 imageAlt: '달성군이 상하수도협회 등의 유치 근거로 내세운 대구 달성군 국가물산업클러스터 전경'

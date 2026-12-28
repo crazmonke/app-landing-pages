@@ -2,6 +2,7 @@
 title: 'Why Was Korean Prosecutor Park Sang-yong Dismissed, Not Suspended?'
 description: 'Korea''s Justice Ministry dismissed prosecutor Park Sang-yong over his handling of the Ssangbangwool remittance probe, a harsher penalty than the two-month suspension prosecutors had sought.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Park Sang-yong', 'South Korea', 'Justice Ministry', 'Prosecutors', 'Ssangbangwool']
 image: '/images/blog/2026-12-15-park-sangyong-prosecutor-dismissed-news.jpg'
 imageAlt: 'Prosecutor Park Sang-yong walking into the Justice Ministry building in Gwacheon for his disciplinary hearing'

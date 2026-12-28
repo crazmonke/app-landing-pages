@@ -2,6 +2,7 @@
 title: 'One Midnight Post Has Korea''s Opposition Crying ''Dictatorship'''
 description: 'President Lee Jae-myung called authority ''the power to compel against someone''s will.'' What he wrote, why critics are furious, and what the constitution says.'
 pubDate: 2026-12-27
+category: politics
 tags: ['Lee Jae-myung', 'South Korea politics', 'Bank of Korea', 'Presidential power']
 image: '/images/blog/2026-12-27-president-authority-dictatorship-row-news.jpg'
 imageAlt: 'Side profile of President Lee Jae-myung speaking at a meeting on December 24'

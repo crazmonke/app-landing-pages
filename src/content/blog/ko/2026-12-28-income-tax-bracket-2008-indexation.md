@@ -2,6 +2,7 @@
 title: '소득세 진짜 줄어드나? 18년째 그대로인 8800만원의 비밀'
 description: '소득세 물가연동제 도입 보도에 정부는 결정된 바 없다고 했습니다. 스텔스 증세가 무엇인지, 찬반 근거는 무엇인지 숫자로 풀었습니다.'
 pubDate: 2026-12-28
+category: economy
 tags: ['소득세', '물가연동제', '월급방위대', '스텔스 증세', '과세표준']
 image: '/images/blog/2026-12-28-income-tax-bracket-2008-indexation-news.jpg'
 imageAlt: '국회 재정경제기획위원회 전체회의장 모습'

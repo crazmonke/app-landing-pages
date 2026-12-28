@@ -2,6 +2,7 @@
 title: 'Why Sung Si-kyung''s Christmas Ballad Sounds Like a Car Mirror'
 description: 'Korean ballad star Sung Si-kyung released a new song on Christmas Eve. Here is what its unusual title means and what comes next.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['Sung Si-kyung', 'Jukjae', 'K-pop', 'ballad', 'South Korea']
 image: '/images/blog/2026-12-25-sung-sikyung-christmas-eve-ballad-news.jpg'
 imageAlt: 'Sung Si-kyung looking out of a car window at night'

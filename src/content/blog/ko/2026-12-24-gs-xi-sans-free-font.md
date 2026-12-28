@@ -2,6 +2,7 @@
 title: '아파트 회사가 왜 글꼴을? GS건설 ''자이산스_결'' 무료 배포'
 description: 'GS건설이 자이 전용서체를 내년 1월 무료로 풉니다. 받는 방법과 쓸 수 있는 범위, 건설사가 글꼴을 만드는 이유를 정리했습니다.'
 pubDate: 2026-12-24
+category: economy
 tags: ['GS건설', '자이', '자이산스 결', '무료 폰트', '산돌']
 image: '/images/blog/2026-12-24-gs-xi-sans-free-font-news.jpg'
 imageAlt: 'GS건설 전용서체 자이산스_결을 적용한 간판 예시 이미지'

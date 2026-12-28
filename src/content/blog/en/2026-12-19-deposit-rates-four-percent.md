@@ -2,6 +2,7 @@
 title: 'Why 100 Trillion Won Poured Into Korean Bank Deposits'
 description: 'Korean banks are raising deposit rates again and 4% specials are selling out. What is driving the rush, and how to read a headline rate.'
 pubDate: 2026-12-19
+category: economy
 tags: ['South Korea', 'Bank deposits', 'Interest rates', 'Bank of Korea', 'NongHyup Bank']
 image: '/images/blog/2026-12-19-deposit-rates-four-percent-news.jpg'
 imageAlt: 'The NH NongHyup Bank sign on the exterior of its headquarters building'

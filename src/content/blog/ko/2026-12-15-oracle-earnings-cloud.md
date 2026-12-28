@@ -2,6 +2,7 @@
 title: '오라클 주가 시간외 급등, 클라우드 146% 폭증 실적 한눈에'
 description: '오라클이 AI 데이터센터 수요에 힘입어 시장 예상을 웃돈 분기 실적을 냈습니다. 매출·클라우드 숫자의 의미와 줄어든 수주잔고, 이번 주 변수를 정리했습니다.'
 pubDate: 2026-12-15
+category: economy
 tags: ['오라클', '오라클 주가', 'AI 데이터센터', '클라우드', '뉴욕증시']
 image: '/images/blog/2026-12-15-oracle-earnings-cloud-news.jpg'
 imageAlt: '밤에 불이 켜진 미국 텍사스 오스틴의 오라클 캠퍼스 건물'

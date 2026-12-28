@@ -2,6 +2,7 @@
 title: '박서진 장구 실종 사태? 살림남 국가대표 무대 앞 무슨 일'
 description: '트로트 가수 최초로 ABU 송 페스티벌 한국 대표가 된 박서진이 스리랑카 본무대 직전 명장에게 받은 장구를 잃어버리는 위기를 맞습니다. 살림남 486회 내용과 배경을 정리했습니다.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['박서진', '살림남', '박효정', 'ABU 송 페스티벌', '트로트']
 image: '/images/blog/2026-12-12-park-seojin-abu-janggu-news.jpg'
 imageAlt: '살림남 방송 장면, 눈물을 닦는 박효정과 당황한 표정의 박서진'

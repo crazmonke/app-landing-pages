@@ -2,6 +2,7 @@
 title: 'Korean Court Chief Offers to Quit After Top Judge''s Impeachment'
 description: 'Yoon Sang-do is the first sitting chief judge to offer to resign since South Korea impeached its chief justice. Why, and why judges are not all of one mind.'
 pubDate: 2026-12-16
+category: politics
 tags: ['South Korea', 'Judiciary', 'Impeachment', 'Cho Hee-dae', 'Politics']
 image: '/images/blog/2026-12-16-yoon-sangdo-court-chief-resigns-news.jpg'
 imageAlt: 'Yoon Sang-do, chief judge of the Seoul Northern District Court, speaking at a meeting table'

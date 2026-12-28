@@ -2,6 +2,7 @@
 title: 'Live Nation''s 20,000-Seat K-Pop Arena Near Seoul: Why It Stalled'
 description: 'A half-built arena in Goyang, just outside Seoul, stalled since 2023, will restart in March 2027 under Live Nation, with a 20,000-seat hall due in 2032 and a temporary venue in 2028.'
 pubDate: 2026-12-15
+category: society
 tags: ['Goyang', 'Live Nation', 'K-Culture Valley', 'K-pop', 'Concert venues']
 image: '/images/blog/2026-12-15-goyang-kculture-valley-arena-news.jpg'
 imageAlt: 'Officials from Gyeonggi Province, Goyang, GH and Live Nation holding signed agreements at the K-Culture Valley arena ceremony'

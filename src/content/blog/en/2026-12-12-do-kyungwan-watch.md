@@ -2,6 +2,7 @@
 title: 'TV Host Do Kyung-wan Shows Off a Rare Watch After "Broke" Claim'
 description: 'After saying on TV he had 250,000 won in his account, broadcaster Do Kyung-wan unveiled a limited-edition watch worth about 4 million won. Why it sparked debate.'
 pubDate: 2026-12-12
+category: entertainment
 tags: ['Do Kyung-wan', 'Korean entertainment', 'Jang Yoon-jeong', 'Celebrity controversy', 'Watches']
 image: '/images/blog/2026-12-12-do-kyungwan-watch-news.jpg'
 imageAlt: 'Do Kyung-wan holding up a limited-edition wristwatch in a YouTube video'

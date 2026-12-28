@@ -2,6 +2,7 @@
 title: '천위페이, 신두 꺾고 中 자존심…왕즈이 충격패에 판도 요동'
 description: 'BWF 월드투어 파이널스 첫날, 천위페이는 신두를 2-0으로 꺾었고 왕즈이는 미야자키에게 졌습니다. 안세영의 12관왕 도전에 미칠 영향까지 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['천위페이', '왕즈이', '안세영', '월드투어 파이널스', '배드민턴']
 image: '/images/blog/2026-12-10-chen-yufei-world-tour-finals-news.jpg'
 imageAlt: '경기 중 주먹을 쥐며 기뻐하는 중국 배드민턴 선수 천위페이'

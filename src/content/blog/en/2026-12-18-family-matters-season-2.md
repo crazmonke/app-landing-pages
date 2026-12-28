@@ -2,6 +2,7 @@
 title: 'Family Matters Season 2 Is Here. So Where Did the Father Go?'
 description: 'Bae Doona''s brain-hacking mom returns on December 18 without the father from season one. The episode schedule, the new cast and what to know first.'
 pubDate: 2026-12-18
+category: entertainment
 tags: ['Family Matters', 'Bae Doona', 'Coupang Play', 'K-drama']
 image: '/images/blog/2026-12-18-family-matters-season-2-news.jpg'
 imageAlt: 'Bae Doona as Young-soo in a still from Family Matters season two'

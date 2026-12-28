@@ -2,6 +2,7 @@
 title: '조희대 탄핵 규탄, 연세대 97.6% 찬성…23일 총궐기 한눈에'
 description: '중앙대·부산대·연세대 학생총회가 조희대 대법원장 탄핵소추 규탄을 결의했습니다. 표결 숫자와 반대 의견, 23일 신촌 총궐기 일정을 정리했습니다.'
 pubDate: 2026-12-22
+category: politics
 tags: ['조희대', '대법원장 탄핵', '학생총회', '연세대', '부산대']
 image: '/images/blog/2026-12-22-campus-assembly-impeachment-rally-news.jpg'
 imageAlt: '22일 새벽 연세대에서 열린 학생총회에서 비표를 들어 보이는 학생들'

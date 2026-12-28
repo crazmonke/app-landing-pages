@@ -2,6 +2,7 @@
 title: 'Choi Jae-hoon Hit .170. Why Hanwha Still Wants Its Veteran Catcher'
 description: 'Two of KBO''s four free-agent catchers have re-signed. Hanwha''s Choi Jae-hoon, 37, is still unsigned. His season, the compensation rules and what comes next.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Choi Jae-hoon', 'Hanwha Eagles', 'KBO', 'Free agency', 'Korean baseball']
 image: '/images/blog/2026-12-13-choi-jaehoon-fa-catcher-news.jpg'
 imageAlt: 'Hanwha Eagles catcher Choi Jae-hoon, number 13, in catcher''s gear on the field'

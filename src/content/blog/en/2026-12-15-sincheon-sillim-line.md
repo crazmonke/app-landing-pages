@@ -2,6 +2,7 @@
 title: 'Sincheon–Sillim Line: Why Four Cities Are Fighting for a Rail Link'
 description: 'Korea''s draft 10-year rail plan left the Sincheon–Sillim line as only a project for further review. Four local governments in southwest Seoul and Gyeonggi want it upgraded.'
 pubDate: 2026-12-15
+category: society
 tags: ['Sincheon-Sillim Line', 'Gwanak-gu', 'Seoul transit', 'National rail plan', 'Gyeonggi']
 image: '/images/blog/2026-12-15-sincheon-sillim-line-news.jpg'
 imageAlt: 'Exit 8 of Sillim Station on Seoul Subway Line 2, with the street in front'

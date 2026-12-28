@@ -2,6 +2,7 @@
 title: 'Will Sejong Get a KTX Station? Why Korea''s Next Rail Plan Is a Fight'
 description: 'A draft national rail plan would bring high-speed trains into Sejong, Korea''s administrative city. The neighboring province is furious. Here is why.'
 pubDate: 2026-12-25
+category: society
 tags: ['South Korea', 'KTX', 'Sejong', 'high-speed rail', 'Osong Station']
 image: '/images/blog/2026-12-25-ktx-sejong-station-osong-news.jpg'
 imageAlt: 'Osong residents protesting a Sejong high-speed rail link outside Osong Station'

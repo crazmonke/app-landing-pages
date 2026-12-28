@@ -2,6 +2,7 @@
 title: '국무회의서 "왜 당했냐 공격은 국익 아냐" 이 대통령 반박, 이유는?'
 description: '이재명 대통령이 순방 뒤 국무회의에서 한미 정상회담 비판에 반박했습니다. 무엇을 말했고 무엇을 말하지 않았는지, 여야 입장까지 정리했습니다.'
 pubDate: 2026-12-22
+category: politics
 tags: ['국무회의', '이재명 대통령', '한미 정상회담', '주한미군', '외교']
 image: '/images/blog/2026-12-22-lee-cabinet-diplomacy-rebuttal-news.jpg'
 imageAlt: '22일 청와대 국무회의에서 손짓하며 발언하는 이재명 대통령'

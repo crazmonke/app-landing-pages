@@ -1,0 +1,20 @@
+---
+// 검색창 + 분류 메뉴 (목록 페이지 위쪽)
+import { UI, prefix, listUrl, type Lang } from '../i18n';
+import { CATEGORIES, CATEGORY_LABELS, type Category } from '../categories';
+
+interface Props { lang: Lang; category?: Category; current?: 'list' | 'archive' }
+const { lang, category, current = 'list' } = Astro.props;
+const t = UI[lang];
+---
+<form class="search-form" action={`${prefix(lang)}/search/`} method="get" role="search">
+  <input type="search" name="q" placeholder={t.searchPlaceholder} aria-label={t.search} autocomplete="off" />
+  <button type="submit">{t.search}</button>
+</form>
+<nav class="chips" aria-label={t.categoryLabel}>
+  <a href={listUrl(lang)} class:list={{ active: current === 'list' && !category }}>{t.all}</a>
+  {CATEGORIES.map((c) => (
+    <a href={listUrl(lang, 1, c)} class:list={{ active: category === c }}>{CATEGORY_LABELS[lang][c]}</a>
+  ))}
+  <a href={`${prefix(lang)}/archive/`} class:list={{ active: current === 'archive' }}>{t.archive}</a>
+</nav>

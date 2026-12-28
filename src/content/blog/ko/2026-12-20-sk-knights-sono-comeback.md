@@ -2,6 +2,7 @@
 title: '고양 소노 대 서울 SK, 17점 차가 사라진 뒤 생긴 일'
 description: 'SK가 17점 차 리드를 모두 잃고도 소노를 72-69로 꺾었습니다. 3점슛 1개 넣는 데 16번 걸린 신인 고찬유가 마지막에 해결했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['프로농구', '서울 SK', '고양 소노', '고찬유', '이정현']
 image: '/images/blog/2026-12-20-sk-knights-sono-comeback-news.jpg'
 imageAlt: '소노전에서 활짝 웃는 서울 SK 선수와 동료 자밀 워니'

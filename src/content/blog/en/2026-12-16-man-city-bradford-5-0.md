@@ -2,6 +2,7 @@
 title: 'Man City 5-0 Bradford: How a Benched Cherki Ran the Show'
 description: 'Rayan Cherki had a goal and three assists as Manchester City beat 10-man Bradford City 5-0 to reach the Carabao Cup semi-finals. Key moments and context.'
 pubDate: 2026-12-16
+category: sports
 tags: ['Manchester City', 'Rayan Cherki', 'Carabao Cup', 'Bradford City', 'Football']
 image: '/images/blog/2026-12-16-man-city-bradford-5-0-news.jpg'
 imageAlt: 'Rayan Cherki celebrating with Manchester City teammates against Bradford City'

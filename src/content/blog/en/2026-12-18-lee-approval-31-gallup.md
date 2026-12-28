@@ -2,6 +2,7 @@
 title: 'Why President Lee''s Approval Just Hit a Record-Low 31% in Korea'
 description: 'Gallup Korea put President Lee Jae-myung''s approval at 31%, down 10 points in three weeks. What drove the drop and how to read the numbers.'
 pubDate: 2026-12-18
+category: politics
 tags: ['Lee Jae-myung', 'approval rating', 'Gallup Korea', 'South Korea politics', 'opinion poll']
 image: '/images/blog/2026-12-18-lee-approval-31-gallup-news.jpg'
 imageAlt: 'South Korean President Lee Jae-myung seated, looking toward the camera'

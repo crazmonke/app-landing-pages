@@ -2,6 +2,7 @@
 title: '성시경 ''사랑이 눈에 보이는 것보다 가까이 있음'', 제목의 진짜 의미는?'
 description: '성시경이 크리스마스이브에 새 발라드를 냈습니다. 적재가 만든 곡의 내용과 독특한 제목, 매진된 연말 콘서트와 무도관 일정을 정리했습니다.'
 pubDate: 2026-12-25
+category: entertainment
 tags: ['성시경', '적재', '신곡', '발라드', '콘서트']
 image: '/images/blog/2026-12-25-sung-sikyung-christmas-eve-ballad-news.jpg'
 imageAlt: '밤거리의 차 안에서 창밖을 바라보는 성시경'

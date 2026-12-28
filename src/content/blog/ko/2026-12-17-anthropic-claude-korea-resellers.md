@@ -2,6 +2,7 @@
 title: '삼성·LG·SK가 클로드를 판다? 앤트로픽 한국 공략 총정리'
 description: '앤트로픽이 삼성SDS, LG CNS, SK AX, 메가존클라우드를 클로드 공식 리셀러로 지정했습니다. 기업 고객에게 달라지는 점과 아직 안 되는 것을 정리했습니다.'
 pubDate: 2026-12-17
+category: tech
 tags: ['앤트로픽', '클로드', '삼성SDS', 'LG CNS', '기업용 AI']
 image: '/images/blog/2026-12-17-anthropic-claude-korea-resellers-news.jpg'
 imageAlt: '앤트로픽 크리스 차우리 인터내셔널 총괄(왼쪽)과 이준희 삼성SDS 대표(오른쪽)'

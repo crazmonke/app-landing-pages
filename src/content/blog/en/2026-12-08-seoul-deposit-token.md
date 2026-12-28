@@ -2,6 +2,7 @@
 title: 'Seoul to Pay Shops Next Day With Deposit Tokens: What That Means'
 description: 'Seoul will be the first Korean local government to use bank deposit tokens to settle gift-card payments. Here is how the Bank of Korea pilot works.'
 pubDate: 2026-12-08
+category: economy
 tags: ['Seoul', 'Bank of Korea', 'deposit token', 'Project Hangang', 'fintech']
 image: '/images/blog/2026-12-08-seoul-deposit-token-news.jpg'
 imageAlt: 'Photo from news coverage: Seoul to Pay Shops Next Day With Deposit Tokens: What That Means'

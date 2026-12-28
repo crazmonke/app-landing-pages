@@ -2,6 +2,7 @@
 title: 'Why Kim Se-jin Knelt on Court: SOOP''s Rise After 7 Straight Losses'
 description: 'Korea''s newest women''s volleyball club, rebuilt from a folded team, lost its first seven games and has now won twice. Here is why.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Kim Se-jin', 'SOOP Supers', 'V-League', 'Korean volleyball', 'Women''s volleyball']
 image: '/images/blog/2026-12-13-soop-supers-kim-sejin-news.jpg'
 imageAlt: 'SOOP head coach Kim Se-jin kneeling on the court while talking to a player'

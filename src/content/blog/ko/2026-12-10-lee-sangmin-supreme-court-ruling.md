@@ -2,6 +2,7 @@
 title: '이상민 대법원 선고 14일, 징역 9년 그대로 갈까?'
 description: '언론사 단전·단수 지시 혐의로 2심에서 징역 9년을 받은 이상민 전 행안부 장관의 대법원 선고가 14일로 잡혔습니다. 구속 만료 나흘 전입니다.'
 pubDate: 2026-12-10
+category: politics
 tags: ['이상민', '대법원', '내란', '12·3 비상계엄', '단전단수']
 image: '/images/blog/2026-12-10-lee-sangmin-supreme-court-ruling-news.jpg'
 imageAlt: '법정 피고인석에 앉아 있는 이상민 전 행정안전부 장관'

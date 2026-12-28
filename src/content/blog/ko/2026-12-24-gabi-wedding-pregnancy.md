@@ -2,6 +2,7 @@
 title: '가비 결혼·임신 동시 발표, 결혼식은 왜 2년 뒤일까?'
 description: '댄서 가비가 크리스마스이브에 결혼과 임신을 함께 알렸습니다. 예비 신랑 로브는 누구인지, 결혼식을 2년 뒤로 잡은 이유와 활동 계획을 정리했습니다.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['가비', '로브', '라치카', '스트릿 우먼 파이터', '결혼']
 image: '/images/blog/2026-12-24-gabi-wedding-pregnancy-news.jpg'
 imageAlt: '유튜브 영상에서 초음파 사진을 들어 보이며 임신 소식을 전하는 댄서 가비'

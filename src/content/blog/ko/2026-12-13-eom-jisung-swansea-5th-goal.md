@@ -2,6 +2,7 @@
 title: '엄지성 시즌 5호골, 평점 8.92 MOM…스완지 ''해결사'' 된 이유'
 description: '엄지성이 찰턴 원정에서 감아차기 동점골로 시즌 5호골을 넣고 최고 평점을 받았습니다. 기록과 최근 흐름, 다음 경기를 정리했습니다.'
 pubDate: 2026-12-13
+category: sports
 tags: ['엄지성', '스완지시티', '챔피언십', '해외축구', '축구 국가대표']
 image: '/images/blog/2026-12-13-eom-jisung-swansea-5th-goal-news.jpg'
 imageAlt: '스완지 시티 원정 유니폼을 입은 엄지성이 득점 뒤 팔을 벌리고 있는 모습'

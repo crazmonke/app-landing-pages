@@ -2,6 +2,7 @@
 title: '오픈AI, 애플에 맞소송…무슨 일인가'
 description: '애플의 영업비밀 소송에 오픈AI가 11월 27일 맞소송으로 대응했습니다. 양측 주장과 쟁점, 앞으로의 전개를 정리했습니다.'
 pubDate: 2026-11-28
+category: tech
 tags: ['오픈AI', '애플', '영업비밀', 'AI기기']
 image: '/images/blog/2026-11-28-openai-apple-countersuit-news.jpg'
 imageAlt: '오픈AI, 애플에 맞소송…무슨 일인가 관련 기사 사진'

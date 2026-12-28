@@ -2,6 +2,7 @@
 title: '내년 실손보험료 9.2% 인상, 내 보험료도 그만큼 오를까?'
 description: '2027년 실손보험료가 평균 9.2% 오릅니다. 5년 만의 최대 폭이지만 가입자마다 다릅니다. 세대별 인상률과 자동차보험 전망까지 한눈에.'
 pubDate: 2026-12-24
+category: economy
 tags: ['실손보험', '보험료 인상', '보험', '5세대 실손', '자동차보험']
 image: '/images/blog/2026-12-24-medical-insurance-premium-2027-news.jpg'
 imageAlt: '실손의료비 문구가 붙은 서울의 한 보험사 대리점 외부'

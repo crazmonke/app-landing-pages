@@ -2,6 +2,7 @@
 title: 'Why South Korea''s President Can''t Simply Move the Central Bank'
 description: 'President Lee says the Bank of Korea could work from Daegu or Sejong. The bank''s staff are in revolt, and the law says Seoul. Both sides explained.'
 pubDate: 2026-12-20
+category: economy
 tags: ['Bank of Korea', 'South Korea', 'central bank independence', 'Lee Jae-myung', 'Sejong']
 image: '/images/blog/2026-12-20-bank-of-korea-relocation-news.jpg'
 imageAlt: 'Bank of Korea union members holding signs at a rally against relocating the head office'

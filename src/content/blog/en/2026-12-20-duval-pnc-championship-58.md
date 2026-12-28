@@ -2,6 +2,7 @@
 title: 'How Did David Duval and His Son Shoot 58 at the PNC?'
 description: 'David and Brady Duval opened the PNC Championship with a 14-under 58. Here is how the scramble format works, the leaderboard, and what comes next.'
 pubDate: 2026-12-20
+category: sports
 tags: ['PNC Championship', 'David Duval', 'Brady Duval', 'Nelly Korda', 'golf']
 image: '/images/blog/2026-12-20-duval-pnc-championship-58-news.jpg'
 imageAlt: 'David Duval smiling on the golf course'

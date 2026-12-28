@@ -2,6 +2,7 @@
 title: 'Kkalkkal Witch Is Back: Why 90s Kids in Korea Are Emotional'
 description: 'Comedian Kim Sung-eun, known as the Kkalkkal Witch on Korea''s kids show TV Kindergarten, is returning as a grandmother. Here is what happened and why it struck a chord.'
 pubDate: 2026-12-07
+category: entertainment
 tags: ['Kkalkkal Witch', 'Kim Sung-eun', 'TV Kindergarten', 'nostalgia', 'Korean TV']
 image: '/images/blog/2026-12-07-kkalkkal-witch-return-news.jpg'
 imageAlt: 'Photo from news coverage: Kkalkkal Witch Is Back: Why 90s Kids in Korea Are Emotional'

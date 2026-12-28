@@ -2,6 +2,7 @@
 title: 'China Fired a Weapon From a Satellite at a Missile? What We Know'
 description: 'A top US commander says China tried to intercept a missile with a weapon from orbit. Here is what is confirmed, what is claimed and what remains unclear.'
 pubDate: 2026-12-06
+category: world
 tags: ['China', 'Space Weapons', 'Shiyan-33', 'Golden Dome', 'US-China']
 image: '/images/blog/2026-12-06-china-space-weapon-test-news.jpg'
 imageAlt: 'Photo from news coverage: China Fired a Weapon From a Satellite at a Missile? What We Know'

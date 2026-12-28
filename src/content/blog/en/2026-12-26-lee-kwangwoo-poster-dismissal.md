@@ -2,6 +2,7 @@
 title: 'Why a Movie-Poster Meme Helped Cost a Korean Security Chief His Job'
 description: 'A Seoul court upheld the firing of Lee Kwang-woo, a presidential security official who had staff spread a doctored poster of opposition politicians.'
 pubDate: 2026-12-26
+category: politics
 tags: ['Lee Kwang-woo', 'Presidential Security Service', 'South Korea', 'political neutrality', 'court ruling']
 image: '/images/blog/2026-12-26-lee-kwangwoo-poster-dismissal-news.jpg'
 imageAlt: 'Lee Kwang-woo, former Presidential Security Service division chief, facing reporters'

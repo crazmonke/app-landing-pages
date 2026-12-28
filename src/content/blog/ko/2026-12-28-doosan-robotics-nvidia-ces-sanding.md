@@ -2,6 +2,7 @@
 title: '1시간 계산을 1000분의 1초대로? 두산 로봇, 엔비디아와 만든 것'
 description: '두산로보틱스가 CES 2027에서 스스로 판단해 연마하는 로봇을 처음 공개합니다. 84% 단축의 의미와 아직 알 수 없는 것을 정리했습니다.'
 pubDate: 2026-12-28
+category: tech
 tags: ['로봇', '두산로보틱스', '엔비디아', 'CES 2027', '피지컬 AI']
 image: '/images/blog/2026-12-28-doosan-robotics-nvidia-ces-sanding-news.jpg'
 imageAlt: '두산로보틱스의 ‘에이전틱 샌딩’ 솔루션 소개 이미지 속 협동로봇'

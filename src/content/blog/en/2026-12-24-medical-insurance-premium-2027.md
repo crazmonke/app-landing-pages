@@ -2,6 +2,7 @@
 title: 'Korea''s Private Health Insurance Is Going Up 9.2%. Why Again?'
 description: 'Premiums on Korea''s popular medical indemnity plans rise 9.2% on average in 2027, the most since 2022. Here is who pays more, and when.'
 pubDate: 2026-12-24
+category: economy
 tags: ['Korea insurance', 'health insurance', 'premiums', 'cost of living', 'car insurance']
 image: '/images/blog/2026-12-24-medical-insurance-premium-2027-news.jpg'
 imageAlt: 'Exterior of an insurance agency in Seoul with a sign advertising medical expense cover'

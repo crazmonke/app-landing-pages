@@ -2,6 +2,7 @@
 title: '알테오젠 키트루다SC 538억원 마일스톤, 무슨 뜻일까'
 description: '알테오젠이 MSD로부터 키트루다SC 판매 마일스톤 4000만 달러(약 538억원)를 받게 됐습니다. 마일스톤의 의미와 기술, 계약 구조를 쉽게 정리했습니다.'
 pubDate: 2026-11-27
+category: economy
 tags: ['알테오젠', '키트루다SC', '마일스톤', '바이오']
 image: '/images/blog/2026-11-27-alteogen-keytruda-sc-milestone-news.jpg'
 imageAlt: '알테오젠 키트루다SC 538억원 마일스톤, 무슨 뜻일까 관련 기사 사진'

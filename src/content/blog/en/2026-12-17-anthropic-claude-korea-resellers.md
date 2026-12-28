@@ -2,6 +2,7 @@
 title: 'Why Samsung, LG and SK Units Are Now Selling Claude in Korea'
 description: 'Anthropic has named four Korean IT firms as official Claude resellers. What changes for customers, and why they also work with OpenAI.'
 pubDate: 2026-12-17
+category: tech
 tags: ['Anthropic', 'Claude', 'Samsung SDS', 'LG CNS', 'Enterprise AI']
 image: '/images/blog/2026-12-17-anthropic-claude-korea-resellers-news.jpg'
 imageAlt: 'Chris Ciauri of Anthropic (left) with Samsung SDS CEO Lee June-hee (right)'

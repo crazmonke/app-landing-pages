@@ -2,6 +2,7 @@
 title: '가스터빈 공급난, AI 데이터센터와 두산에너빌리티'
 description: 'AI 데이터센터 전력 수요로 가스터빈 납기가 5~6년까지 늘었다. 지난달 대미 수출 6,500만 달러가 찍힌 배경과 공급난의 구조를 정리했다.'
 pubDate: 2026-11-30
+category: economy
 tags: ['가스터빈', 'AI 데이터센터', '두산에너빌리티', '전력']
 image: '/images/blog/2026-11-30-gas-turbine-ai-power-news.jpg'
 imageAlt: '가스터빈 공급난, AI 데이터센터와 두산에너빌리티 관련 기사 사진'

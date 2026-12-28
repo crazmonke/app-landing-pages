@@ -2,6 +2,7 @@
 title: 'Prosecutor Who Criticized Daejang-dong Appeal Wins Again'
 description: 'Seoul High Court again ruled that the Justice Ministry''s reassignment of prosecutor Jung Yu-mi, who criticized the dropped Daejang-dong appeal, was unlawful.'
 pubDate: 2026-12-03
+category: politics
 tags: ['Jung Yu-mi', 'Daejang-dong', 'Justice Ministry', 'prosecutors']
 image: '/images/blog/2026-12-03-jung-yumi-appeal-news.jpg'
 imageAlt: 'Photo from news coverage: Prosecutor Who Criticized Daejang-dong Appeal Wins Again'

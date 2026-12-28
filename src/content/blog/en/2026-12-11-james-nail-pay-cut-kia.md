@@ -2,6 +2,7 @@
 title: 'James Naile Takes a Pay Cut So KIA Can Keep All Its Foreign Stars'
 description: 'KIA Tigers ace James Naile accepted $200,000 less so the club could re-sign Adam Oller and Harold Castro under the KBO''s $4.6M foreign-player cap.'
 pubDate: 2026-12-11
+category: sports
 tags: ['James Naile', 'KIA Tigers', 'KBO', 'Baseball']
 image: '/images/blog/2026-12-11-james-nail-pay-cut-kia-news.jpg'
 imageAlt: 'KIA Tigers foreign players in team caps watching a game from the dugout'

@@ -2,6 +2,7 @@
 title: 'Korea Built a Free AI for Everyone, Then Called a Rival on Day One'
 description: 'South Korea launched AI for All, three free assistants built on local models. Day one brought errors, harsh reviews and talk of a Pickle tie-up.'
 pubDate: 2026-12-17
+category: tech
 tags: ['AI for All', 'South Korea', 'LG', 'Kakao', 'SK Telecom', 'Pickle']
 image: '/images/blog/2026-12-17-modu-ai-launch-pickle-news.jpg'
 imageAlt: 'Panels for the SKT, KT and Kakao services at the AI for All launch event in Seoul'

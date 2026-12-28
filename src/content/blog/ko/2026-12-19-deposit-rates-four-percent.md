@@ -2,6 +2,7 @@
 title: '정기예금 금리 4% 시대? 7개월에 100조 몰린 이유 총정리'
 description: '농협은행과 iM뱅크가 18일 예적금 금리를 올렸습니다. 정기예금에 돈이 몰리는 이유와 최고 금리 숫자를 읽는 법을 정리했습니다.'
 pubDate: 2026-12-19
+category: economy
 tags: ['정기예금', '예금금리', '특판예금', '농협은행', '기준금리']
 image: '/images/blog/2026-12-19-deposit-rates-four-percent-news.jpg'
 imageAlt: 'NH농협은행 간판이 걸린 본점 건물 외관'

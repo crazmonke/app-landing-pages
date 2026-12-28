@@ -2,6 +2,7 @@
 title: '리버풀, 포르투에 1-2 충격 역전패…막판 10분에 무너진 이유'
 description: '리버풀이 안필드에서 포르투에 막판 10분 동안 두 골을 내주며 1-2로 졌습니다. 포르투의 역사적 첫 승과 리버풀 순위 영향까지 정리했습니다.'
 pubDate: 2026-12-10
+category: sports
 tags: ['리버풀', '포르투', '챔피언스리그', '비르츠', '안필드']
 image: '/images/blog/2026-12-10-liverpool-porto-anfield-news.jpg'
 imageAlt: '안필드에서 선제골을 넣은 뒤 관중 앞에서 기뻐하는 리버풀 플로리안 비르츠'

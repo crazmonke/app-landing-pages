@@ -2,6 +2,7 @@
 title: '대법원장 탄핵안 가결, 헌정사 처음…조희대 직무정지 이유는?'
 description: '조희대 대법원장 탄핵소추안이 10일 찬성 169표로 국회를 통과했습니다. 6가지 탄핵 사유와 조 대법원장의 반박, 헌재 심판 전망을 정리했습니다.'
 pubDate: 2026-12-10
+category: politics
 tags: ['조희대', '대법원장 탄핵', '헌법재판소', '국회', '사법부']
 image: '/images/blog/2026-12-10-chief-justice-impeachment-passed-news.jpg'
 imageAlt: '대법원 회견장 연단에서 입장을 밝히는 조희대 대법원장'

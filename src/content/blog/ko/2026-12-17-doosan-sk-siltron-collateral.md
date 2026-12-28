@@ -2,6 +2,7 @@
 title: '두산에너빌리티 지분 절반이 담보로…두산은 왜 이렇게까지?'
 description: '두산이 SK실트론을 사려고 두산에너빌리티 주식 6283만주를 새로 담보로 맡깁니다. 기존 담보까지 합치면 보유 지분의 절반. 구조를 한눈에 정리했습니다.'
 pubDate: 2026-12-17
+category: economy
 tags: ['두산에너빌리티', '두산', 'SK실트론', '반도체', '웨이퍼']
 image: '/images/blog/2026-12-17-doosan-sk-siltron-collateral-news.jpg'
 imageAlt: '경기 성남시 분당두산타워 전경'

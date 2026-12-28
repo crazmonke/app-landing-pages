@@ -2,6 +2,7 @@
 title: 'An AI VTuber Sold Out a Real Venue, and Still Expected to Lose Money'
 description: 'Neuro-sama, a streamer with no human performer behind her, booked a live band and an LA venue. Why her creator accepted a loss, and what comes next.'
 pubDate: 2026-12-20
+category: tech
 tags: ['Neuro-sama', 'AI VTuber', 'Vedal', 'Evil Neuro', 'Twitch']
 image: '/images/blog/2026-12-20-neuro-sama-first-live-concert-news.jpg'
 imageAlt: 'Promotional art for the Los Angeles concert showing the characters Neuro-sama and Evil Neuro'

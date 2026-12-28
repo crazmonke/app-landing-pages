@@ -2,6 +2,7 @@
 title: '아탈란타 대 나폴리 2-2, VAR 두 번이 바꾼 승부와 알레그리 위기론'
 description: '나폴리가 두 번 앞섰지만 아탈란타가 두 번 따라붙었습니다. VAR로 살아난 두 골, 흔들리는 알레그리 감독, 양 팀 순위를 정리했습니다.'
 pubDate: 2026-12-21
+category: sports
 tags: ['아탈란타', '나폴리', '세리에A', '맥토미니', '알레그리']
 image: '/images/blog/2026-12-21-atalanta-napoli-2-2-news.jpg'
 imageAlt: '아탈란타의 파살리치가 나폴리 라파 마린의 태클을 받는 장면'

@@ -2,6 +2,7 @@
 title: '천무 다연장로켓, FA-50 이어 말레이시아 수출 진짜 가능할까'
 description: '말레이시아 육군참모총장이 K-DEX 2026에서 천무 다연장로켓과 K2 전차를 직접 살펴봤다. 무엇이 확인됐고 무엇은 아직인지, 말레이시아가 관심을 갖는 이유를 정리했다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['천무 다연장로켓', '말레이시아', 'K2 전차', 'K-방산', '한화에어로스페이스']
 image: '/images/blog/2026-12-15-malaysia-chunmoo-k2-interest-news.jpg'
 imageAlt: 'K-DEX 2026 전시장에서 천무 다연장로켓 모형 옆에 선 말레이시아 육군 지휘부'

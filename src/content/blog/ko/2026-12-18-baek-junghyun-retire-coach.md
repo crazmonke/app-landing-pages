@@ -2,6 +2,7 @@
 title: '백정현 은퇴, 쉬지 않고 바로 호주로 간 진짜 이유'
 description: '삼성 원클럽맨 좌완 백정현이 20년 프로 생활을 마치고 코치로 새 출발합니다. SNS 소감, 통산 기록, 호주행 이유를 정리했습니다.'
 pubDate: 2026-12-18
+category: sports
 tags: ['백정현', '삼성 라이온즈', 'KBO', '은퇴', '배찬승']
 image: '/images/blog/2026-12-18-baek-junghyun-retire-coach-news.jpg'
 imageAlt: '삼성 라이온즈 유니폼을 입은 백정현이 공을 던지는 모습'

@@ -2,6 +2,7 @@
 title: 'Why last-place Kiwoom spent ₩1.2bn on LG lefty Ham Deok-ju'
 description: 'Ham Deok-ju opted out of his LG Twins deal and signed a two-year, ₩1.2 billion contract with the Kiwoom Heroes. Why the KBO''s worst team is finally spending.'
 pubDate: 2026-12-15
+category: sports
 tags: ['Ham Deok-ju', 'Kiwoom Heroes', 'LG Twins', 'KBO', 'Free agency']
 image: '/images/blog/2026-12-15-ham-deokju-kiwoom-fa-news.jpg'
 imageAlt: 'Pitcher Ham Deok-ju posing in front of the Kiwoom Heroes logo'

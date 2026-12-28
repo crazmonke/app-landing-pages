@@ -2,6 +2,7 @@
 title: 'Japan Will Pay a Record 1.66 Trillion Yen for US Troops. Why?'
 description: 'Tokyo and Washington agreed on 1.66 trillion yen over five years, up 57%. What the money buys, and why South Korea is watching closely.'
 pubDate: 2026-12-25
+category: world
 tags: ['Japan', 'US Forces Japan', 'host nation support', 'US-Japan alliance', 'South Korea']
 image: '/images/blog/2026-12-25-japan-us-troops-cost-deal-news.jpg'
 imageAlt: 'Japanese Foreign Minister Toshimitsu Motegi explaining the cost-sharing agreement at the Foreign Ministry on December 25'

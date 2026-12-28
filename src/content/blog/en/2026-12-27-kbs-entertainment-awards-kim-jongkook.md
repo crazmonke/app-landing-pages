@@ -2,6 +2,7 @@
 title: 'Kim Jong-kook''s Rare On-Air Thank-You, and Who Won KBS''s Top Prize'
 description: 'Kim Jong-kook thanked his wife live at the 2026 KBS Entertainment Awards. Comedian Kim Young-hee won the grand prize. Winners and context.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['Kim Jong-kook', 'KBS Entertainment Awards', 'Kim Young-hee', 'Korean variety']
 image: '/images/blog/2026-12-27-kbs-entertainment-awards-kim-jongkook-news.jpg'
 imageAlt: 'Kim Jong-kook giving his acceptance speech at the 2026 KBS Entertainment Awards'

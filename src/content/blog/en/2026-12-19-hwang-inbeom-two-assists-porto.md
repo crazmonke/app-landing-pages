@@ -2,6 +2,7 @@
 title: 'Hwang In-beoms Two Assists for Porto: Why One Cup Start Matters'
 description: 'Benched for 50 days, South Korea midfielder Hwang In-beom set up both goals as Porto beat UD Leiria 2-0 in the Portuguese Cup. What it means for his place.'
 pubDate: 2026-12-19
+category: sports
 tags: ['Hwang In-beom', 'FC Porto', 'Taça de Portugal', 'Francesco Farioli', 'Korean football']
 image: '/images/blog/2026-12-19-hwang-inbeom-two-assists-porto-news.jpg'
 imageAlt: 'Hwang In-beom dribbling the ball in FC Portos black away kit'

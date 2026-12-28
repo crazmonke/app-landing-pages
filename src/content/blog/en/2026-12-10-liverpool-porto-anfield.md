@@ -2,6 +2,7 @@
 title: 'Liverpool 1-2 Porto: How the Reds Lost a Historic Game at Anfield'
 description: 'Florian Wirtz scored, then Porto struck twice in the last 10 minutes for their first ever win over Liverpool. What happened and why it matters.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Liverpool', 'Porto', 'Champions League', 'Wirtz', 'Anfield']
 image: '/images/blog/2026-12-10-liverpool-porto-anfield-news.jpg'
 imageAlt: 'Liverpool midfielder Florian Wirtz celebrating in front of fans at Anfield'

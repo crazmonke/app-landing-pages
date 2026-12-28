@@ -2,6 +2,7 @@
 title: '329만원 아이폰 듀오, 필름 붙이면 안 되는 진짜 이유'
 description: '애플이 아이폰 듀오 관리 지침을 공개했습니다. 안쪽 화면 보호필름을 말리는 이유와 하면 안 되는 행동, 국내 수리비를 정리했습니다.'
 pubDate: 2026-12-24
+category: tech
 tags: ['아이폰', '아이폰 듀오', '애플', '폴더블폰', '수리비']
 image: '/images/blog/2026-12-24-iphone-duo-care-guide-news.jpg'
 imageAlt: '두 손으로 펼쳐 든 아이폰 듀오의 안쪽 화면'

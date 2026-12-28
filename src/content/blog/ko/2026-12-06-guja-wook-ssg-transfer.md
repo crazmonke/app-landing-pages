@@ -2,6 +2,7 @@
 title: '구자욱 이적 논란, 308억 SSG행 왜 이렇게 뜨거운가'
 description: '삼성 프랜차이즈 스타 구자욱이 8년 최대 308억 원에 SSG로 이적했습니다. 계약 내용과 삼성이 받을 FA 보상, 팬 반응의 배경을 정리했습니다.'
 pubDate: 2026-12-06
+category: sports
 tags: ['구자욱', 'SSG 랜더스', '삼성 라이온즈', 'FA', 'KBO']
 image: '/images/blog/2026-12-06-guja-wook-ssg-transfer-news.jpg'
 imageAlt: '구자욱 이적 논란, 308억 SSG행 왜 이렇게 뜨거운가 관련 기사 사진'

@@ -2,6 +2,7 @@
 title: '은퇴했던 표승주, 4000점 돌파 보도…1년 만의 반전'
 description: 'FA 미계약으로 은퇴했던 표승주가 흥국생명에서 통산 4000점을 넘어섰다는 보도가 나왔습니다. 복귀 과정과 SOOP전 역전승을 정리했습니다.'
 pubDate: 2026-12-25
+category: sports
 tags: ['표승주', '흥국생명', 'V리그', '여자배구', '킨델란']
 image: '/images/blog/2026-12-25-pyo-seungju-4000-points-comeback-news.jpg'
 imageAlt: '동료 박수연과 포옹하는 흥국생명 표승주 (12월 11일 도로공사전)'

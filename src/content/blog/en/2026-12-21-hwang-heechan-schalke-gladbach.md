@@ -2,6 +2,7 @@
 title: 'Schalke 2-1 Gladbach: Hwang Hee-chan Ends a 569-Minute Home Drought'
 description: 'Hwang Hee-chan scored Schalke''s first home goal of the season before a 94th-minute header won it. Why Korean fans care, and what it means for relegation.'
 pubDate: 2026-12-21
+category: sports
 tags: ['Hwang Hee-chan', 'Schalke 04', 'Borussia Monchengladbach', 'Jens Castrop', 'Bundesliga']
 image: '/images/blog/2026-12-21-hwang-heechan-schalke-gladbach-news.jpg'
 imageAlt: 'Schalke''s Hwang Hee-chan shoots with his left foot against Borussia Mönchengladbach'

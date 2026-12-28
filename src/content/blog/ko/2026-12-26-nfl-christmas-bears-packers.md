@@ -2,6 +2,7 @@
 title: 'NFL 크리스마스, 2점이 가른 명승부…왜 넷플릭스에서 했을까'
 description: '시카고 베어스가 그린베이 패커스를 21-19로 꺾고 플레이오프에 올랐습니다. 마지막 1분 16초와 넷플릭스 중계 배경을 정리했습니다.'
 pubDate: 2026-12-26
+category: sports
 tags: ['NFL', '시카고 베어스', '그린베이 패커스', '넷플릭스', '크리스마스']
 image: '/images/blog/2026-12-26-nfl-christmas-bears-packers-news.jpg'
 imageAlt: '크리스마스 경기에서 패커스 수비를 따돌리고 달리는 베어스 러닝백 디안드레 스위프트'

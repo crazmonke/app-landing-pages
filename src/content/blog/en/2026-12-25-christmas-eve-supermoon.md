@@ -2,6 +2,7 @@
 title: 'Missed the Christmas Eve Supermoon? Why Tonight Still Works'
 description: 'The December 24 full moon was the closest since January 2018. What the ''474 years'' claim really means, and why the moon still looks full a night later.'
 pubDate: 2026-12-25
+category: society
 tags: ['supermoon', 'full moon', 'astronomy', 'Christmas', 'skywatching']
 image: '/images/blog/2026-12-25-christmas-eve-supermoon-news.jpg'
 imageAlt: 'An orange supermoon rising over old buildings in Molfetta, Italy'

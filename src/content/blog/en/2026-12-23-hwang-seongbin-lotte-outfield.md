@@ -2,6 +2,7 @@
 title: 'He Stole 55 Bases. Why Is Hwang Seong-bin''s Job Still Open?'
 description: 'KBO stolen base champion Hwang Seong-bin is not guaranteed a starting spot in 2027. Inside the Lotte Giants'' decision to skip free agency.'
 pubDate: 2026-12-23
+category: sports
 tags: ['Hwang Seong-bin', 'Lotte Giants', 'KBO', 'Korean baseball', 'free agency']
 image: '/images/blog/2026-12-23-hwang-seongbin-lotte-outfield-news.jpg'
 imageAlt: 'Lotte Giants outfielder Hwang Seong-bin leaving the batter''s box after a swing'

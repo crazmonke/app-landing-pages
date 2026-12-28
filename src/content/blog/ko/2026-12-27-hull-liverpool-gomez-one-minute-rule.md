@@ -2,6 +2,7 @@
 title: '헐 시티 대 리버풀, 반칙당한 고메즈가 왜 나갔나…47초 만에 동점골'
 description: '리버풀이 헐 시티와 1-1로 비겼습니다. 밟힌 고메즈가 경기장 밖에 있던 사이 터진 동점골, 논란의 1분 규정을 정리했습니다.'
 pubDate: 2026-12-27
+category: sports
 tags: ['헐 시티', '리버풀', '조 고메즈', '프리미어리그', '박싱데이']
 image: '/images/blog/2026-12-27-hull-liverpool-gomez-one-minute-rule-news.jpg'
 imageAlt: '헐 시티전에서 항의하는 리버풀 수비수 조 고메즈'

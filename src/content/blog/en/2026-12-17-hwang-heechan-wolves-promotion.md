@@ -2,6 +2,7 @@
 title: 'Will Hwang Hee-chan Return to the Premier League? Read the 58%'
 description: 'Wolves have a 58% chance of automatic promotion, so Korean fans see a Premier League return for Hwang Hee-chan. But Schalke hold a key option.'
 pubDate: 2026-12-17
+category: sports
 tags: ['Hwang Hee-chan', 'Wolves', 'Schalke 04', 'Championship', 'football']
 image: '/images/blog/2026-12-17-hwang-heechan-wolves-promotion-news.jpg'
 imageAlt: 'Hwang Hee-chan in a Wolverhampton Wanderers shirt'

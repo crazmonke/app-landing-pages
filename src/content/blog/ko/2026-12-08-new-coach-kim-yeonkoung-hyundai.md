@@ -2,6 +2,7 @@
 title: '신인감독 김연경2, 5연승 도전? 원더독스 vs 현대건설 한눈에'
 description: '신인감독 김연경2 9회에서 원더독스가 현대건설과 직관 매치를 치릅니다. 4연승 배경, 예매 2분 매진, 게스트 라인업을 정리했습니다.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['신인감독 김연경2', '김연경', '원더독스', '현대건설', 'MBC']
 image: '/images/blog/2026-12-08-new-coach-kim-yeonkoung-hyundai-news.jpg'
 imageAlt: '신인감독 김연경2, 5연승 도전? 원더독스 vs 현대건설 한눈에 관련 기사 사진'

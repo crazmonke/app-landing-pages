@@ -2,6 +2,7 @@
 title: '넥슨 휙, 코딩 없이 AI로 게임 만든다? 사용법·일정 한눈에'
 description: '넥슨이 메이플스토리 월드에 AI 창작 기능 휙(HWICK)을 공개했습니다. AI 팀장 4종과 대화로 게임·웹툰을 만드는 방식, 시범 서비스 일정, 2027년 계획을 정리했습니다.'
 pubDate: 2026-12-12
+category: tech
 tags: ['넥슨', '휙', '메이플스토리 월드', '생성형 AI', 'UGC']
 image: '/images/blog/2026-12-12-nexon-hwick-ai-maker-news.jpg'
 imageAlt: '메이플스토리 월드 휙(HWICK) 공식 이미지와 이용자 제작 게임 화면들'

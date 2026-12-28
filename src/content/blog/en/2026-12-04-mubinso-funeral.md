@@ -2,6 +2,7 @@
 title: 'Funerals With No Wake Up 60% in 4 Years in Korea'
 description: 'No-wake funerals are up 60% since 2021. A survey says 71.8% would choose one for themselves, while will-substitute trusts grew fivefold. What is behind it.'
 pubDate: 2026-12-04
+category: society
 tags: ['funeral', 'Korea', 'aging society', 'trusts', 'end-of-life planning']
 image: '/images/blog/2026-12-04-mubinso-funeral-news.jpg'
 imageAlt: 'Photo from news coverage: Funerals With No Wake Up 60% in 4 Years in Korea'

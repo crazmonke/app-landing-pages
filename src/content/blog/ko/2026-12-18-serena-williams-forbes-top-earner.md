@@ -2,6 +2,7 @@
 title: '상금은 20만 달러인데 540억? 세리나 윌리엄스 수입 1위 이유'
 description: '포브스가 발표한 2026년 여자 스포츠 선수 수입 순위에서 세리나 윌리엄스가 7년 만에 1위에 올랐습니다. 4020만 달러 중 4000만 달러가 코트 밖에서 나왔습니다.'
 pubDate: 2026-12-18
+category: sports
 tags: ['세리나 윌리엄스', '포브스', '코코 고프', '테니스', '여자 스포츠']
 image: '/images/blog/2026-12-18-serena-williams-forbes-top-earner-news.jpg'
 imageAlt: 'US오픈 코트에서 미소 짓는 세리나 윌리엄스'

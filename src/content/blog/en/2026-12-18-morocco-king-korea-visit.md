@@ -2,6 +2,7 @@
 title: 'Morocco''s King Quietly Visits Korea: Why Submarines Are in Focus'
 description: 'King Mohammed VI of Morocco has reportedly arrived in Seoul on a private visit. No agenda is public, but Korea''s defense and shipbuilding firms are watching closely.'
 pubDate: 2026-12-18
+category: politics
 tags: ['Morocco', 'Mohammed VI', 'defense industry', 'submarines', 'Korea diplomacy']
 image: '/images/blog/2026-12-18-morocco-king-korea-visit-news.jpg'
 imageAlt: 'King Mohammed VI of Morocco (centre) meeting a Spanish government delegation at the royal palace in Rabat in 2022'

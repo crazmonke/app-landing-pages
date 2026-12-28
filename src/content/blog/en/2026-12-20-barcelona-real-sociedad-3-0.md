@@ -2,6 +2,7 @@
 title: 'Barcelona 3-0 Real Sociedad: How 10 Men Made It Look Easy'
 description: 'Two goals in five minutes, a red card, then a Cancelo rocket. How Barcelona won a 12th straight game and why 51 points is a frightening total.'
 pubDate: 2026-12-20
+category: sports
 tags: ['Barcelona', 'Real Sociedad', 'La Liga', 'Raphinha', 'Joao Cancelo']
 image: '/images/blog/2026-12-20-barcelona-real-sociedad-3-0-news.jpg'
 imageAlt: 'Raphinha celebrates with Barcelona team-mates against Real Sociedad'

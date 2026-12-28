@@ -2,6 +2,7 @@
 title: '유승민 딸 유담 교수, 2위→6위인데 임용은 유지…이유는?'
 description: '감사원은 인천대 교수 채용에 부정청탁이 있었다고 봤지만 임용 취소는 요구하지 않았습니다. 판단 근거와 유승민 전 의원의 반박, 28일 학생총회까지 정리했습니다.'
 pubDate: 2026-12-26
+category: society
 tags: ['유승민', '유담', '인천대', '감사원', '교수 임용']
 image: '/images/blog/2026-12-26-yoo-seongmin-daughter-incheon-univ-audit-news.jpg'
 imageAlt: '과거 선거 유세에서 마이크를 든 유승민 전 의원과 딸 유담 씨'

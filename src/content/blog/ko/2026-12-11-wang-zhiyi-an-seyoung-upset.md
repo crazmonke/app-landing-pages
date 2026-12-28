@@ -2,6 +2,7 @@
 title: '왕즈이, 안세영 또 잡았다…58연승 막은 ''조별 탈락'' 이유는?'
 description: '중국 왕즈이가 BWF 월드투어 파이널스에서 안세영을 2-0으로 꺾었습니다. 2승 1패에도 안세영이 탈락한 이유와 두 선수의 라이벌 구도를 정리했습니다.'
 pubDate: 2026-12-11
+category: sports
 tags: ['왕즈이', '안세영', '배드민턴', 'BWF 월드투어 파이널스']
 image: '/images/blog/2026-12-11-wang-zhiyi-an-seyoung-upset-news.jpg'
 imageAlt: '경기 후 네트 앞에서 인사를 나누는 안세영과 왕즈이'

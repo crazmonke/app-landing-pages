@@ -2,6 +2,7 @@
 title: '로블록스, 왜 미국 정부에 소송당했나? 어린이 안전 논란 총정리'
 description: '미국 FTC와 두 개 주가 로블록스와 CEO를 상대로 소송을 냈습니다. 채팅과 개인정보를 둘러싼 주장과 회사의 반박을 정리했습니다.'
 pubDate: 2026-12-25
+category: tech
 tags: ['로블록스', 'FTC', '어린이 안전', '개인정보', '게임']
 image: '/images/blog/2026-12-25-ftc-sues-roblox-child-safety-news.jpg'
 imageAlt: '태블릿에 뜬 로블록스 화면을 보는 어린이의 뒷모습'

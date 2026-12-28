@@ -2,6 +2,7 @@
 title: '''1억 꽃장식'' 서인영, 이번엔 신부대기실에 꽃 0송이…이유는?'
 description: '가수 서인영이 26일 교회에서 재혼했습니다. 1억 원 상당 꽃장식으로 화제였던 첫 결혼식과 무엇이 달라졌는지, 꽃을 뺀 이유와 함께 정리했습니다.'
 pubDate: 2026-12-27
+category: entertainment
 tags: ['서인영', '재혼', '쥬얼리', '스몰웨딩', '조민아']
 image: '/images/blog/2026-12-27-seo-inyoung-wedding-no-flowers-news.jpg'
 imageAlt: '흰옷을 입고 팔에 얼굴을 기댄 가수 서인영의 프로필 사진'

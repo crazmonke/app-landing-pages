@@ -2,6 +2,7 @@
 title: '한덕수 파기환송심 첫 재판, 왜 형량이 다시 흔들리나'
 description: '한덕수 전 총리의 내란 중요임무종사 파기환송심이 15일 시작됐다. 재판부는 계엄 선포 전후 행위를 모두 다시 심리하겠다고 밝혔고, 특검은 윤석열 전 대통령의 유신 관련 진술을 새 증거로 냈다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['한덕수', '파기환송심', '내란', '특검', '대법원']
 image: '/images/blog/2026-12-15-han-ducksoo-retrial-first-hearing-news.jpg'
 imageAlt: '법원에 출석하며 차에서 내리는 한덕수 전 국무총리'

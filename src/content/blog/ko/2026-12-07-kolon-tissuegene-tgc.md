@@ -2,6 +2,7 @@
 title: '코오롱티슈진 TG-C 임상 3상 또 실패, 이유 총정리'
 description: '코오롱티슈진 TG-C(옛 인보사)의 두 번째 미국 임상 3상도 1차 평가지표를 충족하지 못했습니다. 수치와 회사 측 사후 분석, 앞으로의 과제를 정리했습니다.'
 pubDate: 2026-12-07
+category: economy
 tags: ['코오롱티슈진', 'TG-C', '인보사', '임상 3상', '골관절염']
 image: '/images/blog/2026-12-07-kolon-tissuegene-tgc-news.jpg'
 imageAlt: '코오롱티슈진 TG-C 임상 3상 또 실패, 이유 총정리 관련 기사 사진'

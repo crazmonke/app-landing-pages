@@ -2,6 +2,7 @@
 title: '2030 World Cup Stays at 48 Teams: Who Wins and Who Loses?'
 description: 'FIFA has fixed the 2030 World Cup slots. Six hosts get in free, Europe joins a bigger play-off, and the push for 64 teams has stalled.'
 pubDate: 2026-12-17
+category: sports
 tags: ['2030 World Cup', 'FIFA', 'World Cup qualifying', 'Asian football', 'South Korea']
 image: '/images/blog/2026-12-17-2030-world-cup-48-teams-slots-news.jpg'
 imageAlt: 'FIFA president Gianni Infantino speaking at the FIFA Council meeting in Doha'

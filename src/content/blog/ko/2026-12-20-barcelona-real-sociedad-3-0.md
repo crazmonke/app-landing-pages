@@ -2,6 +2,7 @@
 title: '바르셀로나 3-0 소시에다드, 10명이 뛰고도 더 강했던 이유'
 description: '바르셀로나가 퇴장 악재에도 레알 소시에다드를 3-0으로 꺾고 12연승을 달렸습니다. 승점 51의 의미와 다음 일정을 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['바르셀로나', '레알 소시에다드', '라리가', '하피냐', '칸셀루']
 image: '/images/blog/2026-12-20-barcelona-real-sociedad-3-0-news.jpg'
 imageAlt: '레알 소시에다드전에서 함께 기뻐하는 하피냐와 바르셀로나 선수들'

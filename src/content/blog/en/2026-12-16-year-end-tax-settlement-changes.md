@@ -2,6 +2,7 @@
 title: 'Piano Lessons Now Count? What''s New in Korea''s Year-End Tax Refund'
 description: 'Korea''s year-end tax settlement now covers young children''s arts and sports classes and rent for couples living apart. The key changes and January dates.'
 pubDate: 2026-12-16
+category: economy
 tags: ['Korea year-end tax settlement', 'yeonmal jeongsan', 'tax', 'National Tax Service', 'living in Korea']
 image: '/images/blog/2026-12-16-year-end-tax-settlement-changes-news.jpg'
 imageAlt: 'Tax office staff showing guidebooks for the year-end tax settlement'

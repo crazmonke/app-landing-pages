@@ -2,6 +2,7 @@
 title: 'Hong Chang-gi''s 10B Won Exit: Who Will LG Take From KIA in Return?'
 description: 'After losing leadoff man Hong Chang-gi to KIA in a 10 billion won deal, the LG Twins must choose their compensation on December 18. How KBO free-agent compensation works.'
 pubDate: 2026-12-18
+category: sports
 tags: ['Hong Chang-gi', 'LG Twins', 'KIA Tigers', 'KBO', 'free agency']
 image: '/images/blog/2026-12-18-lg-hong-changgi-compensation-pick-news.jpg'
 imageAlt: 'Hong Chang-gi posing in a KIA Tigers jacket at Gwangju Champions Field'

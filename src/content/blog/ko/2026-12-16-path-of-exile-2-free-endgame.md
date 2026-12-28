@@ -2,6 +2,7 @@
 title: '무료 되자 95만명 몰린 패스 오브 엑자일 2, 엔드게임 뭐가 달라졌나'
 description: '패스 오브 엑자일 2가 무료로 정식 출시된 뒤 동시 접속 95만8천 명을 기록했습니다. 달라진 엔드게임과 신규 직업, 번역 논란까지 정리했습니다.'
 pubDate: 2026-12-16
+category: tech
 tags: ['패스 오브 엑자일 2', '엔드게임', '카카오게임즈', '액션 RPG', '게임']
 image: '/images/blog/2026-12-16-path-of-exile-2-free-endgame-news.jpg'
 imageAlt: '불꽃이 소용돌이치는 패스 오브 엑자일 2 전투 장면'

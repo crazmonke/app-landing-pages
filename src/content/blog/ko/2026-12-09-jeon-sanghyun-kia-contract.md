@@ -2,6 +2,7 @@
 title: '전상현, FA 1년 앞두고 KIA 잔류…4년 56억 택한 진짜 이유'
 description: 'KIA 불펜 핵심 전상현이 FA를 1년 앞두고 4년 총액 56억원 비FA 다년계약을 맺었습니다. 계약 조건과 기록, 양현종의 조언까지 정리했습니다.'
 pubDate: 2026-12-09
+category: sports
 tags: ['전상현', 'KIA 타이거즈', '비FA 다년계약', 'KBO', '김태군']
 image: '/images/blog/2026-12-09-jeon-sanghyun-kia-contract-news.jpg'
 imageAlt: '플레이오프 경기에서 공을 던지는 KIA 타이거즈 투수 전상현'

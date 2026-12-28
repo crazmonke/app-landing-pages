@@ -2,6 +2,7 @@
 title: '연말정산, 초2 피아노 학원비도 된다? 올해 달라진 점 한눈에'
 description: '자녀 예체능 학원비, 주말부부 월세, 카드 공제 한도까지 올해 연말정산에서 달라진 내용과 1월 일정을 국세청 발표를 바탕으로 정리했습니다.'
 pubDate: 2026-12-16
+category: economy
 tags: ['연말정산', '자녀 세액공제', '학원비 공제', '월세 세액공제', '국세청']
 image: '/images/blog/2026-12-16-year-end-tax-settlement-changes-news.jpg'
 imageAlt: '세무서 직원들이 펼쳐 보이는 연말정산 신고 안내 책자'

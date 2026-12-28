@@ -9,12 +9,13 @@ interface Props {
   description?: string;
   type?: 'website' | 'article';
   image?: string;
+  noindex?: boolean;
   jsonLd?: Record<string, unknown>;
   // 이 페이지의 언어별 주소. 언어 전환 링크와 hreflang에 쓰입니다.
   alternates?: { lang: Lang; href: string }[];
 }
 
-const { lang = DEFAULT_LANG, title, type = 'website', jsonLd, alternates = [], image } = Astro.props;
+const { lang = DEFAULT_LANG, title, type = 'website', jsonLd, alternates = [], image, noindex = false } = Astro.props;
 const imageUrl = image ? new URL(image, Astro.site).toString() : undefined;
 const t = UI[lang];
 const description = Astro.props.description ?? t.siteDescription;
@@ -29,7 +30,7 @@ const xDefault = alternates.find((a) => a.lang === DEFAULT_LANG);
 const gaId = /^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID) ? GA_MEASUREMENT_ID : '';
 
 const nav = [
-  { href: `${p}/`, label: t.blog, active: path === `${p}/` || path.startsWith(`${p}/blog`) },
+  { href: `${p}/`, label: t.blog, active: path === `${p}/` || ['blog', 'page', 'category', 'archive', 'search'].some((s) => path.startsWith(`${p}/${s}/`)) },
   { href: '/apps/', label: t.apps, active: path.startsWith('/apps') },
   { href: `${p}/about/`, label: t.about, active: path.startsWith(`${p}/about`) },
 ];
@@ -41,7 +42,7 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   {alternates.map((a) => (
     <link rel="alternate" hreflang={a.lang} href={new URL(a.href, Astro.site)} />
   ))}

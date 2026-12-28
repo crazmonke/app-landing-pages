@@ -2,6 +2,7 @@
 title: '이영지 1200만뷰 영상 삭제, 유튜브가 문제 삼은 진짜 이유'
 description: '이영지의 1200만 회 다이어트 브이로그가 유튜브 가이드라인 위반으로 삭제됐습니다. 유튜브가 밝힌 삭제 사유와 이의제기 거부, 팬 반응, 앞으로 볼 점을 정리했습니다.'
 pubDate: 2026-12-13
+category: entertainment
 tags: ['이영지', '유튜브', '가이드라인', '다이어트 브이로그', '연예']
 image: '/images/blog/2026-12-13-lee-youngji-youtube-video-deleted-news.jpg'
 imageAlt: '무지개색 앞머리를 한 가수 이영지가 미소 짓고 있는 프로필 사진'

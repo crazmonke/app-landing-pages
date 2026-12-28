@@ -2,6 +2,7 @@
 title: 'Korean Judge Ji Gwi-yeon Faces Trial Over Alleged Drinks Perk'
 description: 'A South Korean judge charged under the anti-graft law over a 4.09 million won bar tab argues the anti-corruption agency has no power to prosecute him. Here are both sides.'
 pubDate: 2026-12-02
+category: politics
 tags: ['South Korea', 'judiciary', 'anti-graft law', 'CIO']
 image: '/images/blog/2026-12-02-ji-guiyeon-trial-news.jpg'
 imageAlt: 'Photo from news coverage: Korean Judge Ji Gwi-yeon Faces Trial Over Alleged Drinks Perk'

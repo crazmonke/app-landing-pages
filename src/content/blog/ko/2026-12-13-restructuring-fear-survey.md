@@ -2,6 +2,7 @@
 title: '직장인 3명 중 1명 ''구조조정 공포''…고연봉이 더 불안한 이유'
 description: '직장갑질119 설문에서 직장인 32.8%가 1년 안에 구조조정 대상이 될 수 있다고 답했습니다. 대기업·고임금일수록 희망퇴직 체감이 큰 이유를 숫자로 정리했습니다.'
 pubDate: 2026-12-13
+category: economy
 tags: ['구조조정', '희망퇴직', '직장인', '고용불안', '직장갑질119']
 image: '/images/blog/2026-12-13-restructuring-fear-survey-news.jpg'
 imageAlt: '출근길 직장인들이 횡단보도를 건너는 모습'

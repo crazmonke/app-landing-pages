@@ -2,6 +2,7 @@
 title: 'Bayern vs Slavia Prague 3-5: Inside the Champions League Shock'
 description: 'Bayern Munich, with Kim Min-jae starting, lost 3-5 at home to Slavia Prague. Here is how it happened, plus Aston Villa 1-1 PSG and what it means for the table.'
 pubDate: 2026-12-09
+category: sports
 tags: ['Bayern Munich', 'Slavia Prague', 'Kim Min-jae', 'Aston Villa', 'PSG', 'Champions League']
 image: '/images/blog/2026-12-09-bayern-slavia-ucl-shock-news.jpg'
 imageAlt: 'Slavia Prague players celebrating a goal at Bayern Munich'

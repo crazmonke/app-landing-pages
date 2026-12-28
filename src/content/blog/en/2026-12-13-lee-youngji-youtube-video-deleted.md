@@ -2,6 +2,7 @@
 title: 'Why YouTube Deleted Lee Young-ji''s 12-Million-View Diet Vlog'
 description: 'K-rapper Lee Young-ji says YouTube removed her 12-million-view diet vlog for breaking its rules and rejected her appeal. Here is what YouTube cited and why it matters.'
 pubDate: 2026-12-13
+category: entertainment
 tags: ['Lee Young-ji', 'YouTube', 'content moderation', 'K-entertainment']
 image: '/images/blog/2026-12-13-lee-youngji-youtube-video-deleted-news.jpg'
 imageAlt: 'Rapper Lee Young-ji smiling, with rainbow-dyed bangs'

@@ -2,6 +2,7 @@
 title: 'India vs Sri Lanka: Why Kohli''s ''Bat Talks'' Celebration Hit a Nerve'
 description: 'Virat Kohli hit a 41-ball fifty in the 1st ODI vs Sri Lanka and revived his 2018 bat celebration. The records, the Gambhir context and what to watch.'
 pubDate: 2026-12-13
+category: sports
 tags: ['India vs Sri Lanka', 'Virat Kohli', 'Cricket', 'ODI', 'Gautam Gambhir']
 image: '/images/blog/2026-12-13-kohli-bat-talk-gambhir-news.jpg'
 imageAlt: 'Virat Kohli in India''s blue ODI kit playing a shot in Visakhapatnam'

@@ -2,6 +2,7 @@
 title: '산타 정체, 초3이면 다 안다? 71%가 꼽은 ''비밀 해제'' 시기'
 description: '학부모 587명 조사에서 71%가 자녀가 초등 3학년 때 산타의 정체를 알았다고 답했습니다. 선물은 몇 학년까지 주는지, 해외 조사와는 어떻게 다른지 정리했습니다.'
 pubDate: 2026-12-17
+category: society
 tags: ['산타', '크리스마스', '초등학생', '크리스마스 선물', '설문조사']
 image: '/images/blog/2026-12-17-santa-secret-third-grade-survey-news.jpg'
 imageAlt: '건물 외벽을 오르는 모습으로 설치된 대형 산타클로스 풍선'

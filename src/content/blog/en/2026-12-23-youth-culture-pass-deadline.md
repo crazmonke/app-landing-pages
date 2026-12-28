@@ -2,6 +2,7 @@
 title: 'Korea Gives 19-Year-Olds Culture Money. Why Is So Much Left Unspent?'
 description: 'Korea''s Youth Culture and Arts Pass expires December 31. How it works, the refund trap, and why it will open to everyone aged 19 to 34 in 2027.'
 pubDate: 2026-12-23
+category: society
 tags: ['Youth Culture Pass', 'Korea policy', 'culture', 'youth']
 image: '/images/blog/2026-12-23-youth-culture-pass-deadline-news.jpg'
 imageAlt: 'Officials holding certificates at an award ceremony for the Youth Culture and Arts Pass'

@@ -2,6 +2,7 @@
 title: 'Han Duck-soo Retrial Begins: Why His Martial Law Sentence Is in Play'
 description: 'The retrial of former Korean prime minister Han Duck-soo over the December 2024 martial law began on December 15. The court will re-examine everything, and the special counsel brought new evidence.'
 pubDate: 2026-12-15
+category: politics
 tags: ['Han Duck-soo', 'Martial law', 'South Korea', 'Special counsel', 'Supreme Court of Korea']
 image: '/images/blog/2026-12-15-han-ducksoo-retrial-first-hearing-news.jpg'
 imageAlt: 'Former Korean prime minister Han Duck-soo stepping out of a car on his way into court'

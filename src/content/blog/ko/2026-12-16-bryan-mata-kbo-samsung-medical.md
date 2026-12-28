@@ -2,6 +2,7 @@
 title: '크리스 페덱 떠난 삼성, 164㎞ 마타 오나? 남은 변수는 팔꿈치'
 description: '크리스 페덱이 지바 롯데로 떠난 삼성의 새 투수 후보로 브라이언 마타가 거론됩니다. 메디컬 테스트, 성적, 부상 이력과 미확인 사항을 정리했습니다.'
 pubDate: 2026-12-16
+category: sports
 tags: ['크리스 페덱', '브라이언 마타', '삼성 라이온즈', 'KBO', '외국인 투수']
 image: '/images/blog/2026-12-16-bryan-mata-kbo-samsung-medical-news.jpg'
 imageAlt: '보스턴 레드삭스 시절 글러브를 들고 포즈를 취한 브라이언 마타'

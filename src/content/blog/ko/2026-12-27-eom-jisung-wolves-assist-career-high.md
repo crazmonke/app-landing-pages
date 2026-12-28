@@ -2,6 +2,7 @@
 title: '엄지성, 두 시즌 9개→올해 벌써 11개…갑자기 터진 이유'
 description: '엄지성이 울버햄튼전 도움으로 리그 3경기 연속 공격포인트를 올렸습니다. 달라진 결정력과 스완지의 승격 경쟁을 한눈에 정리했습니다.'
 pubDate: 2026-12-27
+category: sports
 tags: ['엄지성', '스완지시티', '울버햄튼', '챔피언십', '박싱데이']
 image: '/images/blog/2026-12-27-eom-jisung-wolves-assist-career-high-news.jpg'
 imageAlt: '스완지 시티 유니폼을 입고 골 세리머니를 하는 엄지성'

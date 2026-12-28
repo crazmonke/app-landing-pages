@@ -2,6 +2,7 @@
 title: '디스코드 피닉스 뭐길래? 램 607MB→58MB 주장의 진실'
 description: '디스코드가 일렉트론을 버리고 러스트로 다시 만든 새 앱 피닉스를 니트로 이용자 대상으로 얼리 액세스 공개했습니다. 무엇이 바뀌는지, 성능 주장은 어디까지 확인됐는지 정리했습니다.'
 pubDate: 2026-12-13
+category: tech
 tags: ['디스코드 피닉스', '디스코드', 'Rust', 'Electron', '게임']
 image: '/images/blog/2026-12-13-discord-phoenix-rust-news.jpg'
 imageAlt: '불꽃 날개 그래픽 가운데 디스코드 로고와 Welcome to Phoenix 문구가 표시된 피닉스 시작 화면'

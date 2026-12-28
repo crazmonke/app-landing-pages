@@ -2,6 +2,7 @@
 title: 'Makoto Shinkai''s New Film Is Set 200 Million Km From Home'
 description: 'The director of Your Name and Suzume returns in 2027 with Window between us. Here is the plot so far, the 15-year-old lead and what is still secret.'
 pubDate: 2026-12-17
+category: entertainment
 tags: ['Makoto Shinkai', 'Window between us', 'Anime', 'Suzume', 'Japanese film']
 image: '/images/blog/2026-12-17-shinkai-makoto-window-between-us-news.jpg'
 imageAlt: 'Teaser art for Window between us: two figures on a stone bridge under a huge light in the sky'

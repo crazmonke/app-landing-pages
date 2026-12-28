@@ -2,6 +2,7 @@
 title: 'Why Street Woman Fighter''s Gabi Is Waiting Two Years for Her Wedding'
 description: 'Korean dancer Gabi announced her engagement to singer-songwriter ROV and her pregnancy on Christmas Eve. Here is what she said and what comes next.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['Gabi', 'ROV', 'LACHICA', 'Street Woman Fighter', 'K-pop dance']
 image: '/images/blog/2026-12-24-gabi-wedding-pregnancy-news.jpg'
 imageAlt: 'Dancer Gabi holding up ultrasound pictures as she shares her pregnancy news on YouTube'

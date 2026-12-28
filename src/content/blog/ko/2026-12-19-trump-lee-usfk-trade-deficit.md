@@ -2,6 +2,7 @@
 title: '트럼프 "주한미군 떠나야 할 것"…진짜 철수할까? 숫자로 보니'
 description: '트럼프 대통령이 이재명 대통령 앞에서 주한미군 철수를 거론했습니다. 발언의 숫자를 확인하고, 비공개 회담 결과와 남은 쟁점을 정리했습니다.'
 pubDate: 2026-12-19
+category: politics
 tags: ['한미 정상회담', '주한미군', '트럼프', '이재명', '무역적자']
 image: '/images/blog/2026-12-19-trump-lee-usfk-trade-deficit-news.jpg'
 imageAlt: '마러라고에서 열린 한미 정상회담에서 마주 앉은 이재명 대통령과 트럼프 대통령'

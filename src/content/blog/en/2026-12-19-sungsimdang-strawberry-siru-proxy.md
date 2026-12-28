@@ -2,6 +2,7 @@
 title: 'Why a 49,000-Won Korean Cake Could Cost Four Times as Much'
 description: 'Sellers are asking up to 150,000 won to queue for a 49,000 won cake from Sungsimdang. The fees, the rules and the bakery''s response.'
 pubDate: 2026-12-19
+category: society
 tags: ['Sungsimdang', 'strawberry cake', 'Daejeon', 'Christmas', 'resale']
 image: '/images/blog/2026-12-19-sungsimdang-strawberry-siru-proxy-news.jpg'
 imageAlt: 'Sungsimdang''s Strawberry Siru, a chocolate cake with layers of fresh strawberries'

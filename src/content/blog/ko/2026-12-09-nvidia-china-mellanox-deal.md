@@ -2,6 +2,7 @@
 title: '젠슨 황 스캔들 총정리…엔비디아 ''中 비공개 합의'' 진짜 쟁점은?'
 description: '젠슨 황 엔비디아 CEO가 멜라녹스 인수 당시 중국과 비공개 합의가 있었다고 인정했습니다. 무엇을 약속했고 왜 미 의회가 문제 삼는지 정리했습니다.'
 pubDate: 2026-12-09
+category: tech
 tags: ['젠슨 황', '엔비디아', '멜라녹스', '미중 기술패권', '수출통제']
 image: '/images/blog/2026-12-09-nvidia-china-mellanox-deal-news.jpg'
 imageAlt: '미국 상원 은행위원회 청문회에서 발언하는 젠슨 황 엔비디아 CEO'

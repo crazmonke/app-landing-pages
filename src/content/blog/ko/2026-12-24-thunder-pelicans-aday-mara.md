@@ -2,6 +2,7 @@
 title: 'SGA 17분 침묵에도 이겼다…오클라호마시티 구한 벤치 25점'
 description: '오클라호마시티가 뉴올리언스를 108-98로 꺾었습니다. 커리어 하이 25점을 넣은 아데이 마라와 서부 9위로 처진 이유를 정리했습니다.'
 pubDate: 2026-12-24
+category: sports
 tags: ['오클라호마시티', '뉴올리언스', '아데이 마라', '길저스알렉산더', 'NBA']
 image: '/images/blog/2026-12-24-thunder-pelicans-aday-mara-news.jpg'
 imageAlt: '22일 디트로이트전에서 돌파하는 오클라호마시티의 셰이 길저스알렉산더'

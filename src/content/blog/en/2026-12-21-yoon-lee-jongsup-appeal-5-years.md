@@ -2,6 +2,7 @@
 title: 'Acquitted, Yet 5 Years Sought Again: Yoon and the Australia Envoy Case'
 description: 'A special counsel again asked for five years in prison for ex-President Yoon Suk Yeol over sending ex-defense minister Lee Jong-sup abroad as ambassador.'
 pubDate: 2026-12-21
+category: politics
 tags: ['Yoon Suk Yeol', 'Lee Jong-sup', 'Special counsel', 'South Korea', 'Court']
 image: '/images/blog/2026-12-21-yoon-lee-jongsup-appeal-5-years-news.jpg'
 imageAlt: 'Side-by-side portraits of Cho Tae-yong, Yoon Suk Yeol and Lee Jong-sup'

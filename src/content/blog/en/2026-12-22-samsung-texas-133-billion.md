@@ -2,6 +2,7 @@
 title: 'Samsung''s $133 Billion Texas Bet: Why Is There No Start Date?'
 description: 'Samsung has more than tripled its Texas chip plan to as much as $133 billion. Here is what the money buys, who it is for, and what remains undecided.'
 pubDate: 2026-12-22
+category: tech
 tags: ['Samsung Electronics', 'Taylor Texas', 'Foundry', 'Semiconductors', 'Tesla']
 image: '/images/blog/2026-12-22-samsung-texas-133-billion-news.jpg'
 imageAlt: 'Aerial view of Samsungs chip plant in Taylor, Texas'

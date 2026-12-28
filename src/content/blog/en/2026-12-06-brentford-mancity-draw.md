@@ -2,6 +2,7 @@
 title: 'Brentford 1-1 Man City: How a Pinball Goal Hurt the Title Race'
 description: 'Haaland''s penalty had Manchester City heading for a win at Brentford until a deflected late equaliser by Igor Thiago. What happened and why it matters.'
 pubDate: 2026-12-06
+category: sports
 tags: ['Manchester City', 'Brentford', 'Premier League', 'Haaland', 'title race']
 image: '/images/blog/2026-12-06-brentford-mancity-draw-news.jpg'
 imageAlt: 'Photo from news coverage: Brentford 1-1 Man City: How a Pinball Goal Hurt the Title Race'

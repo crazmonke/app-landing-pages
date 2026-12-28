@@ -2,6 +2,7 @@
 title: 'SK Chairman Chey''s 944 Billion Won Divorce: Final Ruling Dec 24?'
 description: 'Korea''s Supreme Court will rule on December 24 on the record property split between SK Group chairman Chey Tae-won and Roh Soh-yeong, currently set at 944 billion won.'
 pubDate: 2026-12-15
+category: economy
 tags: ['Chey Tae-won', 'Roh Soh-yeong', 'SK Group', 'Divorce', 'Supreme Court of Korea']
 image: '/images/blog/2026-12-15-chey-roh-divorce-supreme-court-news.jpg'
 imageAlt: 'SK Group chairman Chey Tae-won giving a keynote speech at a conference podium'

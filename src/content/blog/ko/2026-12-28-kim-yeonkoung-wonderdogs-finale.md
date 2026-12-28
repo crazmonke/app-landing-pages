@@ -2,6 +2,7 @@
 title: '신인감독 김연경2 결말, 창단 불발…시즌3는 진짜 없나'
 description: '원더독스가 수퍼스에 2대3으로 지고 프로 구단 창단도 확정하지 못했습니다. 최종 전적과 선수들의 행선지, 시즌3 조건을 정리했습니다.'
 pubDate: 2026-12-28
+category: entertainment
 tags: ['신인감독 김연경', '김연경', '원더독스', 'SOOP 수퍼스', '여자배구']
 image: '/images/blog/2026-12-28-kim-yeonkoung-wonderdogs-finale-news.jpg'
 imageAlt: '''신인감독 김연경2'' 최종회에서 박수를 치는 김연경 감독'

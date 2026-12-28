@@ -2,6 +2,7 @@
 title: '‘부산대 남부대공’ 200만뷰, 총학생회장은 왜 과잠을 걸었나'
 description: '부산대 총학생회장이 과잠을 연단에 걸고 한 연설 영상이 200만 회를 넘겼습니다. 과잠의 의미와 실제 연설 내용, 엇갈린 반응을 정리했습니다.'
 pubDate: 2026-12-26
+category: society
 tags: ['총학생회', '부산대', '남부대공', '학생총회', '대학생 총궐기']
 image: '/images/blog/2026-12-26-pusan-student-president-jacket-speech-news.jpg'
 imageAlt: '연단에 부산대 과잠을 걸고 발언하는 최연우 부산대 총학생회장'

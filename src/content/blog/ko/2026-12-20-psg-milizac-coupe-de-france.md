@@ -2,6 +2,7 @@
 title: 'PSG 6-0 밀리자크, 슈팅 31 대 4인데 80분까지 3-0이었던 이유'
 description: 'PSG가 아마추어 클럽 생피에르 밀리자크를 6-0으로 꺾었습니다. 주전을 대거 뺀 경기의 득점 과정과 숫자, 다음 일정을 정리했습니다.'
 pubDate: 2026-12-20
+category: sports
 tags: ['PSG', '생피에르 밀리자크', '쿠프 드 프랑스', '아클리우슈']
 image: '/images/blog/2026-12-20-psg-milizac-coupe-de-france-news.jpg'
 imageAlt: '밀리자크전에서 골을 기뻐하는 PSG 선수'

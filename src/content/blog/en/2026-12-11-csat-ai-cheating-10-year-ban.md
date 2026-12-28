@@ -2,6 +2,7 @@
 title: 'Cheat With AI on Korea''s Suneung, Lose 10 Years: The New Law'
 description: 'South Korea passed a law barring anyone caught cheating with AI or devices on the college entrance exam from retaking it for 10 years. What counts, and when it applies.'
 pubDate: 2026-12-11
+category: society
 tags: ['Suneung', 'CSAT', 'AI cheating', 'Smart glasses', 'Education']
 image: '/images/blog/2026-12-11-csat-ai-cheating-10-year-ban-news.jpg'
 imageAlt: 'Students checking exam-room notices and rules on a board outside a Suneung test site'

@@ -2,6 +2,7 @@
 title: 'Why Kim Jong-un''s First Outing After China Was a Factory Opening'
 description: 'Kim Jong-un opened new factories in Pyongyang''s Kangnam County with Ri Sol-ju and Ju-ae and promised about 100 more facilities. What the 20x10 policy is and why it matters now.'
 pubDate: 2026-12-12
+category: politics
 tags: ['Kim Jong-un', 'North Korea', '20x10 Policy', 'Kim Ju-ae', 'KCNA']
 image: '/images/blog/2026-12-12-kim-jongun-kangnam-factory-news.jpg'
 imageAlt: 'Kim Jong-un speaking at a factory completion ceremony in Kangnam County'

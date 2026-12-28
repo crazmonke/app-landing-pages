@@ -2,6 +2,7 @@
 title: '서울대 수시 합격자 51.8% 일반고, 6년 새 최고인 이유'
 description: '2027학년도 서울대 수시 최초합격자 2237명 중 일반고 출신이 1159명(51.8%)으로 6년 사이 가장 높았습니다. 고교 유형별 숫자와 배경 분석을 정리했습니다.'
 pubDate: 2026-12-18
+category: society
 tags: ['서울대', '수시', '일반고', '2027학년도 입시', '수능 최저']
 image: '/images/blog/2026-12-18-snu-early-admission-general-high-news.jpg'
 imageAlt: '서울대학교 관악캠퍼스 정문 조형물'

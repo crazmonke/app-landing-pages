@@ -2,6 +2,7 @@
 title: 'Barcelona 2-1 Man City: Why Raphinha Is Suddenly Europe''s Best'
 description: 'Raphinha scored the winner as Barcelona beat Manchester City in the Champions League. His numbers, the Rodri factor and the Ballon d''Or talk, explained.'
 pubDate: 2026-12-10
+category: sports
 tags: ['Champions League', 'Barcelona', 'Manchester City', 'Raphinha', 'Football']
 image: '/images/blog/2026-12-10-barcelona-man-city-raphinha-news.jpg'
 imageAlt: 'Barcelona forward Raphinha leaping in celebration after scoring at Camp Nou'

@@ -2,6 +2,7 @@
 title: 'Oracle beats estimates as AI cloud sales jump 146%: what it means'
 description: 'Oracle''s fiscal Q2 revenue rose 38% to $22.09 billion on AI data center demand, lifting the stock after hours. The numbers, the backlog dip and what comes next.'
 pubDate: 2026-12-15
+category: economy
 tags: ['Oracle', 'Oracle earnings', 'AI data centers', 'Cloud computing', 'Wall Street']
 image: '/images/blog/2026-12-15-oracle-earnings-cloud-news.jpg'
 imageAlt: 'Oracle''s campus office building in Austin, Texas, lit up at night'

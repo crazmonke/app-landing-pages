@@ -2,6 +2,7 @@
 title: 'Lotte ON Breach Hits 7.14M Users, Even Door Codes Exposed'
 description: 'Korean shopping platform Lotte ON says data on about 7.14 million members leaked, including refund accounts and apartment entry codes. What happened and what users should do.'
 pubDate: 2026-12-10
+category: tech
 tags: ['Lotte ON', 'data breach', 'South Korea', 'cybersecurity', 'e-commerce']
 image: '/images/blog/2026-12-10-lotte-on-data-breach-news.jpg'
 imageAlt: 'Lotte ON mascot holding a ball printed with the Lotte ON logo'

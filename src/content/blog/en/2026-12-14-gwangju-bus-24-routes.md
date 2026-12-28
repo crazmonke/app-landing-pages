@@ -2,6 +2,7 @@
 title: 'Gwangju changes 24 bus routes, six weeks after a big overhaul'
 description: 'From Dec 14, 24 of Gwangju''s 115 city bus routes change paths or stops. Why the city is revising a reform it launched in October, and which routes are affected.'
 pubDate: 2026-12-14
+category: society
 tags: ['Gwangju', 'Buses', 'Public transport', 'South Korea', 'Cities']
 image: '/images/blog/2026-12-14-gwangju-bus-24-routes-news.jpg'
 imageAlt: 'Passengers boarding a city bus in Gwangju next to a sign announcing the route overhaul'

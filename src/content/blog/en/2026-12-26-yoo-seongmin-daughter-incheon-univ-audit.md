@@ -2,6 +2,7 @@
 title: 'Why a Politician''s Daughter Keeps Her Job After a Korean Audit'
 description: 'Korean auditors found improper lobbying in a professor''s hiring at Incheon National University but did not ask for her removal. Here is why, and what her father says.'
 pubDate: 2026-12-26
+category: society
 tags: ['Yoo Seong-min', 'Incheon National University', 'Korea politics', 'Audit']
 image: '/images/blog/2026-12-26-yoo-seongmin-daughter-incheon-univ-audit-news.jpg'
 imageAlt: 'Former lawmaker Yoo Seong-min speaking at a past campaign event, with his daughter Yoo Dam beside him'

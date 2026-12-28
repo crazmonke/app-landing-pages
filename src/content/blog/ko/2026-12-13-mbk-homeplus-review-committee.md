@@ -2,6 +2,7 @@
 title: 'MBK 김병주 기소될까? 홈플러스 사건심의위 17일 개최, 쟁점 총정리'
 description: '공소청이 17일 사건심의위원회를 열어 MBK파트너스 경영진의 홈플러스 단기사채 사기 혐의 기소 여부를 논의합니다. 위원회의 성격과 쟁점, 남은 일정을 정리했습니다.'
 pubDate: 2026-12-13
+category: economy
 tags: ['MBK파트너스', '김병주', '홈플러스', '기소', '공소청', '사건심의위원회']
 image: '/images/blog/2026-12-13-mbk-homeplus-review-committee-news.jpg'
 imageAlt: '김병주 MBK파트너스 회장이 법원에 출석하며 취재진 앞에 선 모습'

@@ -2,6 +2,7 @@
 title: 'Jesse Lingard Back to FC Seoul? What Brazilian Reports Really Say'
 description: 'Brazilian media say Jesse Lingard will leave Corinthians and FC Seoul has asked about him, but he prefers Europe. What is confirmed and what is not.'
 pubDate: 2026-12-13
+category: sports
 tags: ['Jesse Lingard', 'FC Seoul', 'Corinthians', 'K League', 'Transfer news']
 image: '/images/blog/2026-12-13-lingard-fc-seoul-return-rumor-news.jpg'
 imageAlt: 'Jesse Lingard in an FC Seoul shirt and scarf, waving to fans'

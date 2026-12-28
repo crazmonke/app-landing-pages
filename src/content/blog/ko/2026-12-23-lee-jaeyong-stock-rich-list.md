@@ -2,6 +2,7 @@
 title: '이재용 39조 1위, 방시혁은 반토막…주식부호 순위 한눈에'
 description: '이재용 회장의 주식 가치가 1년 새 14.6조 원 늘어 39조 원이 됐습니다. 주식부호 톱10과 급등·급락한 인물, 숫자 뒤에 숨은 이유를 정리했습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['이재용', '주식부호', '방시혁', '삼성', 'CEO스코어']
 image: '/images/blog/2026-12-23-lee-jaeyong-stock-rich-list-news.jpg'
 imageAlt: '이재용 삼성전자 회장(왼쪽)과 방시혁 하이브 의장(오른쪽)'

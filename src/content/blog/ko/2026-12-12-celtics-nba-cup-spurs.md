@@ -2,6 +2,7 @@
 title: '셀틱스 vs 스퍼스 NBA컵 결승, 웸반야마 30점에도 진 이유'
 description: '보스턴 셀틱스가 NBA컵 결승에서 샌안토니오 스퍼스를 94-84로 꺾고 첫 우승을 차지했습니다. 웸반야마 30점에도 스퍼스가 진 이유와 상금, MVP까지 정리했습니다.'
 pubDate: 2026-12-12
+category: sports
 tags: ['NBA', '보스턴 셀틱스', '샌안토니오 스퍼스', '웸반야마', 'NBA컵']
 image: '/images/blog/2026-12-12-celtics-nba-cup-spurs-news.jpg'
 imageAlt: '하이파이브하는 보스턴 셀틱스의 제이슨 테이텀과 폴 조지'

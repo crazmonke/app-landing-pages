@@ -2,6 +2,7 @@
 title: 'Liverpool Benched Seven Regulars and Scored Four. What Changed?'
 description: 'Liverpool beat Bournemouth 4-2 to reach the Carabao Cup semi-finals with Isak, Wirtz and Szoboszlai on the bench. Who stepped up?'
 pubDate: 2026-12-17
+category: sports
 tags: ['Liverpool', 'Bournemouth', 'Carabao Cup', 'Victor Munoz', 'football']
 image: '/images/blog/2026-12-17-liverpool-bournemouth-4-2-news.jpg'
 imageAlt: 'Trey Nyoni celebrating with Liverpool teammates against Bournemouth'

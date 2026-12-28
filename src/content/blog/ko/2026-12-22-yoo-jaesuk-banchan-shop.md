@@ -2,6 +2,7 @@
 title: '유재석 반찬가게 미담, 매주 50만원어치 산 이유와 확인된 것'
 description: '코로나19 때 폐업 위기의 반찬가게에서 유재석이 매주 50만원어치를 샀다는 글이 화제입니다. 어디까지가 확인된 내용인지 정리했습니다.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['유재석', '미담', '반찬가게', '코로나19', '연예']
 image: '/images/blog/2026-12-22-yoo-jaesuk-banchan-shop-news.jpg'
 imageAlt: '시상식 레드카펫에서 손하트를 만들며 웃는 방송인 유재석'

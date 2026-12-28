@@ -2,6 +2,7 @@
 title: '금값 올해 24% 폭락, KRX 금시장 12년 만에 최악인 이유'
 description: 'KRX 금시장 금값이 올해 24% 떨어져 2014년 개장 이후 최대 연간 낙폭이 예상됩니다. 급락 이유와 숫자의 의미, 전문가들이 보는 시나리오를 정리했습니다.'
 pubDate: 2026-12-13
+category: economy
 tags: ['금값', '한국거래소', 'KRX 금시장', '금리', '원화 강세']
 image: '/images/blog/2026-12-13-krx-gold-price-worst-year-news.jpg'
 imageAlt: '검은 배경 위에 부채꼴로 놓인 금괴들'

@@ -2,6 +2,7 @@
 title: 'Why IU''s Instagram Comments Went Dark: The Free Soup Row'
 description: 'K-pop star IU''s Instagram comments are off after users demanded she buy food for student protesters. Here is how a 2024 gesture came back.'
 pubDate: 2026-12-24
+category: entertainment
 tags: ['IU', 'K-pop', 'Instagram', 'South Korea politics', 'celebrity activism']
 image: '/images/blog/2026-12-24-iu-comments-closed-news.jpg'
 imageAlt: 'Singer and actress IU looking toward the camera at an event'

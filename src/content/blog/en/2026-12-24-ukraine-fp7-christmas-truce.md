@@ -2,6 +2,7 @@
 title: 'A 48-Hour Truce, and the Missile Ukraine Fired Before It'
 description: 'Russia and Ukraine have begun a 48-hour Christmas truce. Days earlier, Kyiv showed off its own ballistic missile, the FP-7. What both mean.'
 pubDate: 2026-12-24
+category: world
 tags: ['Russia', 'Ukraine', 'Christmas truce', 'FP-7', 'ballistic missile']
 image: '/images/blog/2026-12-24-ukraine-fp7-christmas-truce-news.jpg'
 imageAlt: 'Footage said to show an FP-7 strike, left, and a pink FP-7 missile, right'

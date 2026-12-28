@@ -2,6 +2,7 @@
 title: '스페이스X 주식 2주씩 920만 명에게, 머스크는 왜 쐈을까?'
 description: '머스크와 스페이스X가 미국 아동 920만 명의 트럼프 계좌에 주식 2주씩을 넣었습니다. 실제 금액과 매각 제한, 200억 달러라는 숫자의 의미를 풀었습니다.'
 pubDate: 2026-12-23
+category: economy
 tags: ['스페이스X', '스페이스X 주가', '일론 머스크', '트럼프 계좌', '미국']
 image: '/images/blog/2026-12-23-spacex-shares-trump-accounts-news.jpg'
 imageAlt: '스페이스X 상장 행사에서 나스닥 화면에 등장한 일론 머스크'

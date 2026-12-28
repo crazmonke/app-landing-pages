@@ -2,6 +2,7 @@
 title: '경기도 돔구장 후보지 광명·수원 선정, 앞으로는?'
 description: '경기도가 문체부 스포츠·공연 복합형 돔구장 후보지로 광명(대규모)과 수원(중규모)을 골랐습니다. 선정 이유와 이후 절차를 정리했습니다.'
 pubDate: 2026-11-27
+category: society
 tags: ['돔구장', '광명시', '수원시', '경기도']
 image: '/images/blog/2026-11-27-gyeonggi-dome-stadium.jpg'
 imageAlt: '야구 돔구장 내부 전경'

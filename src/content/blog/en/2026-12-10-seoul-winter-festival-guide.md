@@ -2,6 +2,7 @@
 title: 'Seoul Winter Festival Guide: Light Shows Start Dec 11'
 description: 'Seoul Light Gwanghwamun, the Cheonggyecheon light festival, Gwanghwamun Market and the Seoul Lantern Festival: dates, hours and highlights of downtown Seoul''s winter events.'
 pubDate: 2026-12-10
+category: society
 tags: ['Seoul', 'winter festival', 'Gwanghwamun', 'Cheonggyecheon', 'travel']
 image: '/images/blog/2026-12-10-seoul-winter-festival-guide-news.jpg'
 imageAlt: 'Cheonggye Plaza in Seoul at night with lit trees, light sculptures and a small train'

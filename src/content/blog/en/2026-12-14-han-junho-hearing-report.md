@@ -2,6 +2,7 @@
 title: 'Han Jun-ho admitted padding a résumé. Still headed for minister?'
 description: 'A National Assembly committee adopted the hearing report on interior minister nominee Han Jun-ho on Dec 14. What Han admitted, who objects, and what happens next.'
 pubDate: 2026-12-14
+category: politics
 tags: ['Han Jun-ho', 'Confirmation hearing', 'South Korea politics', 'Lee Jae-myung', 'National Assembly']
 image: '/images/blog/2026-12-14-han-junho-hearing-report-news.jpg'
 imageAlt: 'Interior minister nominee Han Jun-ho walking back to the witness seat at a National Assembly hearing'

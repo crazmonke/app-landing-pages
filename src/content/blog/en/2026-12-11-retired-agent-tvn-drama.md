@@ -2,6 +2,7 @@
 title: 'Legendary Spy Turned Car-Wash Owner: tvN''s New K-Drama Explained'
 description: 'Cha Seung-won and Kim Do-hoon star in tvN''s spy comedy Retired Agent + Management Team, premiering January 4, 2027. Plot, characters and the teaser''s Hyde mystery.'
 pubDate: 2026-12-11
+category: entertainment
 tags: ['K-drama', 'tvN', 'Cha Seung-won', 'Kim Do-hoon', 'Retired Agent + Management Team']
 image: '/images/blog/2026-12-11-retired-agent-tvn-drama-news.jpg'
 imageAlt: 'Black-and-white poster of Kim Do-hoon and Cha Seung-won in suits and thick-rimmed glasses'

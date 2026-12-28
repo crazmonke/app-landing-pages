@@ -2,6 +2,7 @@
 title: 'Why a Veteran Korean Actress''s On-Set Scolding Made a Co-Star Jealous'
 description: 'Kim Young-ok''s blunt remark to a noisy co-star is trending in Korea. Here is what was said, why it is remembered fondly, and who the ''Halminem'' actress is.'
 pubDate: 2026-12-16
+category: entertainment
 tags: ['Kim Young-ok', 'Kim Na-woon', 'K-drama', 'Korean entertainment']
 image: '/images/blog/2026-12-16-kim-youngok-set-scolding-news.jpg'
 imageAlt: 'Actress Kim Young-ok smiling and waving both hands in a straw hat and glasses'

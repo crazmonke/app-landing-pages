@@ -2,6 +2,7 @@
 title: 'Why a Star Korean Tutor Is Threatening to Pull Her Online Classes'
 description: 'Lee Ji-young says prep firm Etoos killed her $12-a-month pass, leaving students a 460,000 won bundle. Her deadline is December 28.'
 pubDate: 2026-12-27
+category: society
 tags: ['Lee Ji-young', 'Etoos', 'South Korea', 'Private education', 'Suneung']
 image: '/images/blog/2026-12-27-lee-jiyoung-etoos-pass-dispute-news.jpg'
 imageAlt: 'Social studies instructor Lee Ji-young speaking in a YouTube video'

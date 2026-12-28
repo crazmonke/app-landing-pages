@@ -2,6 +2,7 @@
 title: '최형우 "돈은 KIA가 더 많았다"…그래도 삼성 택한 진짜 이유'
 description: '최형우가 1년 전 FA 협상의 뒷이야기를 직접 공개했습니다. KIA의 1+1년과 삼성의 2년 보장, 무엇이 달랐고 결과는 어땠는지 숫자로 정리했습니다.'
 pubDate: 2026-12-16
+category: sports
 tags: ['최형우', '삼성 라이온즈', 'KIA 타이거즈', 'FA', 'KBO']
 image: '/images/blog/2026-12-16-choi-hyoungwoo-samsung-return-news.jpg'
 imageAlt: '타석 앞에서 헬멧을 벗고 관중석을 향해 고개 숙여 인사하는 삼성 최형우'

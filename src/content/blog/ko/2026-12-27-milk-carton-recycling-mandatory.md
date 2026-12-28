@@ -2,6 +2,7 @@
 title: '종이팩 분리배출 1월 1일 의무화, 안 말려도 되는 진짜 이유는?'
 description: '2027년 1월 1일부터 대상 아파트는 우유팩·두유팩을 일반 종이와 따로 버려야 합니다. 대상 단지, 바뀐 배출법, 과태료 여부를 한눈에 정리했습니다.'
 pubDate: 2026-12-27
+category: society
 tags: ['종이팩', '분리배출', '우유팩', '멸균팩', '아파트']
 image: '/images/blog/2026-12-27-milk-carton-recycling-mandatory-news.jpg'
 imageAlt: '재활용을 위해 모아 쌓아 둔 우유팩 더미'

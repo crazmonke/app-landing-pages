@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import { UI, prefix, type Lang } from '../i18n';
+import { CATEGORY_LABELS } from '../categories';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = UI[lang];
+const alternates = [{ lang: 'ko' as Lang, href: '/search/' }, { lang: 'en' as Lang, href: '/en/search/' }];
+const config = JSON.stringify({
+  index: `${prefix(lang)}/search-index.json`,
+  base: `${prefix(lang)}/blog/`,
+  locale: t.locale,
+  labels: CATEGORY_LABELS[lang],
+  none: t.searchNone, error: t.searchError, hint: t.searchHint,
+  unit: lang === 'ko' ? '건' : ' results',
+});
+---
+<Base lang={lang} title={t.search} alternates={alternates} noindex>
+  <h1 class="page-title">{t.search}</h1>
+  <form class="search-form" id="search-form" method="get" role="search">
+    <input type="search" name="q" id="q" placeholder={t.searchPlaceholder} aria-label={t.search} autocomplete="off" />
+    <button type="submit">{t.search}</button>
+  </form>
+  <p class="page-sub" id="search-status" role="status">{t.searchHint}</p>
+  <ul class="post-list" id="search-results" data-config={config}></ul>
+  <button type="button" class="more" id="search-more" hidden>{t.searchMore}</button>
+</Base>
+<script>
+  // 검색 데이터(제목·요약·태그)는 처음 검색할 때 한 번만 내려받습니다.
+  type Row = [slug: string, title: string, description: string, tags: string, date: string, category: string];
+  const STEP = 30;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const input = $<HTMLInputElement>('q'), status = $('search-status'), list = $('search-results'), more = $('search-more');
+  const cfg = JSON.parse(list.dataset.config!);
+  // 띄어쓰기와 대소문자를 무시하고 비교합니다 ("김연경 2" = "김연경2").
+  const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/\s+/g, '');
+  let index: Promise<{ row: Row; t: string; g: string; d: string }[]> | undefined;
+  const load = () => (index ??= fetch(cfg.index)
+    .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+    .then((rows: Row[]) => rows.map((row) => ({ row, t: norm(row[1]), g: norm(row[3]), d: norm(row[2]) })))
+    .catch((e) => { index = undefined; throw e; }));
+
+  let hits: Row[] = [], shown = 0, seq = 0;
+  const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+  function showMore() {
+    for (const [slug, title, description, , date, category] of hits.slice(shown, shown + STEP)) {
+      const a = el('a', 'post-card') as HTMLAnchorElement;
+      a.href = `${cfg.base}${encodeURIComponent(slug)}/`;
+      const meta = el('div', 'meta');
+      meta.append(el('time', '', new Date(date).toLocaleDateString(cfg.locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })));
+      if (category) meta.append(el('span', 'cat', cfg.labels[category]));
+      a.append(meta, el('h2', '', title), el('p', '', description));
+      const li = el('li'); li.append(a); list.append(li);
+    }
+    shown += STEP;
+    more.hidden = shown >= hits.length;
+  }
+  async function search() {
+    const mine = ++seq;
+    const words = input.value.split(/\s+/).map(norm).filter(Boolean);
+    const clear = () => { list.replaceChildren(); hits = []; shown = 0; more.hidden = true; };
+    if (!words.length) { clear(); status.textContent = cfg.hint; return; }
+    let rows;
+    try { rows = await load(); } catch { if (mine === seq) { clear(); status.textContent = cfg.error; } return; }
+    if (mine !== seq) return; // 그 사이 다른 검색어를 입력함
+    const scored: [number, Row][] = [];
+    for (const r of rows) {
+      let score = 0;
+      for (const w of words) {
+        const s = (r.t.includes(w) ? 4 : 0) + (r.g.includes(w) ? 2 : 0) + (r.d.includes(w) ? 1 : 0);
+        if (!s) { score = 0; break; }
+        score += s;
+      }
+      if (score) scored.push([score, r.row]);
+    }
+    clear();
+    hits = scored.sort((a, b) => b[0] - a[0] || b[1][4].localeCompare(a[1][4])).map(([, row]) => row);
+    status.textContent = hits.length ? `${hits.length}${cfg.unit}` : cfg.none;
+    showMore();
+  }
+  const remember = () => history.replaceState(null, '', input.value.trim() ? `?q=${encodeURIComponent(input.value.trim())}` : location.pathname);
+  let timer: number | undefined;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(search, 200); });
+  $('search-form').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); remember(); search(); });
+  more.addEventListener('click', showMore);
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  if (input.value) search(); else input.focus();
+</script>

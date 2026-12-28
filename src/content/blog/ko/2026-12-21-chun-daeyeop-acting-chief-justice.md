@@ -2,6 +2,7 @@
 title: '천대엽 대법원장 권한대행, 뭘 할 수 있고 뭘 멈추나? 한눈에'
 description: '조희대 대법원장 탄핵소추로 직무가 정지되자 천대엽 권한대행이 직무 범위를 공지했습니다. 전원합의체 선고는 가능, 법원장 인사는 보류입니다.'
 pubDate: 2026-12-21
+category: politics
 tags: ['천대엽', '조희대', '대법원장 탄핵', '대법원', '헌법재판소']
 image: '/images/blog/2026-12-21-chun-daeyeop-acting-chief-justice-news.jpg'
 imageAlt: '대법원 법정을 배경으로 한 천대엽 대법원장 권한대행의 모습'

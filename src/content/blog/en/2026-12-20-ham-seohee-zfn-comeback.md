@@ -2,6 +2,7 @@
 title: 'Ham Seo-hee Won Her Comeback. Why Are Fans Arguing?'
 description: 'Korean MMA pioneer Ham Seo-hee beat Kate Lotus by majority decision after 1,177 days away. Here is what the scorecards mean and why some fans disagree.'
 pubDate: 2026-12-20
+category: sports
 tags: ['Ham Seo-hee', 'Kate Lotus', 'ZFN', 'MMA', 'Korean Zombie']
 image: '/images/blog/2026-12-20-ham-seohee-zfn-comeback-news.jpg'
 imageAlt: 'Ham Seo-hee has her hand raised after her win at ZFN 05'

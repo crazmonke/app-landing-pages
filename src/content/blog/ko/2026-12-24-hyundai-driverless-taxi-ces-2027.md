@@ -2,6 +2,7 @@
 title: '운전석 빈 현대차 택시, 벌써 달린다? 정의선 CES행 이유'
 description: '현대차그룹 모셔널의 무인 택시가 라스베이거스에서 손님을 태우고 있습니다. 정의선 회장이 2년 연속 CES를 찾는 배경을 정리했습니다.'
 pubDate: 2026-12-24
+category: tech
 tags: ['로보택시', '택시', '정의선', '모셔널', 'CES 2027']
 image: '/images/blog/2026-12-24-hyundai-driverless-taxi-ces-2027-news.jpg'
 imageAlt: '라스베이거스 도로를 달리는 모셔널의 아이오닉 5 로보택시'

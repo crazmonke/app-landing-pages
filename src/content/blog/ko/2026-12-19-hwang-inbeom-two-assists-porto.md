@@ -2,6 +2,7 @@
 title: '황인범 2도움 폭발, 50일 만의 선발이 중요한 진짜 이유'
 description: '황인범이 50일 만에 선발로 나서 포르투의 두 골을 모두 도왔습니다. 경기 내용과 감독 평가, 주전 경쟁에 주는 의미를 정리했습니다.'
 pubDate: 2026-12-19
+category: sports
 tags: ['황인범', 'FC포르투', '타사 드 포르투갈', '파리올리', '축구대표팀']
 image: '/images/blog/2026-12-19-hwang-inbeom-two-assists-porto-news.jpg'
 imageAlt: '포르투의 검은 원정 유니폼을 입은 황인범이 공을 몰고 가는 모습'

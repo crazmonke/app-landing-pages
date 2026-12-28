@@ -2,6 +2,7 @@
 title: 'Korea''s New 500,000-Won Credit Card for People Banks Turn Away'
 description: 'South Korea plans a small-limit credit card for people rejected by both regular issuers and the low-credit Sunshine Loan card. Here is who qualifies and how it works.'
 pubDate: 2026-12-21
+category: economy
 tags: ['Credit card', 'Financial inclusion', 'Financial Services Commission', 'South Korea', 'Policy']
 image: '/images/blog/2026-12-21-microcredit-card-500k-news.jpg'
 imageAlt: 'Officials seated around tables at the opening of the Daejeon financial support center'

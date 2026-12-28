@@ -2,6 +2,7 @@
 title: '강유정 문체부 장관 후보자 쟁점, 재산 신고와 후원금 고발'
 description: '강유정 문화체육관광부 장관 후보자의 재산 신고 내용, 정치후원금 전별금 고발 논란, 문화계 반응을 사실과 주장으로 나눠 정리했습니다.'
 pubDate: 2026-11-30
+category: politics
 tags: ['강유정', '문체부 장관 후보자', '인사청문회', '정치후원금']
 image: '/images/blog/2026-11-30-kang-yoojung-culture-minister-nominee-news.jpg'
 imageAlt: '강유정 문체부 장관 후보자 쟁점, 재산 신고와 후원금 고발 관련 기사 사진'

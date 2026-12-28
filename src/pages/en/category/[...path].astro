@@ -1,0 +1,19 @@
+---
+// /category/<분류>/ 와 /category/<분류>/page/<번호>/
+import PostList from '../../../components/PostList.astro';
+import { getPosts, pageCount } from '../../../i18n';
+import { CATEGORIES } from '../../../categories';
+
+export async function getStaticPaths() {
+  const posts = await getPosts('en');
+  return CATEGORIES.flatMap((category) => {
+    const last = pageCount(posts.filter((p) => p.data.category === category).length);
+    return Array.from({ length: last }, (_, i) => ({
+      params: { path: i ? `${category}/page/${i + 1}` : category },
+      props: { category, page: i + 1 },
+    }));
+  });
+}
+const { category, page } = Astro.props;
+---
+<PostList lang="en" category={category} page={page} />

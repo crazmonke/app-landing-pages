@@ -2,6 +2,7 @@
 title: 'GTA6, GOTY 포함 8관왕…한국 붉은사막도 상 받았다'
 description: '더 게임 어워드 2026에서 GTA6가 올해의 게임(GOTY)을 포함해 8개 상을 휩쓸었습니다. 펄어비스 붉은사막의 수상, 놓친 1개 부문, 주요 신작 발표까지 정리했습니다.'
 pubDate: 2026-12-11
+category: tech
 tags: ['GOTY', 'GTA6', '더게임어워드', '붉은사막', '게임']
 image: '/images/blog/2026-12-11-gta6-game-awards-goty-news.jpg'
 imageAlt: 'GTA6 주인공 제이슨과 루시아가 더 게임 어워드 트로피 옆에 선 이미지'

@@ -2,6 +2,7 @@
 title: 'Trot Singer Kim So-yu Marries, With Song Ga-in Singing at the Wedding'
 description: 'Kim So-yu, known from the hit TV contest Miss Trot, married on December 20 in Seoul. Who she is, why trot matters in Korea, and why Song Ga-in sang for her.'
 pubDate: 2026-12-21
+category: entertainment
 tags: ['Kim So-yu', 'Song Ga-in', 'Miss Trot', 'Trot', 'K-Entertainment']
 image: '/images/blog/2026-12-21-kim-soyu-wedding-news.jpg'
 imageAlt: 'Profile photo of trot singer Kim So-yu smiling in a white dress'

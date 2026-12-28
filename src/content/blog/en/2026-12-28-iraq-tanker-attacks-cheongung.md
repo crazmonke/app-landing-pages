@@ -2,6 +2,7 @@
 title: 'Drones Keep Hitting Tankers off Iraq. Can Korean Missiles Help?'
 description: 'Tankers near Basra have been attacked since 15 December. Who is blamed, whether exports stopped and when South Korea''s Cheongung-II will arrive.'
 pubDate: 2026-12-28
+category: world
 tags: ['Iraq', 'Basra', 'Oil tankers', 'Cheongung-II', 'South Korea']
 image: '/images/blog/2026-12-28-iraq-tanker-attacks-cheongung-news.jpg'
 imageAlt: 'Tankers loading crude at the Basra Oil Terminal off Iraq (file photo)'

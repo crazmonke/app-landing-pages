@@ -2,6 +2,7 @@
 title: '솔비♥이규한 웨딩화보 첫 공개…9년 인연, 4월 결혼까지 총정리'
 description: '솔비와 이규한이 일본 이시가키섬에서 찍은 웨딩화보를 공개했습니다. 두 사람의 인연과 결혼식 일정, 17일 방송될 끼리끼리2까지 정리했습니다.'
 pubDate: 2026-12-08
+category: entertainment
 tags: ['솔비', '이규한', '웨딩화보', '끼리끼리2', '결혼']
 image: '/images/blog/2026-12-08-solbi-lee-kyuhan-wedding-photos-news.jpg'
 imageAlt: '이시가키섬 해변과 숲에서 웨딩화보를 촬영하는 솔비와 이규한'

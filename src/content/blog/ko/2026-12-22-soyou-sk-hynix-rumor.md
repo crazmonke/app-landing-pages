@@ -2,6 +2,7 @@
 title: '소유, 하이닉스로 1억이 67억? 소문에 직접 답했다'
 description: '가수 소유가 10년 전 SK하이닉스에 1억원을 넣어 집을 샀다는 소문을 직접 부인했습니다. 67억이라는 숫자가 나온 과정을 정리했습니다.'
 pubDate: 2026-12-22
+category: entertainment
 tags: ['소유', 'SK하이닉스', '소유기', '연예인 주식', '씨스타']
 image: '/images/blog/2026-12-22-soyou-sk-hynix-rumor-news.jpg'
 imageAlt: '유튜브 채널 소유기에서 투자 소문을 해명하는 가수 소유'

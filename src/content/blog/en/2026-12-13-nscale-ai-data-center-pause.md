@@ -2,6 +2,7 @@
 title: 'Nscale Pauses Anthropic Data Center: Is the AI Build-Out Cracking?'
 description: 'UK neocloud Nscale paused work on a West Virginia AI data center tied to Anthropic, citing financing. Here is why one paused project rattled Wall Street and Korean investors.'
 pubDate: 2026-12-13
+category: economy
 tags: ['AI data center', 'Nscale', 'Anthropic', 'Nvidia', 'stock market']
 image: '/images/blog/2026-12-13-nscale-ai-data-center-pause-news.jpg'
 imageAlt: 'Earthmovers grading a large construction site behind a row of houses, with power plant stacks in the distance'

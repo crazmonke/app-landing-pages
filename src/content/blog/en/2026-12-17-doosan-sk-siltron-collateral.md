@@ -2,6 +2,7 @@
 title: 'Why Doosan Is Pledging Half Its Crown Jewel to Buy a Chip Firm'
 description: 'Doosan is putting up shares in Doosan Enerbility worth about 3 trillion won to help buy wafer maker SK Siltron. Here is how the deal works.'
 pubDate: 2026-12-17
+category: economy
 tags: ['Doosan Enerbility', 'Doosan', 'SK Siltron', 'semiconductors', 'South Korea']
 image: '/images/blog/2026-12-17-doosan-sk-siltron-collateral-news.jpg'
 imageAlt: 'The Bundang Doosan Tower in Seongnam, south of Seoul'

@@ -2,6 +2,7 @@
 title: '김상욱 "탄핵 못 시키면 정계 은퇴 각오" 발언 논란, 무슨 뜻?'
 description: '민주당 소속 김상욱 울산시장이 조희대 대법원장 탄핵 추진에 "정계 은퇴할 각오"를 주문했습니다. 발언 맥락과 탄핵소추안 일정을 정리했습니다.'
 pubDate: 2026-12-03
+category: politics
 tags: ['김상욱', '조희대', '탄핵', '더불어민주당', '대법원']
 image: '/images/blog/2026-12-03-kim-sangwook-impeachment-news.jpg'
 imageAlt: '김상욱 "탄핵 못 시키면 정계 은퇴 각오" 발언 논란, 무슨 뜻? 관련 기사 사진'

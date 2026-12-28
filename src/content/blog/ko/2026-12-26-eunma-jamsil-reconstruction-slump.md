@@ -2,6 +2,7 @@
 title: '은마 38억이 28억 됐다…재건축 대장주가 더 빠진 이유'
 description: '은마 전용 76㎡가 최고가보다 9억9000만원 낮은 28억1000만원에 거래됐습니다. 대출 2억 한도, 재초환 부담금, 엇갈린 전망까지 한눈에 정리했습니다.'
 pubDate: 2026-12-26
+category: economy
 tags: ['재건축', '은마아파트', '잠실주공5단지', '재초환', '서울 아파트값']
 image: '/images/blog/2026-12-26-eunma-jamsil-reconstruction-slump-news.jpg'
 imageAlt: '서울 강남구 대치동 은마아파트 단지'

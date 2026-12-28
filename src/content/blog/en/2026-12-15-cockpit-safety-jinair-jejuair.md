@@ -2,6 +2,7 @@
 title: 'Cockpit Scuffle and Photos Below 10,000 ft: Korea''s LCC Safety Row'
 description: 'Jin Air confirmed a physical clash between its pilots before landing in Busan, and Jeju Air faces claims of in-flight photo-taking. What the sterile cockpit rule says.'
 pubDate: 2026-12-15
+category: society
 tags: ['Jin Air', 'Jeju Air', 'Aviation safety', 'Sterile cockpit', 'Korea']
 image: '/images/blog/2026-12-15-cockpit-safety-jinair-jejuair-news.jpg'
 imageAlt: 'A Jin Air Boeing 737 parked at an airport jet bridge (file photo, not the incident aircraft)'

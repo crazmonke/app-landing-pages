@@ -2,6 +2,7 @@
 title: 'KB Kookmin Bank''s ₩3.6 Billion Breach: Why It''s Not August''s Case'
 description: 'KB Kookmin Bank disclosed a 3.6 billion won incident tied to alleged breach of trust by an employee. How it differs from August, and what is really at risk.'
 pubDate: 2026-12-22
+category: economy
 tags: ['KB Kookmin Bank', 'Banking', 'Internal Controls', 'South Korea', 'Finance']
 image: '/images/blog/2026-12-22-kb-bank-3-6-billion-breach-news.jpg'
 imageAlt: 'A KB Kookmin Bank branch sign'

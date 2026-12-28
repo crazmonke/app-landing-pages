@@ -2,6 +2,7 @@
 title: '바이에른 3-5 슬라비아 충격패…빌라-PSG까지 UCL 6차전 총정리'
 description: '김민재가 선발로 나선 바이에른 뮌헨이 슬라비아 프라하에 홈에서 3-5로 졌습니다. 애스턴 빌라-PSG 1-1 등 챔피언스리그 6차전 결과와 순위 영향을 정리했습니다.'
 pubDate: 2026-12-09
+category: sports
 tags: ['바이에른 뮌헨', '슬라비아 프라하', '김민재', '애스턴 빌라', 'PSG', '챔피언스리그']
 image: '/images/blog/2026-12-09-bayern-slavia-ucl-shock-news.jpg'
 imageAlt: '바이에른 원정에서 골을 넣고 기뻐하는 슬라비아 프라하 선수들'

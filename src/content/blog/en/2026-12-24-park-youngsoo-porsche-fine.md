@@ -2,6 +2,7 @@
 title: 'Korea''s Star Prosecutor, a Free Porsche and a Final Verdict'
 description: 'South Korea''s Supreme Court upheld a fine for ex-special prosecutor Park Young-soo over a free Porsche rental from a con man. Here is why it matters.'
 pubDate: 2026-12-24
+category: politics
 tags: ['Park Young-soo', 'South Korea', 'Supreme Court', 'anti-graft law', 'special prosecutor']
 image: '/images/blog/2026-12-24-park-youngsoo-porsche-fine-news.jpg'
 imageAlt: 'Former special prosecutor Park Young-soo standing before reporters'

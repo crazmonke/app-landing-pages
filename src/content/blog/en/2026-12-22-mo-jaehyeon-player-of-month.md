@@ -2,6 +2,7 @@
 title: 'Third in the Fan Vote, First Overall: How Mo Jae-hyeon Won'
 description: 'Gangwon FC winger Mo Jae-hyeon is the K League Player of the Month for November. How five goal involvements in three games beat a third-place fan vote.'
 pubDate: 2026-12-22
+category: sports
 tags: ['K League', 'Gangwon FC', 'Mo Jae-hyeon', 'Korean football', 'Player of the Month']
 image: '/images/blog/2026-12-22-mo-jaehyeon-player-of-month-news.jpg'
 imageAlt: 'Gangwon FC winger Mo Jae-hyeon waves to supporters after a match'

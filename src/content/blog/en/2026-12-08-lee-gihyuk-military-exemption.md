@@ -2,6 +2,7 @@
 title: '"I''m Not Going to the Army": Will Korea End Asian Games Exemptions?'
 description: 'Lee Gi-hyuk apologized again for his "no military service" remark, as a study urges dropping Asian Games gold from Korea''s exemption.'
 pubDate: 2026-12-08
+category: sports
 tags: ['Lee Gi-hyuk', 'military service', 'Asian Games', 'Korean football', 'Military Manpower Administration']
 image: '/images/blog/2026-12-08-lee-gihyuk-military-exemption-news.jpg'
 imageAlt: 'Korea''s football team on the Asian Games podium and Lee Gi-hyuk speaking to reporters'

@@ -2,6 +2,7 @@
 title: '박상용 검사 면직, 정직 2개월 요청보다 왜 더 무거웠나'
 description: '쌍방울 대북송금 사건을 수사한 박상용 검사가 법무부로부터 면직 처분을 받았다. 대검이 요청한 정직 2개월보다 무거운 결정의 배경과 쟁점, 앞으로의 소송 전망을 정리했다.'
 pubDate: 2026-12-15
+category: politics
 tags: ['박상용', '면직', '대북송금', '법무부', '검사징계']
 image: '/images/blog/2026-12-15-park-sangyong-prosecutor-dismissed-news.jpg'
 imageAlt: '징계위원회 출석을 위해 정부과천청사 법무부로 들어서는 박상용 검사'

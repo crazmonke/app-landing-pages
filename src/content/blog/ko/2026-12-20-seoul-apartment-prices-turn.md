@@ -2,6 +2,7 @@
 title: '서울 부동산 97주 만에 꺾였다? 집값 내리는데 월세 뛰는 이유'
 description: 'KB 조사에서도 서울 아파트값이 97주 만에 하락했습니다. 송파는 내리고 노원은 오르는 이유, 전월세가 함께 오르는 배경을 숫자로 풀었습니다.'
 pubDate: 2026-12-20
+category: economy
 tags: ['부동산', '서울 아파트값', '전세', '월세', 'KB부동산']
 image: '/images/blog/2026-12-20-seoul-apartment-prices-turn-news.jpg'
 imageAlt: '남산공원에서 바라본 용산·마포 일대 아파트 단지'

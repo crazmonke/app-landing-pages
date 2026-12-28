@@ -2,6 +2,7 @@
 title: 'Why Ordinary High Schools Now Win Half of SNU''s Early Admissions'
 description: 'For 2027 entry, 51.8% of first-round early admits to Seoul National University came from general high schools, a six-year high. The numbers and the reasons given.'
 pubDate: 2026-12-18
+category: society
 tags: ['Seoul National University', 'Korean education', 'college admissions', 'suneung', 'high school']
 image: '/images/blog/2026-12-18-snu-early-admission-general-high-news.jpg'
 imageAlt: 'The main gate sculpture of Seoul National University''s Gwanak campus'
